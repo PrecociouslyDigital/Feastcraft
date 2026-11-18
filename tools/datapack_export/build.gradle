@@ -3,6 +3,6 @@ plugins {
 }
 
 dependencies {
-    // TC Modern Lib 0.2.0.0, which is only on CurseForge.
-    modCompileOnly 'curse.maven:tc-modern-lib-1755739:9592709'
+    // TC Modern Lib 0.2.1 is unreleased; built from TC4-Modern commit 81b127a.
+    modCompileOnly 'github.com.gengyoubo.tcmodern:tc-modern-lib:0.2.1'
 }

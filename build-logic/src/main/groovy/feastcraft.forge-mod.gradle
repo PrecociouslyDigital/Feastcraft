@@ -185,6 +185,16 @@ repositories {
         forRepository { maven { url = 'https://cursemaven.com' } }
         filter { includeGroup 'curse.maven' }
     }
+    // Unreleased mods we built from upstream source; the jars live in libs/maven.
+    exclusiveContent {
+        forRepository {
+            maven {
+                url = rootProject.file('libs/maven')
+                metadataSources { artifact() }
+            }
+        }
+        filter { includeGroup 'github.com.gengyoubo.tcmodern' }
+    }
 }
 
 dependencies {
