@@ -9,7 +9,7 @@
     "FluidStateMixin",
     "LevelMixin",
     "ServerLevelMixin",
-    "FoodDataMixin",
+    "PlayerMixin",
     "DerivedLevelDataMixin"
   ],
   "injectors": {
