@@ -16,6 +16,9 @@ The pack's name and version are in `pack.toml`.
 - Every jar and zip in the instance's `mods/`, `resourcepacks/` and `shaderpacks/`. Each is looked
   up on Modrinth by its hash. The pack links to the ones Modrinth has and carries the rest itself,
   such as Twilight Forest and Cookbook of Babel. `build` lists the ones it carries.
+  The instance's MFCL jar is our patched build. Its source is the `feastcraft-1.2.1` branch of
+  [our fork](https://github.com/PrecociouslyDigital/ModernForgeConnectLoader/tree/feastcraft-1.2.1),
+  which MFCL's MPL 2.0 license requires us to publish.
 - The instance's `config/` and the 1.7.10 Thaumcraft jars in `mods/1.7.10/`. `pack.toml` lists
   these folders and the files in them to leave out.
 - The mods under `mods/` in this repo, built fresh. A `feastcraft_*` jar in the instance is ignored.
