@@ -1,5 +1,5 @@
 name = "Feastcraft"
-version = "0.1.0"
+version = "0.1.1"
 
 # What the pack takes from the instance besides the jars and zips directly in mods/,
 # resourcepacks/ and shaderpacks/.
