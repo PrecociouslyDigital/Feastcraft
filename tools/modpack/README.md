@@ -19,8 +19,8 @@ The pack's name and version are in `pack.toml`.
   The instance's MFCL and TC Modern Lib jars are our patched builds. Their licenses, both MPL 2.0,
   require us to publish the source: MFCL's is the `feastcraft-1.2.1` branch of
   [our MFCL fork](https://github.com/PrecociouslyDigital/ModernForgeConnectLoader/tree/feastcraft-1.2.1),
-  and TC Modern Lib's is the `feastcraft-0.2.1` branch of
-  [our TC4-Modern fork](https://github.com/PrecociouslyDigital/TC4-Modern/tree/feastcraft-0.2.1).
+  and TC Modern Lib's is the `main` branch of
+  [our TC4-Modern fork](https://github.com/PrecociouslyDigital/TC4-Modern).
 - The instance's `config/` and the 1.7.10 Thaumcraft jars in `mods/1.7.10/`. `pack.toml` lists
   these folders and the files in them to leave out.
 - The mods under `mods/` in this repo, built fresh. A `feastcraft_*` jar in the instance is ignored.
