@@ -157,6 +157,34 @@ final class ClientActions {
         }).thenCompose(pressed -> ClientTicks.onTick(() -> Observations.status(minecraft())));
     }
 
+    /** Presses a key, such as {@code e} for the inventory. */
+    static CompletableFuture<JsonElement> key(Params params) {
+        String name = params.string("key");
+        return ClientTicks.onTick(() -> {
+            Keyboard.press(name);
+            return null;
+        }).thenCompose(pressed -> ClientTicks.onTick(() -> Observations.status(minecraft())));
+    }
+
+    /** Left-clicks at {@code x}, {@code y} in screenshot pixels, such as on a search bar to focus it. */
+    static CompletableFuture<JsonElement> press(Params params) {
+        float x = params.decimal("x");
+        float y = params.decimal("y");
+        return ClientTicks.onTick(() -> {
+            Mouse.click(x, y);
+            return null;
+        }).thenCompose(clicked -> ClientTicks.onTick(() -> Observations.status(minecraft())));
+    }
+
+    /** Types {@code text} into whatever has focus, such as a search bar. */
+    static CompletableFuture<JsonElement> type(Params params) {
+        String text = params.string("text");
+        return ClientTicks.onTick(() -> {
+            Keyboard.type(text);
+            return null;
+        }).thenCompose(typed -> ClientTicks.onTick(() -> Observations.status(minecraft())));
+    }
+
     static CompletableFuture<JsonElement> screenshot(Params params) {
         String name = params.matching("name", SCREENSHOT_NAME);
         boolean hud = !params.has("hud") || params.bool("hud");

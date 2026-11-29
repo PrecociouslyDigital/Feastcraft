@@ -45,6 +45,9 @@ final class ControlServer {
             Map.entry("select", ClientActions::select),
             Map.entry("wait", ClientActions::waitTicks),
             Map.entry("click", ClientActions::click),
+            Map.entry("key", ClientActions::key),
+            Map.entry("press", ClientActions::press),
+            Map.entry("type", ClientActions::type),
             Map.entry("screenshot", ClientActions::screenshot),
             Map.entry("quit", ClientActions::quit));
 

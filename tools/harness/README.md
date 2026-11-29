@@ -52,7 +52,8 @@ or with `{"error": ...}` and one of these statuses:
 
 Any endpoint also takes `timeout`, in seconds; the default is 120. Keyed inputs (`use`, `attack`,
 `sneak`, `select`) go through the client's own key mappings, so vanilla handles them as it would a
-real press.
+real press. `key`, `press` and `type` are fed to the keyboard and mouse handlers as GLFW would, so
+screens and mods see real input.
 
 | Endpoint | Arguments | Does |
 | --- | --- | --- |
@@ -66,6 +67,9 @@ real press.
 | `select` | `slot` | Presses the hotbar key for slot 0–8. Returns the status. |
 | `wait` | `ticks` | Returns the status after that many client ticks. |
 | `click` | `label` | Presses the button with that label on the open screen, such as `Respawn`. Returns the status. |
+| `key` | `key` | Presses and releases a key, named as in `options.txt` without `key.keyboard.`, such as `e` or `escape`. Returns the status. |
+| `press` | `x`, `y` | Left-clicks at that point in screenshot pixels, such as on a search bar to focus it. Returns the status. |
+| `type` | `text` | Types the text into whatever has focus. Returns the status. |
 | `screenshot` | `name`, `hud` | Saves the next frame as `screenshots/<name>.png`, with the HUD hidden when `hud=false`. Returns the host `path`. |
 | `chat` | `since` | Returns the chat and action-bar lines numbered `since` or later, and `next`, the number the next line will get. |
 | `quit` | | Shuts the client down cleanly. |
