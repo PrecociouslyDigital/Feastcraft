@@ -455,23 +455,23 @@ objective	meals	garnished:grim_stew	Grim Stew	common	277.0	1-64	0.005181	crafted
 objective	meals	garnished:icy_mastic_chunk	Icy Mastic Chunk	common	288.6	1-64	0.005181	crafted	garnished:freezing/garnished/icy_mastic_chunk (177.3)	3
 objective	meals	garnished:illuminating_cocktail	Illuminating Cocktail	common	292.7	1-64	0.005181	crafted	garnished:illuminating_cocktail (179.8)	2
 objective	meals	garnished:incendiary_stew	Incendiary Stew	common	388.0	1-64	0.005181	crafted	garnished:integration/cooking/incendiary_stew (239.4)	2
-objective	meals	garnished:mastic_paste	Mastic Paste	common	269.0	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/mastic_paste (165.0)	2
-objective	meals	garnished:mastic_paste_black	Black Mastic Paste	common	292.0	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/black_mastic_paste (179.4)	3
-objective	meals	garnished:mastic_paste_blue	Blue Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/blue_mastic_paste (177.3)	3
-objective	meals	garnished:mastic_paste_brown	Brown Mastic Paste	common	343.2	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/brown_mastic_paste (211.4)	3
-objective	meals	garnished:mastic_paste_cyan	Cyan Mastic Paste	common	286.9	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/cyan_mastic_paste (176.2)	3
-objective	meals	garnished:mastic_paste_gray	Gray Mastic Paste	common	292.0	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/gray_mastic_paste (179.4)	3
-objective	meals	garnished:mastic_paste_green	Green Mastic Paste	common	292.0	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/green_mastic_paste (179.4)	3
-objective	meals	garnished:mastic_paste_light_blue	Light Blue Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/light_blue_mastic_paste (177.3)	3
-objective	meals	garnished:mastic_paste_light_gray	Light Gray Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/light_gray_mastic_paste (177.3)	3
-objective	meals	garnished:mastic_paste_lime	Lime Mastic Paste	common	292.0	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/lime_mastic_paste (179.4)	3
-objective	meals	garnished:mastic_paste_magenta	Magenta Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/magenta_mastic_paste (177.3)	3
-objective	meals	garnished:mastic_paste_orange	Orange Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/orange_mastic_paste (177.3)	3
-objective	meals	garnished:mastic_paste_pink	Pink Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/pink_mastic_paste (177.3)	3
-objective	meals	garnished:mastic_paste_purple	Purple Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/purple_mastic_paste (177.3)	3
-objective	meals	garnished:mastic_paste_red	Red Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/red_mastic_paste (177.3)	3
-objective	meals	garnished:mastic_paste_white	White Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/white_mastic_paste (177.3)	3
-objective	meals	garnished:mastic_paste_yellow	Yellow Mastic Paste	common	288.6	1-64	0.005181	crafted	feastcraft:hammering/garnished/pressing/mastic_paste/yellow_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste	Mastic Paste	common	269.0	1-64	0.005181	crafted	garnished:pressing/mastic_paste/mastic_paste (165.0)	2
+objective	meals	garnished:mastic_paste_black	Black Mastic Paste	common	292.0	1-64	0.005181	crafted	garnished:pressing/mastic_paste/black_mastic_paste (179.4)	3
+objective	meals	garnished:mastic_paste_blue	Blue Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/blue_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste_brown	Brown Mastic Paste	common	343.2	1-64	0.005181	crafted	garnished:pressing/mastic_paste/brown_mastic_paste (211.4)	3
+objective	meals	garnished:mastic_paste_cyan	Cyan Mastic Paste	common	286.9	1-64	0.005181	crafted	garnished:pressing/mastic_paste/cyan_mastic_paste (176.2)	3
+objective	meals	garnished:mastic_paste_gray	Gray Mastic Paste	common	292.0	1-64	0.005181	crafted	garnished:pressing/mastic_paste/gray_mastic_paste (179.4)	3
+objective	meals	garnished:mastic_paste_green	Green Mastic Paste	common	292.0	1-64	0.005181	crafted	garnished:pressing/mastic_paste/green_mastic_paste (179.4)	3
+objective	meals	garnished:mastic_paste_light_blue	Light Blue Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/light_blue_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste_light_gray	Light Gray Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/light_gray_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste_lime	Lime Mastic Paste	common	292.0	1-64	0.005181	crafted	garnished:pressing/mastic_paste/lime_mastic_paste (179.4)	3
+objective	meals	garnished:mastic_paste_magenta	Magenta Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/magenta_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste_orange	Orange Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/orange_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste_pink	Pink Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/pink_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste_purple	Purple Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/purple_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste_red	Red Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/red_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste_white	White Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/white_mastic_paste (177.3)	3
+objective	meals	garnished:mastic_paste_yellow	Yellow Mastic Paste	common	288.6	1-64	0.005181	crafted	garnished:pressing/mastic_paste/yellow_mastic_paste (177.3)	3
 objective	meals	garnished:molten_stew	Molten Stew	common	416.4	1-64	0.005181	crafted	garnished:integration/cooking/molten_stew (257.1)	4
 objective	meals	garnished:mud_pie	Mud Pie	common	70.6	1-64	0.005181	crafted	garnished:integration/cooking/mud_pie (41.0)	2
 objective	meals	garnished:mulch	Mulch	common	37.0	1-64	0.005181	crafted	garnished:milling/mulch (20.0)	1
