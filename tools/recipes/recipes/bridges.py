@@ -82,9 +82,9 @@ def cutting_board(source_id: str, pressing: Json) -> Bridge:
     )
 
 
-def _sources(export: Path, recipes: tuple[packexport.Recipe, ...], type: str) -> Iterator[tuple[str, Json]]:
+def _sources(export: Path, recipes: tuple[packexport.Recipe, ...], serializer: str) -> Iterator[tuple[str, Json]]:
     for recipe in recipes:
-        if recipe.type == type:
+        if recipe.serializer == serializer:
             namespace, _, path = recipe.id.partition(":")
             yield recipe.id, json.loads((export / "data" / namespace / "recipes" / f"{path}.json").read_text())
 
@@ -101,8 +101,8 @@ def build(export_dir: Path) -> tuple[list[Bridge], list[Skipped]]:
     block_items = frozenset(item for item in export.blocks.values() if item)
     taken = {
         slot
-        for type in ("tconstruct:casting_table", "tconstruct:casting_basin")
-        for _, casting in _sources(export_dir, export.recipes, type)
+        for serializer in ("tconstruct:casting_table", "tconstruct:casting_basin")
+        for _, casting in _sources(export_dir, export.recipes, serializer)
         if "cast" in casting
         for slot in _slots(casting)
     }

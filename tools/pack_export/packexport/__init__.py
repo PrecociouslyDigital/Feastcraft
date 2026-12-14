@@ -30,7 +30,9 @@ class Food:
 @dataclass(frozen=True)
 class Recipe:
     id: str
-    # The recipe serializer, such as minecraft:smelting.
+    # The recipe serializer, such as minecraft:crafting_shaped.
+    serializer: str
+    # The recipe type, such as minecraft:crafting.
     type: str
     result: str
     count: int
@@ -48,7 +50,7 @@ class Export:
     # Entity ids that have attributes, which is to say mobs.
     mobs: frozenset[str]
     recipes: tuple[Recipe, ...]
-    # What Thaumcraft already gives, by subject.
+    # What Thaumaturge already gives, by subject.
     known: dict[Subject, Aspects]
     item_tags: dict[str, frozenset[str]]
     entity_tags: dict[str, frozenset[str]]
@@ -76,10 +78,10 @@ def _slot(text: str) -> tuple[tuple[str, int], ...]:
 
 
 def _recipes(path: Path) -> Iterator[Recipe]:
-    for id, type, result, count, *rest in _rows(path):
+    for id, serializer, type, result, count, *rest in _rows(path):
         ingredients = rest[0] if rest else ""
         if result and ingredients:
-            yield Recipe(id, type, result, int(count), tuple(_slot(slot) for slot in ingredients.split(" ")))
+            yield Recipe(id, serializer, type, result, int(count), tuple(_slot(slot) for slot in ingredients.split(" ")))
 
 
 def _tags(data: Path, folder: str) -> dict[str, frozenset[str]]:

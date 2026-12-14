@@ -80,7 +80,7 @@ def resolve(items: Collection[str], item_tags: Mapping[str, frozenset[str]], rec
     usable = [
         recipe
         for recipe in recipes
-        if recipe.type not in rules.ignored_recipe_types and recipe.result not in fixed and recipe.result not in rules.unpriced
+        if recipe.serializer not in rules.ignored_recipe_types and recipe.result not in fixed and recipe.result not in rules.unpriced
     ]
     making: dict[str, list[Recipe]] = defaultdict(list)
     using: dict[str, set[str]] = defaultdict(set)

@@ -185,15 +185,11 @@ repositories {
         forRepository { maven { url = 'https://cursemaven.com' } }
         filter { includeGroup 'curse.maven' }
     }
-    // Unreleased mods we built from upstream source; the jars live in libs/maven.
+    // Our 1.20.1 port of Thaumaturge, from its own checkout's build/libs. Its license forbids
+    // hosting builds, so the jar stays out of this repo.
     exclusiveContent {
-        forRepository {
-            maven {
-                url = rootProject.file('libs/maven')
-                metadataSources { artifact() }
-            }
-        }
-        filter { includeGroup 'github.com.gengyoubo.tcmodern' }
+        forRepository { flatDir { dirs rootProject.file(providers.gradleProperty('thaumaturge_libs').get()) } }
+        filter { includeGroup 'thaumaturge-port' }
     }
 }
 

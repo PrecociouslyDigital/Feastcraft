@@ -61,6 +61,7 @@ import net.minecraftforge.forgespi.language.IModFileInfo;
  * <li>{@code sources.tsv} names the packs that supply each file, lowest first.
  * <li>{@code packs.txt} lists the packs, lowest first.
  * <li>{@code recipes.tsv} lists the recipes the game is left with after loading those files.
+ * <li>{@code aspects.tsv} lists the aspects Thaumaturge gives items and mobs.
  * </ul>
  */
 final class MergedData {
@@ -84,6 +85,7 @@ final class MergedData {
                         Files.createDirectories(output);
                         bindItemTags(serverResources, registries.compositeAccess());
                         RecipeList.write(output, serverResources.getRecipeManager(), registries.compositeAccess());
+                        AspectList.write(output, serverResources.getRecipeManager(), registries.compositeAccess());
                         writeFiles(output, resources);
                     } catch (IOException e) {
                         throw new UncheckedIOException(e);

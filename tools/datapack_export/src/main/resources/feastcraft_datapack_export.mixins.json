@@ -5,6 +5,7 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "feastcraft_datapack_export.refmap.json",
   "mixins": [
+    "DataMapsInvoker",
     "FolderPackAccessor",
     "ServerResourcesAccessor",
     "ZipPackAccessor"

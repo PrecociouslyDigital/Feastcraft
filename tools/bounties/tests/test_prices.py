@@ -23,8 +23,8 @@ def rules(raw: dict[str, float], ignored: frozenset[str] = frozenset(), free: tu
     )
 
 
-def recipe(id: str, result: str, count: int, *slots: str, type: str = "minecraft:crafting_shapeless") -> Recipe:
-    return Recipe(id, type, result, count, tuple(tuple((item, 1) for item in slot.split("|")) for slot in slots))
+def recipe(id: str, result: str, count: int, *slots: str, serializer: str = "minecraft:crafting_shapeless") -> Recipe:
+    return Recipe(id, serializer, "minecraft:crafting", result, count, tuple(tuple((item, 1) for item in slot.split("|")) for slot in slots))
 
 
 def random_pack(seed: int) -> tuple[list[str], list[Recipe], dict[str, float]]:
@@ -90,7 +90,7 @@ class PricingTests(unittest.TestCase):
 
     def test_ignored_recipe_types_price_nothing(self) -> None:
         priced = prices.resolve(
-            ["iron", "sulfur"], {}, [recipe("swap", "sulfur", 1, "iron", type="theurgy:reformation")], rules({"iron": 60}, frozenset({"theurgy:reformation"}))
+            ["iron", "sulfur"], {}, [recipe("swap", "sulfur", 1, "iron", serializer="theurgy:reformation")], rules({"iron": 60}, frozenset({"theurgy:reformation"}))
         )
         self.assertNotIn("sulfur", priced)
 

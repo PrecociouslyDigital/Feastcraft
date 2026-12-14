@@ -28,11 +28,11 @@ run takes about as long as the pack takes to start. The game window does open.
 - `blocks.tsv` lists every registered block and the item that places it.
 - `entities.tsv` lists every entity type, its spawn category, `living` if it has attributes, which
   picks out the mobs, and its English name.
-- `aspects.tsv` lists the Thaumcraft aspects TC Modern Lib gives items, blocks and mobs:
-  `item	minecraft:iron_ingot	metallum:4`. Aspects that datapacks add through it are left out.
+- `aspects.tsv` lists the aspects Thaumaturge gives items and mobs, including the items it works
+  out from recipes: `item	minecraft:iron_ingot	metallum:15`.
 - `recipes.tsv` lists the recipes the game is left with once it has loaded those files: id,
-  serializer, result item and count, then the ingredients. Each ingredient lists the items that fit
-  it with `|` between them, tags already expanded, and ingredients are space separated.
+  serializer, recipe type such as `minecraft:crafting`, result item and count, then the
+  ingredients. Each ingredient lists the items that fit it with `|` between them, tags already expanded, and ingredients are space separated.
   Conditions have been applied, and so has anything a mod does to the loaded recipes, such as
   Cookbook of Babel withdrawing other mods' recipes for food it makes. A recipe file in `data/` can
   therefore have no line here.

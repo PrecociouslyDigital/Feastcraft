@@ -15,7 +15,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 
 /**
  * {@code recipes.tsv}: the recipes the game is left with after loading, each with its serializer,
- * result and ingredients. Mods drop and rewrite recipes as they load, so some recipe files have no
+ * type, result and ingredients. Mods drop and rewrite recipes as they load, so some recipe files have no
  * line here.
  */
 final class RecipeList {
@@ -27,6 +27,7 @@ final class RecipeList {
                 .map(recipe -> {
                     ItemStack result = result(recipe, registries);
                     return recipe.getId() + "\t" + ForgeRegistries.RECIPE_SERIALIZERS.getKey(recipe.getSerializer())
+                            + "\t" + ForgeRegistries.RECIPE_TYPES.getKey(recipe.getType())
                             + "\t" + (result.isEmpty() ? "\t" : ForgeRegistries.ITEMS.getKey(result.getItem()) + "\t" + result.getCount())
                             + "\t" + ingredients(recipe);
                 })

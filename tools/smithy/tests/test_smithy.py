@@ -93,7 +93,7 @@ class Datapack(unittest.TestCase):
         item becomes ingots.
         """
         for recipe in self.pack.recipes:
-            if recipe.result in self.disabled or recipe.type.startswith("tconstruct:"):
+            if recipe.result in self.disabled or recipe.serializer.startswith("tconstruct:"):
                 continue
             namespace, _, path = recipe.id.partition(":")
             source = EXPORT / "data" / namespace / "recipes" / f"{path}.json"

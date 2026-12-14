@@ -6,7 +6,6 @@ import net.minecraft.client.gui.screens.TitleScreen;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.ScreenEvent;
 import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.loading.FMLEnvironment;
 
@@ -36,9 +35,6 @@ public final class DatapackExportMod {
                         ItemList.write(directory);
                         BlockList.write(directory);
                         EntityList.write(directory);
-                        if (ModList.get().isLoaded("tcmodernlib")) {
-                            AspectList.write(directory);
-                        }
                         MergedData.write(directory);
                     } finally {
                         minecraft.stop();
