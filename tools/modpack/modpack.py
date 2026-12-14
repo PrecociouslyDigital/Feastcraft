@@ -180,8 +180,10 @@ def server(args: argparse.Namespace) -> None:
     with zipfile.ZipFile(args.pack) as pack:
         index = json.loads(pack.read("modrinth.index.json"))
 
-        # A mod the pack has dropped must not stay behind.
+        # Mods and datapack files the pack has dropped must not stay behind.
         shutil.rmtree(out / "mods", ignore_errors=True)
+        for datapack in (out / OPEN_LOADER_PATH).glob("feastcraft_*"):
+            shutil.rmtree(datapack)
 
         for file in index["files"]:
             if file["env"]["server"] == "unsupported":

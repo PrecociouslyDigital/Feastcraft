@@ -40,8 +40,8 @@ A mod wrongly left off the server shows up at startup as a missing dependency.
 
 `server` works from the pack alone, so it also installs a pack built elsewhere. It copies each mod
 from the instance when the instance has the same file and downloads it otherwise, then installs
-Forge. Running it again on the same directory updates the server: `mods/` is replaced, the pack's
-configs overwrite the server's, and the world is left alone.
+Forge. Running it again on the same directory updates the server: `mods/` and the repo's datapacks
+are replaced, the pack's configs overwrite the server's, and the world is left alone.
 
 It needs `java` on the path. The server wants about 8 GB (`-Xmx8G` in `user_jvm_args.txt`) and takes
 about four minutes to create a world.
