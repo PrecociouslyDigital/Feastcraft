@@ -62,6 +62,8 @@ TIER_MATERIALS: dict[str, str] = {
     "resonarium_": f"{SMITHY}:resonarium",
     "warden_": f"{SMITHY}:warden_carapace",
     "necromium_": f"{SMITHY}:necromium",
+    "thaumium_": f"{SMITHY}:thaumium",
+    "void_": f"{SMITHY}:void_metal",
     "bronze_": "tconstruct:bronze",
     "certus_quartz_": "tconstruct:quartz",
     "nether_quartz_": "tconstruct:quartz",
@@ -132,12 +134,12 @@ WORDS = (
     "armor_copper_metal_", "armor_silver_metal_", "armor_bronze_", "armor_",
     "certus_quartz_", "nether_quartz_", "rose_quartz_", "gilded_netherite_",
     "dragonsteel_fire_", "dragonsteel_ice_", "dragonsteel_lightning_", "dragonsteel_",
-    "myrmex_desert_", "myrmex_jungle_", "infused_iron_", "resonarium_", "necromium_",
+    "myrmex_desert_", "myrmex_jungle_", "infused_iron_", "resonarium_", "necromium_", "thaumium_",
     "dragonbone_", "chainmail_", "manaweave_", "terrasteel_", "elementium_",
     "manasteel_", "knightmetal_", "ironwood_", "steeleaf_", "neptunium_",
     "rose_gold_", "golden_", "gold_", "netherite_", "diamond_", "bronze_", "brass_",
     "zinc_", "experience_", "fluix_", "fiery_", "warden_", "flint_", "copper_",
-    "silver_", "stone_", "wooden_", "leather_", "iron_", "depth_", "sky_", "wood_",
+    "silver_", "stone_", "wooden_", "leather_", "iron_", "depth_", "sky_", "wood_", "void_",
     "bow", "crossbow", "shield",
 )
 
@@ -151,22 +153,12 @@ def _prefixes(item: str) -> list[str]:
     return sorted({*prefixes, f"{namespace}:"}, key=len, reverse=True)
 
 
-# Thaumcraft names its tools item_<tool>_<material>.
-SUFFIX_MATERIALS: dict[str, str] = {
-    "thaumium": f"{SMITHY}:thaumium",
-    "void": f"{SMITHY}:void_metal",
-}
-
-
 def source_material(item: str) -> str | None:
     """The Tinkers material that stands in for the source tier, if there is one."""
     name = item.partition(":")[2]
     for word in [p.partition(":")[2] for p in _prefixes(item)]:
         if word in TIER_MATERIALS and name.startswith(word):
             return TIER_MATERIALS[word]
-    for suffix, material in SUFFIX_MATERIALS.items():
-        if name.endswith(suffix):
-            return material
     return None
 
 

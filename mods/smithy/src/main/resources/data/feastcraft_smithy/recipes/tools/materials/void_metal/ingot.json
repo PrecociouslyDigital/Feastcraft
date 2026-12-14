@@ -3,11 +3,11 @@
   "conditions": [
     {
       "type": "mantle:tag_filled",
-      "tag": "forge:ingots/void"
+      "tag": "forge:ingots/void_metal"
     }
   ],
   "ingredient": {
-    "tag": "forge:ingots/void"
+    "tag": "forge:ingots/void_metal"
   },
   "material": "feastcraft_smithy:void_metal",
   "needed": 1,

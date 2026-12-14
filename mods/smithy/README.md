@@ -37,9 +37,8 @@ search.
 Thaumium, Void Metal, Infused Iron, Skies, Depths, Necromium, Resonarium and
 Warden carapace, in `tinkering/materials/`, for the metals that would otherwise
 be left without tools. Each definition is `craftable: true`, and a
-`tconstruct:material` recipe points the part builder at the source ingot — the
-pack's own tags for Thaumcraft's meta items (`forge:ingots/thaumium` is meta_2,
-`forge:ingots/void` is meta_16) and direct items elsewhere. The traits echo the
+`tconstruct:material` recipe points the part builder at the source ingot, by
+tag where one exists, such as Thaumaturge's `forge:ingots/void_metal`. The traits echo the
 originals from Tinkers' own modifiers: Void Metal repairs itself (Preserved),
 Necromium leeches (Lifesteal), Resonarium swings on its vibration (Kinetic),
 Warden carapace ignores knockback. Warp isn't recreated.

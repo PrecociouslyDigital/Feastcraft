@@ -147,8 +147,8 @@ def build(export_dir: Path) -> None:
         tag_file.write_text(json.dumps(disabled, indent=2) + "\n")
 
     replacements = {item: made["tool"] for item, made in converts.items()}
-    # MFCL's legacy_crafting recipes are opaque: the JSON holds a hash, and the
-    # result only shows in the export's recipe table. Overrides come from both.
+    # Some recipes' JSON doesn't name a fixed result, and it only shows in the
+    # export's recipe table. Overrides come from both.
     row_results = {recipe.id: recipe.result for recipe in pack.recipes}
     overridden = 0
     rewritten = 0

@@ -75,6 +75,3 @@ committing: the keeps are curation, not generation.
 - Every conversion names a tool definition and materials that exist — the new
   materials count, which is why they live in `mods/smithy`.
 
-Thaumcraft's MFCL recipes have hash ids (`thaumcraft:legacy_crafting/…`). If an
-export shows the overrides not taking effect on them, the runtime conversion
-still turns the crafted item into Tinkers, and we leave it at that.
