@@ -1,0 +1,45 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:praemunio"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:permutatio"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:motus"
+    }
+  ],
+  "catalyst": {
+    "item": "tconstruct:plate_shield"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:mirrored_glass"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    }
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "thaumaturge:mirror_shield"
+  },
+  "result": {
+    "Count": 1,
+    "id": "thaumaturge:mirror_shield",
+    "tag": {
+      "Damage": 0
+    }
+  }
+}

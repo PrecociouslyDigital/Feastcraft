@@ -1,0 +1,51 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:volatus"
+    },
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:motus"
+    }
+  ],
+  "catalyst": {
+    "item": "tconstruct:travelers_boots"
+  },
+  "components": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "thaumaturge:essentia_crystal",
+      "nbt": "{\"thaumaturge:crystal_aspect\":{aspect:\"thaumaturge:aer\"}}"
+    },
+    {
+      "type": "forge:partial_nbt",
+      "item": "thaumaturge:essentia_crystal",
+      "nbt": "{\"thaumaturge:crystal_aspect\":{aspect:\"thaumaturge:aer\"}}"
+    },
+    {
+      "item": "thaumaturge:fabric"
+    },
+    {
+      "item": "thaumaturge:fabric"
+    },
+    {
+      "tag": "forge:feathers"
+    },
+    {
+      "tag": "minecraft:fishes"
+    }
+  ],
+  "instability": 1,
+  "research": {
+    "entry": "thaumaturge:boots_traveller"
+  },
+  "result": {
+    "Count": 1,
+    "id": "thaumaturge:traveller_boots",
+    "tag": {
+      "Damage": 0
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:volatus"
+    },
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 32,
+      "aspect": "thaumaturge:machina"
+    },
+    {
+      "amount": 16,
+      "aspect": "thaumaturge:motus"
+    }
+  ],
+  "catalyst": {
+    "item": "tconstruct:travelers_chestplate"
+  },
+  "components": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "thaumaturge:essentia_crystal",
+      "nbt": "{\"thaumaturge:crystal_aspect\":{aspect:\"thaumaturge:aer\"}}"
+    },
+    {
+      "type": "forge:partial_nbt",
+      "item": "thaumaturge:essentia_crystal",
+      "nbt": "{\"thaumaturge:crystal_aspect\":{aspect:\"thaumaturge:aer\"}}"
+    },
+    {
+      "tag": "forge:planks/greatwood"
+    },
+    {
+      "tag": "forge:planks/greatwood"
+    },
+    {
+      "item": "minecraft:comparator"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "forge:ingots/iron"
+    },
+    {
+      "tag": "forge:ingots/iron"
+    }
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "thaumaturge:thaumostatic_harness"
+  },
+  "result": {
+    "Count": 1,
+    "id": "thaumaturge:thaumostatic_harness",
+    "tag": {
+      "Damage": 0
+    }
+  }
+}

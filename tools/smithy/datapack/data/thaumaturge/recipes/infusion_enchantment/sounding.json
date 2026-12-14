@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:infusion_enchantment",
+  "aspects": [
+    {
+      "amount": 60,
+      "aspect": "thaumaturge:ignis"
+    },
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:sensus"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:enchanted_book"
+    },
+    {
+      "item": "minecraft:map"
+    }
+  ],
+  "display_catalyst": {
+    "item": "tconstruct:pickaxe"
+  },
+  "enchantment": "sounding",
+  "research": {
+    "entry": "thaumaturge:infusion_enchantment"
+  }
+}

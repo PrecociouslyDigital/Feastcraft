@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:infusion_enchantment",
+  "aspects": [
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:ordo"
+    },
+    {
+      "amount": 60,
+      "aspect": "thaumaturge:permutatio"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:enchanted_book"
+    },
+    {
+      "item": "thaumaturge:salis_mundus"
+    }
+  ],
+  "display_catalyst": {
+    "item": "tconstruct:pickaxe"
+  },
+  "enchantment": "refining",
+  "research": {
+    "entry": "thaumaturge:infusion_enchantment"
+  }
+}

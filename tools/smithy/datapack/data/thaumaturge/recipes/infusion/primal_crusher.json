@@ -1,0 +1,64 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 75,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 75,
+      "aspect": "thaumaturge:instrumentum"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:vacuos"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:aversio"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:desiderium"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:primordial_pearl"
+  },
+  "components": [
+    {
+      "item": "tconstruct:pickaxe"
+    },
+    {
+      "item": "tconstruct:pickadze"
+    },
+    {
+      "item": "thaumaturge:elemental_pickaxe"
+    },
+    {
+      "item": "thaumaturge:elemental_shovel"
+    }
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "thaumaturge:primal_crusher"
+  },
+  "result": {
+    "Count": 1,
+    "id": "thaumaturge:primal_crusher",
+    "tag": {
+      "thaumaturge:infusion_enchantments": {
+        "destructive": 1,
+        "refining": 1
+      }
+    }
+  }
+}

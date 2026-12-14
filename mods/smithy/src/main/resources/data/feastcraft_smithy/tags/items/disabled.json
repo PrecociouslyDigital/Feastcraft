@@ -1350,43 +1350,75 @@
       "required": false
     },
     {
-      "id": "thaumcraft:item_axe_thaumium",
+      "id": "thaumaturge:thaumium_axe",
       "required": false
     },
     {
-      "id": "thaumcraft:item_axe_void",
+      "id": "thaumaturge:thaumium_boots",
       "required": false
     },
     {
-      "id": "thaumcraft:item_hoe_thaumium",
+      "id": "thaumaturge:thaumium_chest",
       "required": false
     },
     {
-      "id": "thaumcraft:item_hoe_void",
+      "id": "thaumaturge:thaumium_helm",
       "required": false
     },
     {
-      "id": "thaumcraft:item_pick_thaumium",
+      "id": "thaumaturge:thaumium_hoe",
       "required": false
     },
     {
-      "id": "thaumcraft:item_pick_void",
+      "id": "thaumaturge:thaumium_legs",
       "required": false
     },
     {
-      "id": "thaumcraft:item_shovel_thaumium",
+      "id": "thaumaturge:thaumium_pickaxe",
       "required": false
     },
     {
-      "id": "thaumcraft:item_shovel_void",
+      "id": "thaumaturge:thaumium_shovel",
       "required": false
     },
     {
-      "id": "thaumcraft:item_sword_thaumium",
+      "id": "thaumaturge:thaumium_sword",
       "required": false
     },
     {
-      "id": "thaumcraft:item_sword_void",
+      "id": "thaumaturge:void_axe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_boots",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_helm",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_hoe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_legs",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_pickaxe",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_shovel",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_sword",
       "required": false
     },
     {

@@ -1688,52 +1688,92 @@ tool = "tconstruct:sword"
 materials = ["feastcraft_smithy:skies", "tconstruct:wood", "tconstruct:wood"]
 modifiers = []
 
-[convert."thaumcraft:item_axe_thaumium"]
+[convert."thaumaturge:thaumium_axe"]
 tool = "tconstruct:hand_axe"
 materials = ["feastcraft_smithy:thaumium", "tconstruct:wood", "tconstruct:wood"]
 modifiers = []
 
-[convert."thaumcraft:item_axe_void"]
-tool = "tconstruct:hand_axe"
-materials = ["feastcraft_smithy:void_metal", "tconstruct:wood", "tconstruct:wood"]
+[convert."thaumaturge:thaumium_boots"]
+tool = "tconstruct:plate_boots"
+materials = ["feastcraft_smithy:thaumium", "tconstruct:chain"]
 modifiers = []
 
-[convert."thaumcraft:item_hoe_thaumium"]
+[convert."thaumaturge:thaumium_chest"]
+tool = "tconstruct:plate_chestplate"
+materials = ["feastcraft_smithy:thaumium", "tconstruct:chain"]
+modifiers = []
+
+[convert."thaumaturge:thaumium_helm"]
+tool = "tconstruct:plate_helmet"
+materials = ["feastcraft_smithy:thaumium", "tconstruct:chain"]
+modifiers = []
+
+[convert."thaumaturge:thaumium_hoe"]
 tool = "tconstruct:kama"
 materials = ["feastcraft_smithy:thaumium", "tconstruct:wood", "tconstruct:wood"]
 modifiers = []
 
-[convert."thaumcraft:item_hoe_void"]
-tool = "tconstruct:kama"
-materials = ["feastcraft_smithy:void_metal", "tconstruct:wood", "tconstruct:wood"]
+[convert."thaumaturge:thaumium_legs"]
+tool = "tconstruct:plate_leggings"
+materials = ["feastcraft_smithy:thaumium", "tconstruct:chain"]
 modifiers = []
 
-[convert."thaumcraft:item_pick_thaumium"]
+[convert."thaumaturge:thaumium_pickaxe"]
 tool = "tconstruct:pickaxe"
 materials = ["feastcraft_smithy:thaumium", "tconstruct:wood", "tconstruct:wood"]
 modifiers = []
 
-[convert."thaumcraft:item_pick_void"]
-tool = "tconstruct:pickaxe"
-materials = ["feastcraft_smithy:void_metal", "tconstruct:wood", "tconstruct:wood"]
-modifiers = []
-
-[convert."thaumcraft:item_shovel_thaumium"]
+[convert."thaumaturge:thaumium_shovel"]
 tool = "tconstruct:pickadze"
 materials = ["feastcraft_smithy:thaumium", "tconstruct:wood", "feastcraft_smithy:thaumium"]
 modifiers = []
 
-[convert."thaumcraft:item_shovel_void"]
-tool = "tconstruct:pickadze"
-materials = ["feastcraft_smithy:void_metal", "tconstruct:wood", "feastcraft_smithy:void_metal"]
-modifiers = []
-
-[convert."thaumcraft:item_sword_thaumium"]
+[convert."thaumaturge:thaumium_sword"]
 tool = "tconstruct:sword"
 materials = ["feastcraft_smithy:thaumium", "tconstruct:wood", "tconstruct:wood"]
 modifiers = []
 
-[convert."thaumcraft:item_sword_void"]
+[convert."thaumaturge:void_axe"]
+tool = "tconstruct:hand_axe"
+materials = ["feastcraft_smithy:void_metal", "tconstruct:wood", "tconstruct:wood"]
+modifiers = []
+
+[convert."thaumaturge:void_boots"]
+tool = "tconstruct:plate_boots"
+materials = ["feastcraft_smithy:void_metal", "tconstruct:chain"]
+modifiers = []
+
+[convert."thaumaturge:void_chest"]
+tool = "tconstruct:plate_chestplate"
+materials = ["feastcraft_smithy:void_metal", "tconstruct:chain"]
+modifiers = []
+
+[convert."thaumaturge:void_helm"]
+tool = "tconstruct:plate_helmet"
+materials = ["feastcraft_smithy:void_metal", "tconstruct:chain"]
+modifiers = []
+
+[convert."thaumaturge:void_hoe"]
+tool = "tconstruct:kama"
+materials = ["feastcraft_smithy:void_metal", "tconstruct:wood", "tconstruct:wood"]
+modifiers = []
+
+[convert."thaumaturge:void_legs"]
+tool = "tconstruct:plate_leggings"
+materials = ["feastcraft_smithy:void_metal", "tconstruct:chain"]
+modifiers = []
+
+[convert."thaumaturge:void_pickaxe"]
+tool = "tconstruct:pickaxe"
+materials = ["feastcraft_smithy:void_metal", "tconstruct:wood", "tconstruct:wood"]
+modifiers = []
+
+[convert."thaumaturge:void_shovel"]
+tool = "tconstruct:pickadze"
+materials = ["feastcraft_smithy:void_metal", "tconstruct:wood", "feastcraft_smithy:void_metal"]
+modifiers = []
+
+[convert."thaumaturge:void_sword"]
 tool = "tconstruct:sword"
 materials = ["feastcraft_smithy:void_metal", "tconstruct:wood", "tconstruct:wood"]
 modifiers = []
@@ -2109,12 +2149,39 @@ modifiers = []
 "savage_and_ravage:griefer_helmet" = "creeper regalia"
 "savage_and_ravage:griefer_leggings" = "creeper regalia"
 "savage_and_ravage:mask_of_dishonesty" = "a mob drop"
-"thaumcraft:item_axe_elemental" = "carries primal aspects"
-"thaumcraft:item_hoe_elemental" = "carries primal aspects"
-"thaumcraft:item_pickaxe_elemental" = "carries primal aspects"
-"thaumcraft:item_shovel_elemental" = "carries primal aspects"
-"thaumcraft:item_sword_crimson" = "the crimson cult's blade"
-"thaumcraft:item_sword_elemental" = "carries primal aspects"
+"thaumaturge:cloth_boots" = "a thaumaturge's robe, with a vis discount"
+"thaumaturge:cloth_chest" = "a thaumaturge's robe, with a vis discount"
+"thaumaturge:cloth_legs" = "a thaumaturge's robe, with a vis discount"
+"thaumaturge:crimson_blade" = "the crimson cult's blade"
+"thaumaturge:crimson_boots" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_captain_chest" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_captain_helm" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_plate_chest" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_plate_helm" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_plate_legs" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_praetor_chest" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_praetor_helm" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_praetor_legs" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_ranger_chest" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_ranger_helm" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_ranger_legs" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_robe_chest" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_robe_helm" = "crimson cult gear, a mob drop"
+"thaumaturge:crimson_robe_legs" = "crimson cult gear, a mob drop"
+"thaumaturge:elemental_axe" = "carries primal aspects"
+"thaumaturge:elemental_hoe" = "carries primal aspects"
+"thaumaturge:elemental_pickaxe" = "carries primal aspects"
+"thaumaturge:elemental_shovel" = "carries primal aspects"
+"thaumaturge:elemental_sword" = "carries primal aspects"
+"thaumaturge:fortress_chest" = "thaumium fortress armor, with its masks"
+"thaumaturge:fortress_helm" = "thaumium fortress armor, with its masks"
+"thaumaturge:fortress_legs" = "thaumium fortress armor, with its masks"
+"thaumaturge:goggles_revealing" = "shows aspects and the aura"
+"thaumaturge:primal_crusher" = "carries primal aspects"
+"thaumaturge:traveller_boots" = "boots of the traveller"
+"thaumaturge:void_robe_chest" = "a void robe, with a vis discount"
+"thaumaturge:void_robe_helm" = "a void robe, with a vis discount"
+"thaumaturge:void_robe_legs" = "a void robe, with a vis discount"
 "tide:blazing_swordfish" = "a fish, not a sword"
 "tide:sailfish" = "a fish, not a sword"
 "tide:swordfish" = "a fish, not a sword"

@@ -1,0 +1,39 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:instrumentum"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 10,
+      "aspect": "thaumaturge:humanus"
+    }
+  ],
+  "catalyst": {
+    "item": "thaumaturge:seal_blank"
+  },
+  "components": [
+    {
+      "item": "tconstruct:hand_axe"
+    },
+    {
+      "item": "tconstruct:pickaxe"
+    },
+    {
+      "item": "tconstruct:pickadze"
+    }
+  ],
+  "instability": 1,
+  "research": {
+    "entry": "thaumaturge:seal_break"
+  },
+  "result": {
+    "Count": 1,
+    "id": "thaumaturge:seal_breaker"
+  }
+}

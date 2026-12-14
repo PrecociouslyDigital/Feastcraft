@@ -1,0 +1,48 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 50,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:praemunio"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:potentia"
+    }
+  ],
+  "catalyst": {
+    "item": "tconstruct:plate_helmet"
+  },
+  "components": [
+    {
+      "tag": "forge:plates/thaumium"
+    },
+    {
+      "tag": "forge:plates/thaumium"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "forge:ingots/gold"
+    },
+    {
+      "tag": "forge:gems/emerald"
+    }
+  ],
+  "instability": 3,
+  "research": {
+    "entry": "thaumaturge:armor_fortress"
+  },
+  "result": {
+    "Count": 1,
+    "id": "thaumaturge:fortress_helm",
+    "tag": {
+      "Damage": 0
+    }
+  }
+}

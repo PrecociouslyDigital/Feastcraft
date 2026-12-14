@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:infusion_enchantment",
+  "aspects": [
+    {
+      "amount": 100,
+      "aspect": "thaumaturge:aqua"
+    },
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:desiderium"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:enchanted_book"
+    },
+    {
+      "item": "minecraft:lead"
+    }
+  ],
+  "display_catalyst": {
+    "item": "tconstruct:hand_axe"
+  },
+  "enchantment": "collector",
+  "research": {
+    "entry": "thaumaturge:infusion_enchantment"
+  }
+}

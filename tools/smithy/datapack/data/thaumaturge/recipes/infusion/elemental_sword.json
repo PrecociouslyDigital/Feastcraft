@@ -1,0 +1,52 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:aversio"
+    },
+    {
+      "amount": 30,
+      "aspect": "thaumaturge:motus"
+    }
+  ],
+  "catalyst": {
+    "item": "tconstruct:sword"
+  },
+  "components": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "thaumaturge:essentia_crystal",
+      "nbt": "{\"thaumaturge:crystal_aspect\":{aspect:\"thaumaturge:aer\"}}"
+    },
+    {
+      "type": "forge:partial_nbt",
+      "item": "thaumaturge:essentia_crystal",
+      "nbt": "{\"thaumaturge:crystal_aspect\":{aspect:\"thaumaturge:aer\"}}"
+    },
+    {
+      "tag": "forge:nuggets/quartz"
+    },
+    {
+      "tag": "forge:planks/greatwood"
+    }
+  ],
+  "instability": 1,
+  "research": {
+    "entry": "thaumaturge:elemental_tools"
+  },
+  "result": {
+    "Count": 1,
+    "id": "thaumaturge:elemental_sword",
+    "tag": {
+      "Damage": 0,
+      "thaumaturge:infusion_enchantments": {
+        "arcing": 2
+      }
+    }
+  }
+}

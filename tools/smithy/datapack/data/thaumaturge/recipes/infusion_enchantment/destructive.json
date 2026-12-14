@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:infusion_enchantment",
+  "aspects": [
+    {
+      "amount": 250,
+      "aspect": "thaumaturge:perditio"
+    },
+    {
+      "amount": 200,
+      "aspect": "thaumaturge:aversio"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:enchanted_book"
+    },
+    {
+      "item": "minecraft:tnt"
+    }
+  ],
+  "display_catalyst": {
+    "item": "tconstruct:pickadze"
+  },
+  "enchantment": "destructive",
+  "research": {
+    "entry": "thaumaturge:infusion_enchantment"
+  }
+}

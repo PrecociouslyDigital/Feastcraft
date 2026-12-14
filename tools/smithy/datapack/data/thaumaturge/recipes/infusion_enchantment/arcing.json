@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:infusion_enchantment",
+  "aspects": [
+    {
+      "amount": 60,
+      "aspect": "thaumaturge:aer"
+    },
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:potentia"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:enchanted_book"
+    },
+    {
+      "tag": "forge:storage_blocks/redstone"
+    }
+  ],
+  "display_catalyst": {
+    "item": "tconstruct:sword"
+  },
+  "enchantment": "arcing",
+  "research": {
+    "entry": "thaumaturge:infusion_enchantment"
+  }
+}

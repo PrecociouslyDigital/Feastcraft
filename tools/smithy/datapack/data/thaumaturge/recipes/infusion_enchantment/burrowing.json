@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:infusion_enchantment",
+  "aspects": [
+    {
+      "amount": 150,
+      "aspect": "thaumaturge:terra"
+    },
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:sensus"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:enchanted_book"
+    },
+    {
+      "item": "minecraft:rabbit_foot"
+    }
+  ],
+  "display_catalyst": {
+    "item": "tconstruct:hand_axe"
+  },
+  "enchantment": "burrowing",
+  "research": {
+    "entry": "thaumaturge:infusion_enchantment"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:infusion_enchantment",
+  "aspects": [
+    {
+      "amount": 80,
+      "aspect": "thaumaturge:lux"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:enchanted_book"
+    },
+    {
+      "tag": "thaumaturge:nitors"
+    }
+  ],
+  "display_catalyst": {
+    "item": "tconstruct:pickaxe"
+  },
+  "enchantment": "lamplight",
+  "research": {
+    "entry": "thaumaturge:infusion_enchantment"
+  }
+}

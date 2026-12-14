@@ -1,0 +1,34 @@
+{
+  "type": "thaumaturge:runic_augment",
+  "aspects": [
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:praemunio"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:vitreus"
+    },
+    {
+      "amount": 20,
+      "aspect": "thaumaturge:potentia"
+    }
+  ],
+  "components": [
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "tag": "forge:gems/amber"
+    }
+  ],
+  "display_catalyst": {
+    "item": "tconstruct:plate_chestplate"
+  },
+  "per_level": {
+    "tag": "forge:gems/amber"
+  },
+  "research": {
+    "entry": "thaumaturge:runic_shielding"
+  }
+}

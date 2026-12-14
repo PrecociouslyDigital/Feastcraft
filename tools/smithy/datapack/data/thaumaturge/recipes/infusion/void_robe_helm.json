@@ -1,0 +1,63 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:sensus"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:praemunio"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:potentia"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:alienis"
+    },
+    {
+      "amount": 25,
+      "aspect": "thaumaturge:vacuos"
+    }
+  ],
+  "catalyst": {
+    "item": "tconstruct:plate_helmet"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:goggles_revealing"
+    },
+    {
+      "item": "thaumaturge:fabric"
+    },
+    {
+      "item": "thaumaturge:fabric"
+    },
+    {
+      "item": "thaumaturge:salis_mundus"
+    },
+    {
+      "item": "thaumaturge:fabric"
+    },
+    {
+      "item": "thaumaturge:fabric"
+    }
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "thaumaturge:void_robe_armor"
+  },
+  "result": {
+    "Count": 1,
+    "id": "thaumaturge:void_robe_helm",
+    "tag": {
+      "Damage": 0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:infusion_enchantment",
+  "aspects": [
+    {
+      "amount": 60,
+      "aspect": "thaumaturge:vitium"
+    },
+    {
+      "amount": 40,
+      "aspect": "thaumaturge:bestia"
+    }
+  ],
+  "components": [
+    {
+      "item": "minecraft:enchanted_book"
+    },
+    {
+      "item": "thaumaturge:essentia_crystal"
+    }
+  ],
+  "display_catalyst": {
+    "item": "tconstruct:sword"
+  },
+  "enchantment": "essence",
+  "research": {
+    "entry": "thaumaturge:infusion_enchantment"
+  }
+}

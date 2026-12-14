@@ -1,0 +1,34 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:perditio"
+    }
+  ],
+  "key": {
+    "A": {
+      "item": "tconstruct:hand_axe"
+    },
+    "P": {
+      "item": "tconstruct:pickaxe"
+    },
+    "S": {
+      "item": "thaumaturge:thaumometer"
+    },
+    "T": {
+      "item": "thaumaturge:table_wood"
+    }
+  },
+  "pattern": [
+    " S ",
+    "ATP"
+  ],
+  "research": {
+    "entry": "thaumaturge:deconstructor"
+  },
+  "result": {
+    "Count": 1,
+    "id": "thaumaturge:deconstruction_table"
+  },
+  "vis": 20
+}
