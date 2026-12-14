@@ -1,4 +1,4 @@
-"""`uv run python -m thaumcompat biomes --instance <dir>`, and `install --instance <dir>`."""
+"""`uv run python -m thaumcompat aspects`, and `install --instance <dir>`."""
 
 import argparse
 import dataclasses
@@ -8,7 +8,7 @@ from pathlib import Path
 
 import packexport
 
-from . import biomes, budget, derive, emit, questions, raw, tables
+from . import derive, emit, questions, raw, tables
 
 HERE = Path(__file__).resolve().parent.parent
 DATAPACK = HERE / "datapack"
@@ -21,30 +21,28 @@ INSTALLED_AS = Path("config/openloader/data/feastcraft_thaumcraft_compat")
 
 def aspects(export_dir: Path) -> None:
     loaded = packexport.load(export_dir)
+    # The export counts this datapack's entries as Thaumaturge's own; work them out afresh instead.
+    ours = emit.declared(DATAPACK)
+    loaded = dataclasses.replace(loaded, known={s: a for s, a in loaded.known.items() if s not in ours})
     hand = tables.hand(HERE / "aspects.toml", loaded)
     tag_parents = tables.tag_parents(HERE / "tags.toml", loaded)
     loaded = dataclasses.replace(loaded, known=loaded.known | tables.known(HERE / "aspects.toml", loaded))
     before_asking = derive.resolve(loaded, hand, tag_parents, {})
-    uses = raw.uses(loaded)
-    raw_materials = raw.raw_materials(loaded, before_asking)
-    kept = budget.kept(loaded, before_asking, raw_materials, uses)
-    blocks = budget.block_items(loaded)
-    to_ask = [s for s in raw_materials if s.id not in blocks or s.id in kept]
+    to_ask = raw.raw_materials(loaded, before_asking)
 
     asked, waiting, referenced = ask(loaded, to_ask)
     resolved = derive.resolve(loaded, hand, tag_parents, asked)
-    entries = emit.entries(loaded, resolved, kept)
+    entries = emit.written(loaded, resolved)
     emit.write(DATAPACK, entries)
-    emit.report(REPORT, loaded, resolved, set(to_ask), kept)
+    emit.report(REPORT, loaded, resolved, set(to_ask))
     STORE.settle(waiting, referenced)
 
-    steps = Counter(type(r).__name__ if not isinstance(r, derive.Asked) else r.model for r in resolved.values())
-    print(f"{len(entries)} entries ({', '.join(f'{n} {k}' for k, n in sorted(steps.items()))}); "
-          f"{len(to_ask)} raw materials; {len(kept)} block items, {sum(len(blocks[i]) for i in kept)} blocks, in the budget")
+    steps = Counter(type(r).__name__ if not isinstance(r, derive.Asked) else r.model for s, r in resolved.items() if s in entries)
+    print(f"{len(entries)} entries ({', '.join(f'{n} {k}' for k, n in sorted(steps.items()))}); {len(to_ask)} raw materials")
     if waiting:
         tool = HERE.relative_to(REPO)
         print(f"{len(waiting)} requests wait in {STORE.pending.relative_to(HERE)}. From the repo root, send them with")
-        print(f'  secretspec run --reason "Thaumcraft aspects" -- {tool}/decide.sh {tool}/decisions {tool}/build/pending')
+        print(f'  secretspec run --reason "Thaumaturge aspects" -- {tool}/decide.sh {tool}/decisions {tool}/build/pending')
         print("then run this again.")
 
 
@@ -74,17 +72,13 @@ def ask(loaded: packexport.Export, subjects: list[packexport.Subject]) -> tuple[
 def main() -> None:
     parser = argparse.ArgumentParser(prog="thaumcompat")
     commands = parser.add_subparsers(dest="command", required=True)
-    biomes_command = commands.add_parser("biomes", help="cut Thaumcraft's biomes into Terralith's overworld")
-    biomes_command.add_argument("--instance", type=Path, required=True)
     aspects_command = commands.add_parser("aspects", help="work out aspects and write them into the datapack")
     aspects_command.add_argument("--export", type=Path, default=EXPORT)
     install_command = commands.add_parser("install", help="copy the datapack into an instance's Open Loader folder")
     install_command.add_argument("--instance", type=Path, required=True)
     args = parser.parse_args()
 
-    if args.command == "biomes":
-        print(f"{biomes.write(args.instance, DATAPACK)} biome entries in the overworld")
-    elif args.command == "aspects":
+    if args.command == "aspects":
         aspects(args.export)
     elif args.command == "install":
         target = args.instance / INSTALLED_AS

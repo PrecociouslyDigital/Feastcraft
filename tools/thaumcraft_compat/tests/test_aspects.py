@@ -1,7 +1,11 @@
+import dataclasses
+import random
+import tempfile
 import unittest
-from collections import Counter
+from pathlib import Path
 
-from thaumcompat import budget, derive, emit, raw
+from thaumcompat import derive, emit, raw
+from thaumcompat.aspects import ASPECTS
 from thaumcompat.derive import Crafted, Hand, Inherits, Listed, Tag
 from packexport import Aspects, Export, Recipe, Subject
 
@@ -10,13 +14,13 @@ VANILLA: dict[str, Aspects] = {
     "minecraft:coal": {"ignis": 2, "potentia": 2},
     "minecraft:brick": {"ignis": 1, "terra": 1},
     "minecraft:bricks": {"ignis": 3, "terra": 3},
-    "minecraft:oak_planks": {"arbor": 1},
+    "minecraft:oak_planks": {"herba": 1},
     "minecraft:stone": {"terra": 2},
 }
 
 
-def recipe(id: str, result: str, count: int, *slots: str) -> Recipe:
-    return Recipe(id, "minecraft:crafting_shapeless", result, count, tuple(((item, 1),) for item in slots))
+def recipe(id: str, result: str, count: int, *slots: str, type: str = "minecraft:crafting") -> Recipe:
+    return Recipe(id, "mod:serializer", type, result, count, tuple(((item, 1),) for item in slots))
 
 
 def make_export(items: list[str], recipes: list[Recipe] = [], tags: dict[str, frozenset[str]] = {},
@@ -35,14 +39,14 @@ def make_export(items: list[str], recipes: list[Recipe] = [], tags: dict[str, fr
 
 
 class CraftingTests(unittest.TestCase):
-    def test_reproduces_values_thaumcraft_derives_itself(self) -> None:
+    def test_reproduces_values_thaumaturge_derives_itself(self) -> None:
         known = dict(VANILLA)
         self.assertEqual({"metallum": 21}, derive.crafted(recipe("cauldron", "x", 1, *["minecraft:iron_ingot"] * 7), known))
         self.assertEqual({"ignis": 13, "potentia": 13}, derive.crafted(recipe("coal_block", "x", 1, *["minecraft:coal"] * 9), known))
         self.assertEqual({"ignis": 3, "terra": 3}, derive.crafted(recipe("brick_stairs", "x", 4, *["minecraft:bricks"] * 6), known))
 
     def test_caps_each_aspect(self) -> None:
-        self.assertEqual({"metallum": 64}, derive.crafted(recipe("big", "x", 1, *["minecraft:iron_ingot"] * 30), dict(VANILLA)))
+        self.assertEqual({"metallum": 500}, derive.crafted(recipe("big", "x", 1, *["minecraft:iron_ingot"] * 200), dict(VANILLA)))
 
     def test_takes_the_cheapest_recipe(self) -> None:
         export = make_export(["mod:thing"], [
@@ -79,8 +83,8 @@ class PrecedenceTests(unittest.TestCase):
         self.assertEqual(Tag("minecraft:planks", "minecraft:oak_planks"), derive.resolve(self.export, {}, self.tags, {})[self.planks])
 
     def test_a_hand_entry_beats_a_tag(self) -> None:
-        hand = {self.planks: Listed({"arbor": 2})}
-        self.assertEqual(Hand(Listed({"arbor": 2})), derive.resolve(self.export, hand, self.tags, {})[self.planks])
+        hand = {self.planks: Listed({"herba": 2})}
+        self.assertEqual(Hand(Listed({"herba": 2})), derive.resolve(self.export, hand, self.tags, {})[self.planks])
 
     def test_an_answer_only_counts_where_no_recipe_does(self) -> None:
         answer = derive.Asked("jev", {"aer": 1})
@@ -88,44 +92,43 @@ class PrecedenceTests(unittest.TestCase):
         self.assertIsInstance(resolved[self.planks], Crafted)
 
 
-class BudgetTests(unittest.TestCase):
-    def test_the_budget_holds_and_raw_blocks_come_first(self) -> None:
-        crafted = [f"mod:crafted_{i}" for i in range(budget.BLOCK_BUDGET)]
-        raws = [f"mod:raw_{i}" for i in range(10)]
-        items = crafted + raws
-        blocks: dict[str, str | None] = {id: id for id in items}
-        blocks |= {f"{id}_on_a_wall": id for id in crafted[::2]}
-        export = make_export(items, [recipe(id, id, 1, "minecraft:stone") for id in crafted], blocks=blocks)
-        resolved = derive.resolve(export, {}, {}, {})
-        raw_materials = raw.raw_materials(export, resolved)
-        kept = budget.kept(export, resolved, raw_materials, Counter())
-        blocks_kept = [block for block, item in blocks.items() if item in kept]
-        self.assertGreaterEqual(budget.BLOCK_BUDGET, len(blocks_kept))
-        self.assertLess(budget.BLOCK_BUDGET - 2, len(blocks_kept))
-        self.assertTrue(set(raws) <= kept)
+class KnownTests(unittest.TestCase):
+    def test_what_thaumaturge_knows_is_not_a_subject_unless_written_by_hand(self) -> None:
+        export = make_export(["mod:known", "mod:other"])
+        known = Subject("item", "mod:known")
+        export = dataclasses.replace(export, known={**export.known, known: {"terra": 5}})
+        self.assertNotIn(known, derive.subjects(export))
+        hand = {known: Listed({"ordo": 5})}
+        self.assertEqual({known: {"ordo": 5}}, emit.written(export, derive.resolve(export, hand, {}, {})))
 
 
 class EmitTests(unittest.TestCase):
-    def test_every_emitted_id_and_parent_exists(self) -> None:
-        export = make_export(["mod:planks", "mod:brick_thing"],
-                             [recipe("thing", "mod:brick_thing", 1, "minecraft:brick", "minecraft:brick")],
-                             tags={"minecraft:planks": frozenset({"mod:planks"})},
-                             blocks={"mod:planks": "mod:planks", "minecraft:oak_planks": "minecraft:oak_planks"})
-        resolved = derive.resolve(export, {}, {"item": {"minecraft:planks": "minecraft:oak_planks"}}, {})
-        entries = emit.entries(export, resolved, {"mod:planks"})
-        self.assertEqual(3, len(entries))
-        for entry in entries:
-            kind = next(k for k in ("item", "block", "entity") if k in entry)
-            ids = [entry[kind]] + ([entry["parent"]] if "parent" in entry else [])
-            existing = export.blocks if kind == "block" else export.items
-            self.assertTrue(all(id in existing for id in ids), entry)
+    def test_items_thaumaturge_crafts_are_left_to_it(self) -> None:
+        export = make_export(["mod:crafted", "mod:mixed"], [
+            recipe("crafted", "mod:crafted", 1, "minecraft:stone"),
+            recipe("mixed", "mod:mixed", 1, "minecraft:stone", type="create:mixing"),
+        ])
+        written = emit.written(export, derive.resolve(export, {}, {}, {}))
+        self.assertEqual({Subject("item", "mod:mixed")}, set(written))
 
-    def test_a_block_outside_the_budget_gets_nothing(self) -> None:
-        export = make_export(["mod:planks"], tags={"minecraft:planks": frozenset({"mod:planks"})},
-                             blocks={"mod:planks": "mod:planks"})
+    def test_a_tag_parent_is_written_as_its_aspects(self) -> None:
+        export = make_export(["mod:planks"], tags={"minecraft:planks": frozenset({"mod:planks"})})
         resolved = derive.resolve(export, {}, {"item": {"minecraft:planks": "minecraft:oak_planks"}}, {})
-        self.assertEqual([], emit.entries(export, resolved, set()))
         self.assertEqual(Inherits("minecraft:oak_planks"), derive.value(resolved[Subject("item", "mod:planks")]))
+        self.assertEqual({Subject("item", "mod:planks"): {"herba": 1}}, emit.written(export, resolved))
+
+    def test_what_is_written_is_what_is_declared(self) -> None:
+        for seed in range(50):
+            rng = random.Random(seed)
+            entries = {
+                Subject(rng.choice(["item", "entity"]), f"mod{rng.randrange(3)}:s{i}"): {
+                    aspect: rng.randrange(1, 20) for aspect in rng.sample(sorted(ASPECTS), rng.randrange(1, 5))
+                }
+                for i in range(rng.randrange(30))
+            }
+            with tempfile.TemporaryDirectory() as datapack:
+                emit.write(Path(datapack), entries)
+                self.assertEqual(set(entries), emit.declared(Path(datapack)))
 
 
 if __name__ == "__main__":

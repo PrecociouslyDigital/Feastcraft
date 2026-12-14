@@ -52,11 +52,11 @@ class RequestTests(unittest.TestCase):
 class AspectTests(unittest.TestCase):
     def test_keeps_at_most_four_likely_aspects_with_amounts_by_probability(self) -> None:
         p = dict.fromkeys(ASPECTS, 0.1) | {"metallum": 0.97, "terra": 0.8, "ignis": 0.6, "aqua": 0.55, "aer": 0.52}
-        self.assertEqual({"metallum": 4, "terra": 3, "ignis": 1, "aqua": 1}, questions.aspects(p))
+        self.assertEqual({"metallum": 15, "terra": 10, "ignis": 2, "aqua": 2}, questions.aspects(p))
 
     def test_with_nothing_likely_keeps_the_best_guess(self) -> None:
         p = dict.fromkeys(ASPECTS, 0.1) | {"herba": 0.3}
-        self.assertEqual({"herba": 1}, questions.aspects(p))
+        self.assertEqual({"herba": 2}, questions.aspects(p))
         self.assertTrue(questions.unsure(p))
 
 

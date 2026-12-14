@@ -21,10 +21,13 @@ MAX_OPTIONS = 512
 MOST_SUBJECTS = 4
 MOST_TAGS = 12
 MOST_ASPECTS = 4
+# The amount for each step of confidence, on Thaumaturge's scale: a raw material's main aspect is
+# usually 5, a strong one 10 or 15.
+AMOUNTS = (2, 5, 10, 15)
 LETTERS = "abcdefgh"
 
 ABOUT = (
-    "Thaumcraft says what a thing is made of or stands for with aspects. Each subject is a Minecraft item "
+    "Thaumaturge says what a thing is made of or stands for with aspects. Each subject is a Minecraft item "
     "or mob from a mod. Each question asks whether one subject has one aspect, and aspects says what each "
     "aspect covers. Most things have two to four aspects."
 )
@@ -112,13 +115,13 @@ def probabilities(request: Request, answers: Mapping[str, Any]) -> dict[Subject,
 
 
 def aspects(probabilities: Mapping[str, float]) -> Aspects:
-    """The most probable aspects over even odds, at most four, with amounts from 1 to 4 by probability.
+    """The most probable aspects over even odds, at most four, with amounts from AMOUNTS by probability.
 
-    With none over even odds, the single most probable aspect at 1.
+    With none over even odds, the single most probable aspect at the smallest amount.
     """
     ranked = sorted(probabilities.items(), key=lambda pair: (-pair[1], pair[0]))
     likely = [(aspect, p) for aspect, p in ranked[:MOST_ASPECTS] if p >= 0.5] or ranked[:1]
-    return dict(sorted((aspect, max(1, min(4, 1 + int((p - 0.5) / 0.125)))) for aspect, p in likely))
+    return dict(sorted((aspect, AMOUNTS[max(0, min(3, int((p - 0.5) / 0.125)))]) for aspect, p in likely))
 
 
 def unsure(probabilities: Mapping[str, float]) -> bool:

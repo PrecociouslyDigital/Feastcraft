@@ -26,7 +26,7 @@ def _aspects_or_parent(where: str, raw: Any) -> Value:
         raise TableError(f"{where} needs aspects or a parent")
     unknown = sorted(set(raw) - set(ASPECTS))
     if unknown:
-        raise TableError(f"{where} has aspects Thaumcraft doesn't: {', '.join(unknown)}")
+        raise TableError(f"{where} has aspects Thaumaturge doesn't: {', '.join(unknown)}")
     if any(not isinstance(amount, int) or amount < 1 for amount in raw.values()):
         raise TableError(f"{where} needs whole amounts of at least 1")
     return Listed(dict(sorted(raw.items())))
@@ -52,7 +52,7 @@ def hand(path: Path, export: Export) -> dict[Subject, Value]:
                 raise TableError(f"{path.name}: the game has no {subject}")
             value = _aspects_or_parent(f"{path.name}: {subject}", raw)
             if isinstance(value, Inherits) and Subject(kind, value.parent) not in export.known:
-                raise TableError(f"{path.name}: {subject} copies {value.parent}, which Thaumcraft gives no aspects")
+                raise TableError(f"{path.name}: {subject} copies {value.parent}, which Thaumaturge gives no aspects")
             out[subject] = value
     return out
 
@@ -63,7 +63,7 @@ def tag_parents(path: Path, export: Export) -> dict[str, dict[str, str]]:
         kind = _kind(path, table)
         for tag, parent in entries.items():
             if Subject(kind, parent) not in export.known:
-                raise TableError(f"{path.name}: {tag} copies {parent}, which Thaumcraft gives no aspects")
+                raise TableError(f"{path.name}: {tag} copies {parent}, which Thaumaturge gives no aspects")
         out[kind] = dict(entries)
     return out
 
@@ -76,7 +76,7 @@ def known(path: Path, export: Export) -> dict[Subject, Aspects]:
         if id not in export.items:
             raise TableError(f"{path.name}: the game has no {subject}")
         if subject in export.known:
-            raise TableError(f"{path.name}: [known] has {id}, which Thaumcraft already gives aspects")
+            raise TableError(f"{path.name}: [known] has {id}, which Thaumaturge already gives aspects")
         value = _aspects_or_parent(f"{path.name}: {subject}", raw)
         if not isinstance(value, Listed):
             raise TableError(f"{path.name}: [known] lists aspects, not parents")

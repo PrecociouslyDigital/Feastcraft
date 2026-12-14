@@ -9,10 +9,20 @@ from dataclasses import dataclass
 
 from packexport import Aspects, Export, Recipe, Subject
 
-# Namespaces whose aspects Thaumcraft already settles.
-SETTLED = ("minecraft", "thaumcraft")
+# Namespaces whose aspects Thaumaturge already settles.
+SETTLED = ("minecraft", "thaumaturge")
 CRAFTING_KEEPS = 0.75
-MOST_OF_AN_ASPECT = 64
+MOST_OF_AN_ASPECT = 500
+# The recipe types Thaumaturge works out aspects from by itself.
+THAUMATURGE_READS = frozenset({
+    "minecraft:crafting",
+    "minecraft:smelting",
+    "minecraft:blasting",
+    "minecraft:smoking",
+    "minecraft:campfire_cooking",
+    "minecraft:stonecutting",
+    "minecraft:smithing",
+})
 
 
 @dataclass(frozen=True)
@@ -63,14 +73,19 @@ def value(resolution: Resolution) -> Value:
 
 
 def subjects(export: Export) -> list[Subject]:
-    """Everything outside vanilla and Thaumcraft that could have aspects."""
+    """Every item and mob outside vanilla and Thaumaturge that the export lists no aspects for."""
     items = [Subject("item", id) for id in export.items if id.split(":")[0] not in SETTLED]
     mobs = [Subject("entity", id) for id in export.mobs if id.split(":")[0] not in SETTLED]
-    return sorted(items + mobs, key=lambda s: (s.kind, s.id))
+    return sorted((s for s in items + mobs if s not in export.known), key=lambda s: (s.kind, s.id))
+
+
+def thaumaturge_crafts(export: Export, item: str) -> bool:
+    """Whether a recipe Thaumaturge reads makes the item, so Thaumaturge works out its aspects in game."""
+    return any(recipe.result == item and recipe.type in THAUMATURGE_READS for recipe in export.recipes)
 
 
 def crafted(recipe: Recipe, known: Mapping[str, Aspects]) -> Aspects | None:
-    """Thaumcraft's rule: three quarters of the ingredients' aspects, shared among the results."""
+    """Thaumaturge's rule: three quarters of the ingredients' aspects, shared among the results."""
     total: dict[str, int] = defaultdict(int)
     for slot in recipe.slots:
         options = [(known[item], count) for item, count in slot if item in known]
@@ -112,11 +127,13 @@ def resolve(
     tag_parents: Mapping[str, Mapping[str, str]],
     asked: Mapping[Subject, Asked],
 ) -> dict[Subject, Resolution]:
-    """Each subject's resolution, if any step gives one. Subjects left out are raw materials still to ask about."""
-    out: dict[Subject, Resolution] = {}
+    """Each subject's resolution, if any step gives one. Subjects left out are raw materials still to ask about.
+
+    Hand entries cover any item or mob, including ones Thaumaturge already gives aspects.
+    """
+    out: dict[Subject, Resolution] = {subject: Hand(value) for subject, value in hand.items()}
     for subject in subjects(export):
-        if subject in hand:
-            out[subject] = Hand(hand[subject])
+        if subject in out:
             continue
         tags = set(export.tags_of(subject))
         for tag, parent in tag_parents.get(subject.kind, {}).items():
