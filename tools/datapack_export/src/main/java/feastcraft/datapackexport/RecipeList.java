@@ -67,6 +67,7 @@ final class RecipeList {
                     .filter(stack -> !stack.isEmpty())
                     .map(stack -> stack.getCount() == 1 ? key(stack) : key(stack) + "*" + stack.getCount())
                     .distinct()
+                    .sorted()
                     .collect(Collectors.joining("|"));
         } catch (RuntimeException e) {
             return "";

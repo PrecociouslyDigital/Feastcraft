@@ -32,7 +32,8 @@ run takes about as long as the pack takes to start. The game window does open.
   out from recipes: `item	minecraft:iron_ingot	metallum:15`.
 - `recipes.tsv` lists the recipes the game is left with once it has loaded those files: id,
   serializer, recipe type such as `minecraft:crafting`, result item and count, then the
-  ingredients. Each ingredient lists the items that fit it with `|` between them, tags already expanded, and ingredients are space separated.
+  ingredients. Each ingredient lists the items that fit it in id order with `|` between them,
+  tags already expanded, and ingredients are space separated.
   Conditions have been applied, and so has anything a mod does to the loaded recipes, such as
   Cookbook of Babel withdrawing other mods' recipes for food it makes. A recipe file in `data/` can
   therefore have no line here.
