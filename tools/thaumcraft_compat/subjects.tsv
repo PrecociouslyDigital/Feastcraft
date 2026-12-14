@@ -597,14 +597,12 @@ item	abnormals_delight:duck_fillet		none
 item	abnormals_delight:duck_noodles		none		
 item	abnormals_delight:escargot		none		
 item	abnormals_delight:mint_cake_slice		none		
-item	abnormals_delight:necromium_knife		raw		
 item	abnormals_delight:passion_aloe_nectar		none		
 item	abnormals_delight:perch_slice	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
 item	abnormals_delight:perch_with_mushrooms		none		
 item	abnormals_delight:pickerelweed_juice		none		
 item	abnormals_delight:pike_slice	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
 item	abnormals_delight:pike_with_beetroot		none		
-item	abnormals_delight:silver_knife		raw		
 item	abnormals_delight:slabdish	aqua:3 aversio:6 herba:8 sensus:3 victus:1	recipe	abnormals_delight:environmental/cooking/slabdish	
 item	abnormals_delight:strawberry_cake_slice		none		
 item	abnormals_delight:vanilla_cake_slice		none		
@@ -1344,7 +1342,7 @@ item	apotheosis:boss_summoner		raw
 item	apotheosis:broadhead_arrow	metallum:1	recipe	apotheosis:fletching/broadhead_arrow	
 item	apotheosis:common_material		raw		
 item	apotheosis:deepshelf		raw		
-item	apotheosis:diamond_mining_arrow		none		
+item	apotheosis:diamond_mining_arrow	desiderium:1 vitreus:1	recipe	apotheosis:fletching/diamond_mining_arrow	
 item	apotheosis:ender_library		raw		
 item	apotheosis:epic_material		raw		
 item	apotheosis:explosive_arrow	alkimia:3 aversio:3 ignis:15 perditio:11	recipe	apotheosis:fletching/explosive_arrow	
@@ -1355,7 +1353,7 @@ item	apotheosis:improved_scrap_tome		raw
 item	apotheosis:infused_breath		raw		
 item	apotheosis:infused_hellshelf		raw		
 item	apotheosis:infused_seashelf		raw		
-item	apotheosis:iron_mining_arrow		none		
+item	apotheosis:iron_mining_arrow	metallum:2	recipe	apotheosis:fletching/iron_mining_arrow	
 item	apotheosis:mythic_material		raw		
 item	apotheosis:obsidian_arrow		none		
 item	apotheosis:rare_material		raw		
@@ -1395,7 +1393,6 @@ item	aquaculture:carp	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft
 item	aquaculture:carp_bucket		raw		
 item	aquaculture:catfish	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
 item	aquaculture:catfish_bucket		raw		
-item	aquaculture:diamond_fillet_knife		raw		
 item	aquaculture:driftwood		raw		
 item	aquaculture:farmland		raw		
 item	aquaculture:fish_bones		raw		
@@ -1403,9 +1400,7 @@ item	aquaculture:fish_fillet_cooked		none
 item	aquaculture:fish_fillet_raw		raw		
 item	aquaculture:gar	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
 item	aquaculture:gar_bucket		raw		
-item	aquaculture:gold_fillet_knife		raw		
 item	aquaculture:goldfish		raw		
-item	aquaculture:iron_fillet_knife		raw		
 item	aquaculture:jellyfish		raw		
 item	aquaculture:jellyfish_bucket		raw		
 item	aquaculture:leech		raw		
@@ -1415,8 +1410,7 @@ item	aquaculture:minnow	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecra
 item	aquaculture:minnow_bucket		raw		
 item	aquaculture:muskellunge	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
 item	aquaculture:muskellunge_bucket		raw		
-item	aquaculture:neptunium_fillet_knife		raw		
-item	aquaculture:neptunium_nugget		none		
+item	aquaculture:neptunium_nugget	instrumentum:1	recipe	aquaculture:neptunium_nugget	Thaumaturge works this out in game
 item	aquaculture:pacific_halibut	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
 item	aquaculture:pacific_halibut_bucket		raw		
 item	aquaculture:perch	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
@@ -1437,7 +1431,6 @@ item	aquaculture:smallmouth_bass	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -
 item	aquaculture:smallmouth_bass_bucket		raw		
 item	aquaculture:starshell_turtle		raw		
 item	aquaculture:starshell_turtle_spawn_egg		none		
-item	aquaculture:stone_fillet_knife		raw		
 item	aquaculture:synodontis	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
 item	aquaculture:synodontis_bucket		raw		
 item	aquaculture:tambaqui	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
@@ -1446,7 +1439,6 @@ item	aquaculture:tin_can		raw
 item	aquaculture:treasure_chest		raw		
 item	aquaculture:tuna	aqua:5 bestia:5 victus:5	tag	forge:raw_fishes -> minecraft:cod	
 item	aquaculture:tuna_bucket		raw		
-item	aquaculture:wooden_fillet_knife		raw		
 item	aquaculture:worm		raw		
 item	aquamirae:abyssal_amethyst		raw		
 item	aquamirae:abyssal_scyphoid_spawn_egg		none		
@@ -1541,7 +1533,6 @@ item	artifacts:villager_hat		raw
 item	artifacts:whoopee_cushion		raw		
 item	atmospheric:agave		raw		
 item	atmospheric:aloe_bundle		none		
-item	atmospheric:aloe_gel_block	metallum:1 vacuos:2	recipe	create_central_kitchen:crafting/aloe_gel_block_from_bucket	Thaumaturge works this out in game
 item	atmospheric:aloe_kernels	herba:5 victus:1	tag	forge:seeds -> minecraft:wheat_seeds	
 item	atmospheric:aloe_leaves		raw		
 item	atmospheric:arid_sprouts		raw		
@@ -1768,7 +1759,6 @@ item	biomesoplentydelight:flesh	humanus:11 perditio:11 victus:11	recipe	biomesop
 item	biomesoplentydelight:glowworm_ice_cream		none		
 item	biomesoplentydelight:glowworm_jem		none		
 item	biomesoplentydelight:rose_quartz_icecream		none		
-item	biomesoplentydelight:rose_quartz_knife		raw		
 item	biomesoplentydelight:rose_quartz_shake		none		
 item	biomesoplentydelight:rose_quartz_shard		none		
 item	biomesoplentydelight:spider_egg_sandwich		raw		
@@ -2167,7 +2157,7 @@ item	botania:metamorphic_taiga_stone_slab	terra:1	tag	minecraft:slabs -> minecra
 item	botania:metamorphic_taiga_stone_stairs	terra:5	tag	minecraft:stairs -> minecraft:stone_stairs	
 item	botania:metamorphic_taiga_stone_wall	perditio:1 terra:3	tag	minecraft:walls -> minecraft:cobblestone_wall	
 item	botania:mutated_grass		raw		
-item	botania:mycelium_seeds	herba:3 ignis:1 tenebrae:1	recipe	botania:mana_infusion/mycel_seeds	
+item	botania:mycelium_seeds	herba:3 tenebrae:1 terra:1	recipe	botania:mana_infusion/mycel_seeds	
 item	botania:odin_ring		raw		
 item	botania:open_bucket		none		
 item	botania:orange_double_flower	aer:1 herba:5 sensus:5 victus:1	tag	minecraft:tall_flowers -> minecraft:sunflower	
@@ -2331,7 +2321,7 @@ item	caverns_and_chasms:golden_powder_snow_bucket		raw
 item	caverns_and_chasms:golden_water_bucket		raw		
 item	caverns_and_chasms:grainy_cave_growths		raw		
 item	caverns_and_chasms:grazer_spawn_egg		none		
-item	caverns_and_chasms:hold_plate	instrumentum:1	recipe	caverns_and_chasms:hold_plate	Thaumaturge works this out in game
+item	caverns_and_chasms:hold_plate	herba:1	recipe	caverns_and_chasms:hold_plate	Thaumaturge works this out in game
 item	caverns_and_chasms:impact_potion		raw		
 item	caverns_and_chasms:iron_ingot_placed		raw		
 item	caverns_and_chasms:lost_goat_horn		raw		
@@ -2349,7 +2339,7 @@ item	caverns_and_chasms:oxidized_copper_horse_armor		raw
 item	caverns_and_chasms:oxidized_copper_ingot_placed		raw		
 item	caverns_and_chasms:oxidized_copper_lantern		raw		
 item	caverns_and_chasms:oxidized_copper_rail		raw		
-item	caverns_and_chasms:packing_container	instrumentum:5	recipe	caverns_and_chasms:packing_container	Thaumaturge works this out in game
+item	caverns_and_chasms:packing_container	herba:5	recipe	caverns_and_chasms:packing_container	Thaumaturge works this out in game
 item	caverns_and_chasms:peeper_head		raw		
 item	caverns_and_chasms:peeper_spawn_egg		none		
 item	caverns_and_chasms:polished_rhyolite		none		
@@ -2369,7 +2359,7 @@ item	caverns_and_chasms:rhyolite_bricks		none
 item	caverns_and_chasms:rhyolite_slab	terra:1	tag	minecraft:slabs -> minecraft:stone_slab	
 item	caverns_and_chasms:rhyolite_stairs	terra:5	tag	minecraft:stairs -> minecraft:stone_stairs	
 item	caverns_and_chasms:rhyolite_wall	perditio:1 terra:3	tag	minecraft:walls -> minecraft:cobblestone_wall	
-item	caverns_and_chasms:roller_door	instrumentum:1	recipe	caverns_and_chasms:roller_door	Thaumaturge works this out in game
+item	caverns_and_chasms:roller_door	herba:1	recipe	caverns_and_chasms:roller_door	Thaumaturge works this out in game
 item	caverns_and_chasms:saddled_egg		raw		
 item	caverns_and_chasms:saddled_grazer_spawn_egg		none		
 item	caverns_and_chasms:silver_horse_armor		raw		
@@ -2384,14 +2374,14 @@ item	caverns_and_chasms:spinel_brick_wall	perditio:1 terra:3	tag	minecraft:walls
 item	caverns_and_chasms:spinel_bricks		none		
 item	caverns_and_chasms:spinel_ore		raw		
 item	caverns_and_chasms:spinel_pillar		none		
-item	caverns_and_chasms:storage_duct	instrumentum:12	recipe	caverns_and_chasms:storage_duct	Thaumaturge works this out in game
-item	caverns_and_chasms:storage_duct_hatch	instrumentum:4	recipe	caverns_and_chasms:storage_duct_hatch	Thaumaturge works this out in game
+item	caverns_and_chasms:storage_duct	herba:12	recipe	caverns_and_chasms:storage_duct	Thaumaturge works this out in game
+item	caverns_and_chasms:storage_duct_hatch	herba:4	recipe	caverns_and_chasms:storage_duct_hatch	Thaumaturge works this out in game
 item	caverns_and_chasms:tether_potion		raw		
 item	caverns_and_chasms:tin_bars		none		
-item	caverns_and_chasms:tin_block	instrumentum:6	recipe	caverns_and_chasms:tin_block	Thaumaturge works this out in game
+item	caverns_and_chasms:tin_block		none		
 item	caverns_and_chasms:tin_brick_slab	terra:1	tag	minecraft:slabs -> minecraft:stone_slab	
 item	caverns_and_chasms:tin_chain		none		
-item	caverns_and_chasms:tin_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/tin/ingot_gold_cast	Thaumaturge works this out in game
+item	caverns_and_chasms:tin_ingot		none		
 item	caverns_and_chasms:tin_ingot_placed		raw		
 item	caverns_and_chasms:tin_nugget		none		
 item	caverns_and_chasms:tin_ore		raw		
@@ -5295,7 +5285,6 @@ item	croptopia:kale_chips	herba:1 vacuos:9	recipe	croptopia:kale_chips
 item	croptopia:kale_seed	herba:5 victus:1	tag	forge:seeds -> minecraft:wheat_seeds	
 item	croptopia:kiwi	herba:5 victus:5	tag	forge:fruits -> minecraft:apple	
 item	croptopia:kiwi_seed	herba:5 victus:1	tag	forge:seeds -> minecraft:wheat_seeds	
-item	croptopia:knife		raw		
 item	croptopia:kumquat	herba:5 victus:5	tag	forge:fruits -> minecraft:apple	
 item	croptopia:kumquat_crop		raw		
 item	croptopia:leek		raw		
@@ -5376,7 +5365,7 @@ item	croptopia:rhubarb_seed	herba:5 victus:1	tag	forge:seeds -> minecraft:wheat_
 item	croptopia:rice		raw		
 item	croptopia:rice_seed	herba:5 victus:1	tag	forge:seeds -> minecraft:wheat_seeds	
 item	croptopia:roasted_asparagus	herba:2 vacuos:4	recipe	croptopia:shaped_roasted_asparagus	
-item	croptopia:roasted_nuts	herba:1	recipe	croptopia:roasted_nuts	Thaumaturge works this out in game
+item	croptopia:roasted_nuts		none		
 item	croptopia:roasted_pumpkin_seeds	herba:5 vacuos:2	recipe	croptopia:roasted_pumpkin_seeds	
 item	croptopia:roasted_radishes	herba:2 vacuos:4	recipe	croptopia:shaped_roasted_radishes	
 item	croptopia:roasted_squash	herba:2 vacuos:4	recipe	croptopia:shaped_roasted_squash	
@@ -5725,26 +5714,21 @@ item	farmersdelight:cooked_mutton_chops	bestia:1 victus:1	recipe	farmersdelight:
 item	farmersdelight:cooked_rice	vacuos:1	recipe	cookbook_of_babel:fd_cooking_pot/rice_cake/boil/farmersdelight	
 item	farmersdelight:cooked_salmon_slice	bestia:5 fabrico:1 victus:5	tag	forge:cooked_fishes -> minecraft:cooked_cod	
 item	farmersdelight:debug_pumpkin_pie		raw		
-item	farmersdelight:diamond_knife		raw		
 item	farmersdelight:dog_food	bestia:3 herba:3 humanus:3 perditio:3 terra:3 victus:9	recipe	farmersdelight:cooking/dog_food	
 item	farmersdelight:dumplings	herba:1	recipe	farmersdelight:cooking/dumplings	
 item	farmersdelight:fish_stew	aversio:6 herba:2 sensus:2	recipe	farmersdelight:cooking/fish_stew	
-item	farmersdelight:flint_knife		raw		
 item	farmersdelight:fried_rice	bestia:3 herba:9 sensus:6 victus:8	recipe	farmersdelight:cooking/fried_rice	
 item	farmersdelight:full_tatami_mat		none		
 item	farmersdelight:gleaming_salad		raw		
 item	farmersdelight:glow_berry_custard	bestia:3 herba:3 lux:2 victus:7	recipe	sliceanddice:cooking/farmersdelight/cooking/glow_berry_custard_0	
-item	farmersdelight:golden_knife		raw		
 item	farmersdelight:half_tatami_mat		none		
 item	farmersdelight:ham		raw		
 item	farmersdelight:honey_glazed_ham		raw		
-item	farmersdelight:iron_knife		raw		
 item	farmersdelight:kelp_roll_slice	herba:1	recipe	farmersdelight:cutting/kelp_roll	
 item	farmersdelight:milk_bottle	vacuos:3	recipe	brewinandchewin:filling/create/milk_bottle	
 item	farmersdelight:minced_beef	bestia:1 terra:1 victus:1	recipe	farmersdelight:cutting/beef	
 item	farmersdelight:mushroom_rice	herba:15 ignis:1 sensus:3 tenebrae:3 terra:1 victus:4	recipe	farmersdelight:cooking/mushroom_rice	
 item	farmersdelight:mutton_chops	bestia:1 terra:1 victus:1	recipe	farmersdelight:cutting/mutton	
-item	farmersdelight:netherite_knife		raw		
 item	farmersdelight:noodle_soup		none		
 item	farmersdelight:onion	herba:3 sensus:3	recipe	farmersdelight:cutting/wild_onions	Thaumaturge works this out in game
 item	farmersdelight:onion_crate	herba:20 sensus:20	recipe	farmersdelight:onion_crate	Thaumaturge works this out in game
@@ -6079,7 +6063,7 @@ item	forestry:hunter_bag_woven		raw
 item	forestry:ice_shard		raw		
 item	forestry:impregnated_casing		raw		
 item	forestry:impregnated_stick		raw		
-item	forestry:ingot_bronze	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/bronze/ingot_gold_cast	Thaumaturge works this out in game
+item	forestry:ingot_bronze		none		
 item	forestry:ingot_tin	herba:1	recipe	theurgy:incubation/ingots_tin_from_alchemical_sulfur_tin	Thaumaturge works this out in game
 item	forestry:iodine_capsule		raw		
 item	forestry:jumbo_candle_rainbow		raw		
@@ -6147,7 +6131,7 @@ item	forestry:refractory_wax_bricks		none
 item	forestry:research_note		raw		
 item	forestry:resource_storage_amber		none		
 item	forestry:resource_storage_apatite	bestia:6	recipe	forestry:resource_storage_apatite	Thaumaturge works this out in game
-item	forestry:resource_storage_bronze	instrumentum:6	recipe	forestry:resource_storage_bronze	Thaumaturge works this out in game
+item	forestry:resource_storage_bronze		none		
 item	forestry:resource_storage_silicon		none		
 item	forestry:resource_storage_tin	herba:6	recipe	forestry:resource_storage_tin	Thaumaturge works this out in game
 item	forestry:royal_jelly		raw		
@@ -6161,7 +6145,7 @@ item	forestry:soldering_iron		raw
 item	forestry:stamp_1n	aqua:1 victus:1	recipe	forestry:stamp_1n	Thaumaturge works this out in game
 item	forestry:stamp_5n	aqua:1 victus:1	recipe	forestry:stamp_5n	Thaumaturge works this out in game
 item	forestry:stamp_collector		raw		
-item	forestry:sturdy_machine	instrumentum:6	recipe	forestry:sturdy_machine	Thaumaturge works this out in game
+item	forestry:sturdy_machine		none		
 item	forestry:tin_chain		none		
 item	forestry:tin_nugget		none		
 item	forestry:tin_ore		raw		
@@ -6175,7 +6159,7 @@ item	forestry:wax_brick_wall	perditio:1 terra:3	tag	minecraft:walls -> minecraft
 item	forestry:wax_bricks		none		
 item	forestry:wood_pulp		raw		
 item	forestry:woven_silk		raw		
-item	forestry:wrench	instrumentum:3	recipe	forestry:wrench	Thaumaturge works this out in game
+item	forestry:wrench		none		
 item	frostiful:biter_spawn_egg		none		
 item	frostiful:chillager_spawn_egg		none		
 item	frostiful:cold_sun_lichen		raw		
@@ -6451,7 +6435,7 @@ item	garnished:cashew_fruit		raw
 item	garnished:cashew_mixture		raw		
 item	garnished:cashew_mixture_bucket		raw		
 item	garnished:cashew_sack	herba:3	recipe	garnished:sack/cashew_sack	Thaumaturge works this out in game
-item	garnished:cashew_sorbet_scoop	herba:1	recipe	garnished:mixing/cashew_sorbet_scoop	
+item	garnished:cashew_sorbet_scoop		none		
 item	garnished:champion_omelette		raw		
 item	garnished:chestnut		none		
 item	garnished:chestnut_sack		none		
@@ -6725,7 +6709,7 @@ item	garnished:incomplete_tangle		raw
 item	garnished:incomplete_tophet_brew		raw		
 item	garnished:incomplete_weeping_tangle		raw		
 item	garnished:irate_tusk		raw		
-item	garnished:light_blue_mastic_block	aqua:13 herba:60 victus:27	recipe	garnished:compacting/mastic_resin/blocks/light_blue_from_paste	
+item	garnished:light_blue_mastic_block	aqua:13 herba:54 victus:27	recipe	garnished:compacting/mastic_resin/blocks/light_blue_from_paste	
 item	garnished:light_blue_mastic_resin_bucket		none		
 item	garnished:light_blue_zultanite		none		
 item	garnished:light_blue_zultanite_brick_slab	terra:1	tag	minecraft:slabs -> minecraft:stone_slab	
@@ -6776,7 +6760,7 @@ item	garnished:mastic_paste_brown	aqua:2 herba:9 victus:4	recipe	feastcraft:hamm
 item	garnished:mastic_paste_cyan	aqua:2 herba:9 victus:4	recipe	feastcraft:hammering/garnished/pressing/mastic_paste/cyan_mastic_paste	Thaumaturge works this out in game
 item	garnished:mastic_paste_gray	aqua:2 herba:9 victus:4	recipe	feastcraft:hammering/garnished/pressing/mastic_paste/gray_mastic_paste	Thaumaturge works this out in game
 item	garnished:mastic_paste_green	aqua:2 herba:9 victus:4	recipe	feastcraft:hammering/garnished/pressing/mastic_paste/green_mastic_paste	Thaumaturge works this out in game
-item	garnished:mastic_paste_light_blue	aqua:2 herba:9 victus:4	recipe	feastcraft:hammering/garnished/pressing/mastic_paste/light_blue_mastic_paste	Thaumaturge works this out in game
+item	garnished:mastic_paste_light_blue	aqua:2 herba:8 victus:4	recipe	feastcraft:hammering/garnished/pressing/mastic_paste/light_blue_mastic_paste	Thaumaturge works this out in game
 item	garnished:mastic_paste_light_gray	aqua:2 herba:8 victus:4	recipe	feastcraft:hammering/garnished/pressing/mastic_paste/light_gray_mastic_paste	Thaumaturge works this out in game
 item	garnished:mastic_paste_lime	aqua:2 herba:9 victus:4	recipe	feastcraft:hammering/garnished/pressing/mastic_paste/lime_mastic_paste	Thaumaturge works this out in game
 item	garnished:mastic_paste_magenta	aqua:2 herba:8 victus:4	recipe	feastcraft:hammering/garnished/pressing/mastic_paste/magenta_mastic_paste	Thaumaturge works this out in game
@@ -6794,7 +6778,7 @@ item	garnished:mastic_resin_bucket		raw
 item	garnished:mastic_resin_cyan	aqua:3 herba:12 victus:6	recipe	garnished:compacting/mastic_resin/cyan	Thaumaturge works this out in game
 item	garnished:mastic_resin_gray	aqua:3 herba:12 victus:6	recipe	garnished:compacting/mastic_resin/gray	Thaumaturge works this out in game
 item	garnished:mastic_resin_green	aqua:3 herba:12 victus:6	recipe	garnished:compacting/mastic_resin/green	Thaumaturge works this out in game
-item	garnished:mastic_resin_light_blue	aqua:3 herba:12 victus:6	recipe	garnished:compacting/mastic_resin/light_blue	Thaumaturge works this out in game
+item	garnished:mastic_resin_light_blue	aqua:3 herba:11 victus:6	recipe	garnished:compacting/mastic_resin/light_blue	Thaumaturge works this out in game
 item	garnished:mastic_resin_light_gray	aqua:3 herba:11 victus:6	recipe	garnished:compacting/mastic_resin/light_gray	Thaumaturge works this out in game
 item	garnished:mastic_resin_lime	aqua:3 herba:12 victus:6	recipe	garnished:compacting/mastic_resin/lime	Thaumaturge works this out in game
 item	garnished:mastic_resin_magenta	aqua:3 herba:11 victus:6	recipe	garnished:compacting/mastic_resin/magenta	Thaumaturge works this out in game
@@ -7434,18 +7418,18 @@ item	iceandfire:dragon_ice_spikes		none
 item	iceandfire:dragon_skull_fire		raw		
 item	iceandfire:dragon_skull_ice		raw		
 item	iceandfire:dragon_skull_lightning		raw		
-item	iceandfire:dragonarmor_dragonsteel_fire_body	instrumentum:36	recipe	iceandfire:dragonarmor_dragonsteel_fire_body	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_fire_head	instrumentum:22	recipe	iceandfire:dragonarmor_dragonsteel_fire_head	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_fire_neck	instrumentum:22	recipe	iceandfire:dragonarmor_dragonsteel_fire_neck	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_fire_tail	instrumentum:13	recipe	iceandfire:dragonarmor_dragonsteel_fire_tail	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_ice_body	instrumentum:36	recipe	iceandfire:dragonarmor_dragonsteel_ice_body	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_ice_head	instrumentum:22	recipe	iceandfire:dragonarmor_dragonsteel_ice_head	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_ice_neck	instrumentum:22	recipe	iceandfire:dragonarmor_dragonsteel_ice_neck	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_ice_tail	instrumentum:13	recipe	iceandfire:dragonarmor_dragonsteel_ice_tail	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_lightning_body	instrumentum:36	recipe	iceandfire:dragonarmor_dragonsteel_lightning_body	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_lightning_head	instrumentum:22	recipe	iceandfire:dragonarmor_dragonsteel_lightning_head	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_lightning_neck	instrumentum:22	recipe	iceandfire:dragonarmor_dragonsteel_lightning_neck	Thaumaturge works this out in game
-item	iceandfire:dragonarmor_dragonsteel_lightning_tail	instrumentum:13	recipe	iceandfire:dragonarmor_dragonsteel_lightning_tail	Thaumaturge works this out in game
+item	iceandfire:dragonarmor_dragonsteel_fire_body		none		
+item	iceandfire:dragonarmor_dragonsteel_fire_head		none		
+item	iceandfire:dragonarmor_dragonsteel_fire_neck		none		
+item	iceandfire:dragonarmor_dragonsteel_fire_tail		none		
+item	iceandfire:dragonarmor_dragonsteel_ice_body		none		
+item	iceandfire:dragonarmor_dragonsteel_ice_head		none		
+item	iceandfire:dragonarmor_dragonsteel_ice_neck		none		
+item	iceandfire:dragonarmor_dragonsteel_ice_tail		none		
+item	iceandfire:dragonarmor_dragonsteel_lightning_body		none		
+item	iceandfire:dragonarmor_dragonsteel_lightning_head		none		
+item	iceandfire:dragonarmor_dragonsteel_lightning_neck		none		
+item	iceandfire:dragonarmor_dragonsteel_lightning_tail		none		
 item	iceandfire:dragonegg_amythest		raw		
 item	iceandfire:dragonegg_black		raw		
 item	iceandfire:dragonegg_blue		raw		
@@ -7485,12 +7469,12 @@ item	iceandfire:dragonscales_red		raw
 item	iceandfire:dragonscales_sapphire		raw		
 item	iceandfire:dragonscales_silver		raw		
 item	iceandfire:dragonscales_white		raw		
-item	iceandfire:dragonsteel_fire_block	instrumentum:6	recipe	iceandfire:dragonsteel_fire_ingot_to_dragonsteel_fire_block	Thaumaturge works this out in game
-item	iceandfire:dragonsteel_fire_ingot	instrumentum:1	recipe	tcintegrations:smeltery/casting/metal/dragonsteel_fire/ingot_gold_cast	Thaumaturge works this out in game
-item	iceandfire:dragonsteel_ice_block	instrumentum:6	recipe	iceandfire:dragonsteel_ice_ingot_to_dragonsteel_ice_block	Thaumaturge works this out in game
-item	iceandfire:dragonsteel_ice_ingot	instrumentum:1	recipe	tcintegrations:smeltery/casting/metal/dragonsteel_ice/ingot_gold_cast	Thaumaturge works this out in game
-item	iceandfire:dragonsteel_lightning_block	instrumentum:6	recipe	iceandfire:dragonsteel_lightning_ingot_to_dragonsteel_lightning_block	Thaumaturge works this out in game
-item	iceandfire:dragonsteel_lightning_ingot	instrumentum:1	recipe	tcintegrations:smeltery/casting/metal/dragonsteel_lightning/ingot_gold_cast	Thaumaturge works this out in game
+item	iceandfire:dragonsteel_fire_block		none		
+item	iceandfire:dragonsteel_fire_ingot		none		
+item	iceandfire:dragonsteel_ice_block		none		
+item	iceandfire:dragonsteel_ice_ingot		none		
+item	iceandfire:dragonsteel_lightning_block		none		
+item	iceandfire:dragonsteel_lightning_ingot		none		
 item	iceandfire:dread_key		raw		
 item	iceandfire:dread_portal		raw		
 item	iceandfire:dread_queen_staff		raw		
@@ -9371,7 +9355,7 @@ item	structure_gel:green_gel		raw
 item	structure_gel:orange_gel		raw		
 item	structure_gel:red_gel		raw		
 item	structure_gel:yellow_gel		raw		
-item	tcintegrations:bronze_block	instrumentum:6	recipe	tcintegrations:bronze_block_from_ingots	Thaumaturge works this out in game
+item	tcintegrations:bronze_block		none		
 item	tcintegrations:bronze_ingot		none		
 item	tcintegrations:bronze_nugget		none		
 item	tcintegrations:molten_calorite_bucket		raw		
@@ -9457,8 +9441,8 @@ item	tconstruct:adze_head		none
 item	tconstruct:adze_head_cast		none		
 item	tconstruct:adze_head_red_sand_cast		raw		
 item	tconstruct:adze_head_sand_cast		none		
-item	tconstruct:amethyst_bronze_block	instrumentum:6	recipe	tconstruct:common/materials/amethyst_bronze_block_from_ingots	Thaumaturge works this out in game
-item	tconstruct:amethyst_bronze_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/amethyst_bronze/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:amethyst_bronze_block		none		
+item	tconstruct:amethyst_bronze_ingot		none		
 item	tconstruct:amethyst_bronze_nugget		none		
 item	tconstruct:arrow		raw		
 item	tconstruct:arrow_cast		none		
@@ -9511,20 +9495,20 @@ item	tconstruct:budding_ender_slime_crystal		raw
 item	tconstruct:budding_ichor_slime_crystal		raw		
 item	tconstruct:budding_sky_slime_crystal		raw		
 item	tconstruct:cave_spider_head		raw		
-item	tconstruct:cheese_block	instrumentum:3	recipe	tconstruct:common/cheese_block_from_ingot	Thaumaturge works this out in game
-item	tconstruct:cheese_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/cheese_ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:cheese_block		none		
+item	tconstruct:cheese_ingot		none		
 item	tconstruct:chestplate_plating		none		
 item	tconstruct:chestplate_plating_cast		none		
 item	tconstruct:chestplate_plating_dummy		raw		
 item	tconstruct:chestplate_plating_red_sand_cast		none		
 item	tconstruct:chestplate_plating_sand_cast		none		
-item	tconstruct:cinderslime_block	instrumentum:6	recipe	tconstruct:common/materials/cinderslime_block_from_ingots	Thaumaturge works this out in game
-item	tconstruct:cinderslime_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/cinderslime/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:cinderslime_block		none		
+item	tconstruct:cinderslime_ingot		none		
 item	tconstruct:cinderslime_nugget		none		
 item	tconstruct:cleaver		raw		
-item	tconstruct:cobalt_block	instrumentum:6	recipe	tconstruct:common/materials/cobalt_block_from_ingots	Thaumaturge works this out in game
+item	tconstruct:cobalt_block		none		
 item	tconstruct:cobalt_cluster		raw		
-item	tconstruct:cobalt_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/cobalt/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:cobalt_ingot		none		
 item	tconstruct:cobalt_nugget		none		
 item	tconstruct:cobalt_ore		raw		
 item	tconstruct:cobalt_platform		none		
@@ -9576,16 +9560,16 @@ item	tconstruct:ender_vanilla_slime_grass		raw
 item	tconstruct:enderbark_roots		raw		
 item	tconstruct:enderman_head		raw		
 item	tconstruct:exposed_copper_platform		raw		
-item	tconstruct:fake_ingot	instrumentum:1	recipe	tconstruct:tools/parts/casting/fake_ingot_gold_cast	Thaumaturge works this out in game
-item	tconstruct:fake_storage_block	instrumentum:6	recipe	tconstruct:tools/parts/fake_ingot_to_block	Thaumaturge works this out in game
+item	tconstruct:fake_ingot		none		
+item	tconstruct:fake_storage_block		none		
 item	tconstruct:fiery_liquid_bucket		raw		
 item	tconstruct:fishing_rod		raw		
 item	tconstruct:fletching		raw		
 item	tconstruct:flint_shuriken		raw		
 item	tconstruct:foundry_controller	terra:3	recipe	tconstruct:smeltery/casting/scorched/foundry_controller	
 item	tconstruct:gear_cast		none		
-item	tconstruct:gear_red_sand_cast		none		
-item	tconstruct:gear_sand_cast		none		
+item	tconstruct:gear_red_sand_cast	metallum:1	recipe	tconstruct:smeltery/casts/red_sand/molding/gears	
+item	tconstruct:gear_sand_cast	metallum:1	recipe	tconstruct:smeltery/casts/sand/molding/gears	
 item	tconstruct:gem_cast	sensus:3	recipe	tconstruct:smeltery/casts/gold/gems	
 item	tconstruct:gem_red_sand_cast	sensus:3	recipe	tconstruct:smeltery/casts/red_sand/molding/gems	
 item	tconstruct:gem_sand_cast	sensus:3	recipe	tconstruct:smeltery/casts/sand/molding/gems	
@@ -9601,8 +9585,8 @@ item	tconstruct:helmet_plating_cast		none
 item	tconstruct:helmet_plating_dummy		raw		
 item	tconstruct:helmet_plating_red_sand_cast		none		
 item	tconstruct:helmet_plating_sand_cast		none		
-item	tconstruct:hepatizon_block	instrumentum:6	recipe	tconstruct:common/materials/hepatizon_block_from_ingots	Thaumaturge works this out in game
-item	tconstruct:hepatizon_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/hepatizon/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:hepatizon_block		none		
+item	tconstruct:hepatizon_ingot		none		
 item	tconstruct:hepatizon_nugget		none		
 item	tconstruct:honey_bucket		raw		
 item	tconstruct:husk_head		raw		
@@ -9623,19 +9607,19 @@ item	tconstruct:ichor_slime_leaves		raw
 item	tconstruct:ichor_slime_sapling		raw		
 item	tconstruct:ichor_slime_tall_grass		raw		
 item	tconstruct:ichor_vanilla_slime_grass		raw		
-item	tconstruct:ingot_cast	instrumentum:2	recipe	tconstruct:smeltery/casts/gold/ingots	
-item	tconstruct:ingot_red_sand_cast	instrumentum:2	recipe	tconstruct:smeltery/casts/red_sand/molding/ingots	
-item	tconstruct:ingot_sand_cast	instrumentum:2	recipe	tconstruct:smeltery/casts/sand/molding/ingots	
+item	tconstruct:ingot_cast	metallum:1	recipe	tconstruct:smeltery/casts/gold/ingots	
+item	tconstruct:ingot_red_sand_cast	metallum:1	recipe	tconstruct:smeltery/casts/red_sand/molding/ingots	
+item	tconstruct:ingot_sand_cast	metallum:1	recipe	tconstruct:smeltery/casts/sand/molding/ingots	
 item	tconstruct:iron_reinforcement		none		
 item	tconstruct:javelin		raw		
 item	tconstruct:jeweled_apple	herba:3 victus:3	recipe	tconstruct:tools/modifiers/jeweled_apple	
-item	tconstruct:knightmetal_block	instrumentum:6	recipe	tconstruct:common/materials/knightmetal_block_from_ingots	Thaumaturge works this out in game
+item	tconstruct:knightmetal_block		none		
 item	tconstruct:knightmetal_cluster		raw		
-item	tconstruct:knightmetal_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/knightmetal/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:knightmetal_ingot		none		
 item	tconstruct:knightmetal_nugget		none		
 item	tconstruct:knightmetal_shard		raw		
-item	tconstruct:knightslime_block	instrumentum:6	recipe	tconstruct:common/materials/knightslime_block_from_ingots	Thaumaturge works this out in game
-item	tconstruct:knightslime_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/knightslime/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:knightslime_block		none		
+item	tconstruct:knightslime_ingot		none		
 item	tconstruct:knightslime_nugget		none		
 item	tconstruct:laces		raw		
 item	tconstruct:large_earth_slime_crystal_bud		raw		
@@ -9659,8 +9643,8 @@ item	tconstruct:maille		none
 item	tconstruct:maille_cast		none		
 item	tconstruct:maille_red_sand_cast		raw		
 item	tconstruct:maille_sand_cast		none		
-item	tconstruct:manyullyn_block	instrumentum:6	recipe	tconstruct:common/materials/manyullyn_block_from_ingots	Thaumaturge works this out in game
-item	tconstruct:manyullyn_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/manyullyn/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:manyullyn_block		none		
+item	tconstruct:manyullyn_ingot		none		
 item	tconstruct:manyullyn_item_frame		none		
 item	tconstruct:manyullyn_nugget		none		
 item	tconstruct:meat_soup	vacuos:3	recipe	tconstruct:smeltery/casting/soup/meat	
@@ -9745,8 +9729,8 @@ item	tconstruct:pick_head		none
 item	tconstruct:pick_head_cast		none		
 item	tconstruct:pick_head_red_sand_cast		raw		
 item	tconstruct:pick_head_sand_cast		none		
-item	tconstruct:pig_iron_block	instrumentum:6	recipe	tconstruct:common/materials/pig_iron_block_from_ingots	Thaumaturge works this out in game
-item	tconstruct:pig_iron_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/pig_iron/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:pig_iron_block		none		
+item	tconstruct:pig_iron_ingot		none		
 item	tconstruct:pig_iron_nugget		none		
 item	tconstruct:piggy_backpack	bestia:7 motus:7 ordo:3	recipe	tconstruct:gadgets/piggy_backpack	
 item	tconstruct:piglin_brute_head		raw		
@@ -9761,8 +9745,8 @@ item	tconstruct:plate_shield		none
 item	tconstruct:polished_scorched_stone	ignis:1 terra:2	recipe	tconstruct:smeltery/casting/scorched/polished_from_magma	Thaumaturge works this out in game
 item	tconstruct:potion_bucket		raw		
 item	tconstruct:quartz_shuriken		raw		
-item	tconstruct:queens_slime_block	instrumentum:6	recipe	tconstruct:common/materials/queens_slime_block_from_ingots	Thaumaturge works this out in game
-item	tconstruct:queens_slime_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/queens_slime/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:queens_slime_block		none		
+item	tconstruct:queens_slime_ingot		none		
 item	tconstruct:queens_slime_nugget		none		
 item	tconstruct:rabbit_stew_bucket		raw		
 item	tconstruct:raw_cobalt		raw		
@@ -9775,8 +9759,8 @@ item	tconstruct:ribcage		raw
 item	tconstruct:rod_cast		none		
 item	tconstruct:rod_red_sand_cast		none		
 item	tconstruct:rod_sand_cast		none		
-item	tconstruct:rose_gold_block	instrumentum:6	recipe	tconstruct:common/materials/rose_gold_block_from_ingots	Thaumaturge works this out in game
-item	tconstruct:rose_gold_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/rose_gold/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:rose_gold_block		none		
+item	tconstruct:rose_gold_ingot		none		
 item	tconstruct:rose_gold_nugget		none		
 item	tconstruct:scorched_road	terra:2	recipe	tconstruct:smeltery/scorched/scorched_road_smelting	Thaumaturge works this out in game
 item	tconstruct:scorched_road_slab		none		
@@ -9820,8 +9804,8 @@ item	tconstruct:slime_boots		none
 item	tconstruct:slime_helmet	alienis:2 bestia:2 potentia:5 praemunio:5 vacuos:2	recipe	tconstruct:tools/armor/slime_skull/knightmetal	
 item	tconstruct:slime_leggings		none		
 item	tconstruct:slime_wings	motus:11 volatus:15	recipe	tconstruct:tools/armor/slimelytra	
-item	tconstruct:slimesteel_block	instrumentum:6	recipe	tconstruct:common/materials/slimesteel_block_from_ingots	Thaumaturge works this out in game
-item	tconstruct:slimesteel_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/slimesteel/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:slimesteel_block		none		
+item	tconstruct:slimesteel_ingot		none		
 item	tconstruct:slimesteel_nugget		none		
 item	tconstruct:slimesteel_reinforcement		none		
 item	tconstruct:slimy_chestplate		none		
@@ -9843,9 +9827,9 @@ item	tconstruct:soulsteel_ingot		raw
 item	tconstruct:soulsteel_nugget		raw		
 item	tconstruct:spider_head		raw		
 item	tconstruct:splash_bottle		raw		
-item	tconstruct:steel_block	instrumentum:6	recipe	tconstruct:common/materials/steel_block_from_ingots	Thaumaturge works this out in game
+item	tconstruct:steel_block		none		
 item	tconstruct:steel_cluster		raw		
-item	tconstruct:steel_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/steel/ingot_gold_cast	Thaumaturge works this out in game
+item	tconstruct:steel_ingot		none		
 item	tconstruct:steel_nugget		none		
 item	tconstruct:steel_shard		raw		
 item	tconstruct:stray_head		raw		
@@ -10136,7 +10120,7 @@ item	theurgy:alchemical_sulfur_sand	perditio:3 terra:3	recipe	theurgy:liquefacti
 item	theurgy:alchemical_sulfur_sandstone	perditio:11 terra:11	recipe	theurgy:liquefaction/alchemical_sulfur_sandstone_from_sandstone	
 item	theurgy:alchemical_sulfur_sapphire	vitreus:2	recipe	theurgy:reformation/alchemical_sulfur_sapphire_from_alchemical_sulfurs_gems_rare	
 item	theurgy:alchemical_sulfur_shulker_shell	alienis:3 bestia:3 praemunio:7 vacuos:3	recipe	theurgy:liquefaction/alchemical_sulfur_shulker_shell_from_shulker_shell	
-item	theurgy:alchemical_sulfur_silver	instrumentum:20	recipe	theurgy:liquefaction/alchemical_sulfur_silver_from_ingots_silver	
+item	theurgy:alchemical_sulfur_silver	herba:6 instrumentum:41	recipe	theurgy:liquefaction/alchemical_sulfur_silver_from_ingots_silver	
 item	theurgy:alchemical_sulfur_skeleton_skull	exanimis:7 mortuus:7 spiritus:7	recipe	theurgy:liquefaction/alchemical_sulfur_skeleton_skull_from_skeleton_skull	
 item	theurgy:alchemical_sulfur_skyroot	herba:11	recipe	theurgy:reformation/alchemical_sulfur_skyroot_from_alchemical_sulfurs_logs_abundant	
 item	theurgy:alchemical_sulfur_slime_ball	aqua:3 victus:3	recipe	theurgy:liquefaction/alchemical_sulfur_slime_ball_from_slime_ball	
@@ -10547,43 +10531,43 @@ item	tinkers_katanas:fuma_shuriken		raw
 item	tinkers_katanas:katana		raw		
 item	tinkers_katanas:muramasa		raw		
 item	tinkers_katanas:naginata		raw		
-item	tinkers_reforged:actinium_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/actinium/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:actinium_block		none		
 item	tinkers_reforged:actinium_dust		raw		
-item	tinkers_reforged:actinium_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/actinium/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:actinium_ingot		none		
 item	tinkers_reforged:actinium_nugget		none		
 item	tinkers_reforged:actinium_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/actinium/plate_gold_cast	
 item	tinkers_reforged:actinium_platform		raw		
-item	tinkers_reforged:astatine_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/astatine/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:astatine_block		none		
 item	tinkers_reforged:astatine_dust		raw		
-item	tinkers_reforged:astatine_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/astatine/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:astatine_ingot		none		
 item	tinkers_reforged:astatine_nugget		none		
 item	tinkers_reforged:astatine_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/astatine/plate_gold_cast	
 item	tinkers_reforged:astatine_platform		raw		
-item	tinkers_reforged:barium_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/barium/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:barium_block		none		
 item	tinkers_reforged:barium_dust		raw		
-item	tinkers_reforged:barium_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/barium/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:barium_ingot		none		
 item	tinkers_reforged:barium_nugget		none		
 item	tinkers_reforged:barium_ore		raw		
 item	tinkers_reforged:barium_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/barium/plate_gold_cast	
 item	tinkers_reforged:barium_platform		raw		
 item	tinkers_reforged:barium_raw_block		none		
-item	tinkers_reforged:berkelium_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/berkelium/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:berkelium_block		none		
 item	tinkers_reforged:berkelium_dust		raw		
-item	tinkers_reforged:berkelium_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/berkelium/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:berkelium_ingot		none		
 item	tinkers_reforged:berkelium_nugget		none		
 item	tinkers_reforged:berkelium_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/berkelium/plate_gold_cast	
 item	tinkers_reforged:berkelium_platform		raw		
 item	tinkers_reforged:charred_prismarine_bucket		raw		
 item	tinkers_reforged:deepslate_yttrium_ore		raw		
-item	tinkers_reforged:germanium_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/germanium/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:germanium_block		none		
 item	tinkers_reforged:germanium_dust		raw		
-item	tinkers_reforged:germanium_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/germanium/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:germanium_ingot		none		
 item	tinkers_reforged:germanium_nugget		none		
 item	tinkers_reforged:germanium_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/germanium/plate_gold_cast	
 item	tinkers_reforged:germanium_platform		raw		
-item	tinkers_reforged:graphite_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/graphite/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:graphite_block		none		
 item	tinkers_reforged:graphite_dust		raw		
-item	tinkers_reforged:graphite_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/graphite/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:graphite_ingot		none		
 item	tinkers_reforged:graphite_nugget		none		
 item	tinkers_reforged:graphite_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/graphite/plate_gold_cast	
 item	tinkers_reforged:graphite_platform		raw		
@@ -10602,29 +10586,29 @@ item	tinkers_reforged:molten_yttrium_bucket		raw
 item	tinkers_reforged:raw_barium		raw		
 item	tinkers_reforged:raw_thallium		raw		
 item	tinkers_reforged:raw_yttrium		raw		
-item	tinkers_reforged:slimebronze_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/slimebronze/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:slimebronze_block		none		
 item	tinkers_reforged:slimebronze_dust		raw		
-item	tinkers_reforged:slimebronze_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/slimebronze/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:slimebronze_ingot		none		
 item	tinkers_reforged:slimebronze_nugget		none		
 item	tinkers_reforged:slimebronze_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/slimebronze/plate_gold_cast	
 item	tinkers_reforged:slimebronze_platform		raw		
-item	tinkers_reforged:tellurium_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/tellurium/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:tellurium_block		none		
 item	tinkers_reforged:tellurium_dust		raw		
-item	tinkers_reforged:tellurium_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/tellurium/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:tellurium_ingot		none		
 item	tinkers_reforged:tellurium_nugget		none		
 item	tinkers_reforged:tellurium_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/tellurium/plate_gold_cast	
 item	tinkers_reforged:tellurium_platform		raw		
-item	tinkers_reforged:thallium_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/thallium/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:thallium_block		none		
 item	tinkers_reforged:thallium_dust		raw		
-item	tinkers_reforged:thallium_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/thallium/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:thallium_ingot		none		
 item	tinkers_reforged:thallium_nugget		none		
 item	tinkers_reforged:thallium_ore		raw		
 item	tinkers_reforged:thallium_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/thallium/plate_gold_cast	
 item	tinkers_reforged:thallium_platform		raw		
 item	tinkers_reforged:thallium_raw_block		none		
-item	tinkers_reforged:yttrium_block	instrumentum:6	recipe	tinkers_reforged:crafting/metal/yttrium/block_from_ingot	Thaumaturge works this out in game
+item	tinkers_reforged:yttrium_block		none		
 item	tinkers_reforged:yttrium_dust		raw		
-item	tinkers_reforged:yttrium_ingot	instrumentum:1	recipe	tinkers_reforged:smeltery/casting/metal/yttrium/ingot_gold_cast	Thaumaturge works this out in game
+item	tinkers_reforged:yttrium_ingot		none		
 item	tinkers_reforged:yttrium_nugget		none		
 item	tinkers_reforged:yttrium_ore		raw		
 item	tinkers_reforged:yttrium_plate	metallum:6	recipe	tinkers_reforged:smeltery/casting/metal/yttrium/plate_gold_cast	
@@ -10685,7 +10669,6 @@ item	twilightdelight:experiment_110		raw
 item	twilightdelight:experiment_113		none		
 item	twilightdelight:fiddlehead_clump		raw		
 item	twilightdelight:fiery_blood_curd		none		
-item	twilightdelight:fiery_knife		raw		
 item	twilightdelight:fiery_snakes_block		none		
 item	twilightdelight:fried_hydra_chop		none		
 item	twilightdelight:fried_insect		none		
@@ -10700,9 +10683,7 @@ item	twilightdelight:helmet_crab_claw		raw
 item	twilightdelight:hydra_piece		none		
 item	twilightdelight:hydra_stew		none		
 item	twilightdelight:ice_knife		raw		
-item	twilightdelight:ironwood_knife		raw		
 item	twilightdelight:jack_phantom		none		
-item	twilightdelight:knightmetal_knife		raw		
 item	twilightdelight:lily_chicken_block		none		
 item	twilightdelight:liveroot_pork_fried_rice		none		
 item	twilightdelight:liveroot_venison_noodle_soup		none		
@@ -10732,7 +10713,6 @@ item	twilightdelight:raw_venison_rib		none
 item	twilightdelight:red_thread_pasta		none		
 item	twilightdelight:redcanp		raw		
 item	twilightdelight:regret_soup		none		
-item	twilightdelight:steeleaf_knife		raw		
 item	twilightdelight:stuffed_crab_claw		none		
 item	twilightdelight:tear_drink		none		
 item	twilightdelight:thickcut_ghast_fries		none		
@@ -10768,7 +10748,7 @@ item	twilightforest:aurora_pillar		none
 item	twilightforest:aurora_slab	terra:1	tag	minecraft:slabs -> minecraft:stone_slab	
 item	twilightforest:auroralized_glass		raw		
 item	twilightforest:bighorn_sheep_spawn_egg		none		
-item	twilightforest:block_and_chain	instrumentum:9	recipe	twilightforest:equipment/block_and_chain	Thaumaturge works this out in game
+item	twilightforest:block_and_chain	praemunio:18	recipe	twilightforest:equipment/block_and_chain	Thaumaturge works this out in game
 item	twilightforest:blockchain_goblin_spawn_egg		none		
 item	twilightforest:blue_castle_door		raw		
 item	twilightforest:blue_castle_rune_brick		raw		
@@ -10867,9 +10847,9 @@ item	twilightforest:king_spider_spawn_egg		none
 item	twilightforest:knight_phantom_boss_spawner		raw		
 item	twilightforest:knight_phantom_spawn_egg		none		
 item	twilightforest:knight_phantom_trophy		raw		
-item	twilightforest:knightmetal_block	instrumentum:6	recipe	twilightforest:compressed_blocks/knightmetal_block	Thaumaturge works this out in game
+item	twilightforest:knightmetal_block	praemunio:13	recipe	twilightforest:compressed_blocks/knightmetal_block	Thaumaturge works this out in game
 item	twilightforest:knightmetal_ingot	praemunio:2	recipe	twilightforest:material/blasted_knightmetal_ingot	Thaumaturge works this out in game
-item	twilightforest:knightmetal_ring	instrumentum:3	recipe	twilightforest:equipment/knightmetal_ring	Thaumaturge works this out in game
+item	twilightforest:knightmetal_ring	praemunio:6	recipe	twilightforest:equipment/knightmetal_ring	Thaumaturge works this out in game
 item	twilightforest:kobold_spawn_egg		none		
 item	twilightforest:lamp_of_cinders		raw		
 item	twilightforest:lich_boss_spawner		raw		
@@ -10946,8 +10926,8 @@ item	twilightforest:snow_queen_trophy		raw
 item	twilightforest:sorting_log_core		raw		
 item	twilightforest:squirrel_spawn_egg		none		
 item	twilightforest:stable_ice_core_spawn_egg		none		
-item	twilightforest:steeleaf_block	instrumentum:6	recipe	twilightforest:compressed_blocks/steeleaf_block	Thaumaturge works this out in game
-item	twilightforest:steeleaf_ingot	instrumentum:1	recipe	tconstruct:smeltery/casting/metal/steeleaf/ingot_gold_cast	Thaumaturge works this out in game
+item	twilightforest:steeleaf_block		none		
+item	twilightforest:steeleaf_ingot		none		
 item	twilightforest:stronghold_shield		raw		
 item	twilightforest:swarm_spider_spawn_egg		none		
 item	twilightforest:time_log_core		raw		
@@ -11123,7 +11103,6 @@ item	upgrade_aquatic:moss_coralstone_slab	terra:1	tag	minecraft:slabs -> minecra
 item	upgrade_aquatic:moss_coralstone_stairs	terra:5	tag	minecraft:stairs -> minecraft:stone_stairs	
 item	upgrade_aquatic:moss_coralstone_wall	perditio:1 terra:3	tag	minecraft:walls -> minecraft:cobblestone_wall	
 item	upgrade_aquatic:mulberry	herba:5 victus:5	tag	forge:fruits -> minecraft:apple	
-item	upgrade_aquatic:mulberry_jam_block	metallum:1 vacuos:2	recipe	create_central_kitchen:crafting/mulberry_jam_block_from_bucket	Thaumaturge works this out in game
 item	upgrade_aquatic:mulberry_punnet	herba:33 victus:33	recipe	upgrade_aquatic:mulberry_punnet	Thaumaturge works this out in game
 item	upgrade_aquatic:nautilus_bucket		raw		
 item	upgrade_aquatic:nautilus_spawn_egg		none		

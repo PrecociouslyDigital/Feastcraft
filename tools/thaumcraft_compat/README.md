@@ -35,8 +35,8 @@ An item that a recipe Thaumaturge reads makes is left out of the datapack, and T
 out in game from the raw materials. The recipe step only writes items made some other way, such as
 by Create's mixer.
 
-The export counts this datapack's own entries among what Thaumaturge gives. `aspects` works those
-out afresh, so a rerun never builds on its own output.
+The export leaves this datapack's own entries out of what Thaumaturge gives, so a rerun never builds
+on its own output.
 
 `subjects.tsv` lists every subject with its aspects and the step that gave them, so it can be read
 through. Spawn eggs get no aspects.

@@ -1,4 +1,5 @@
 import dataclasses
+import json
 import random
 import tempfile
 import unittest
@@ -117,10 +118,12 @@ class EmitTests(unittest.TestCase):
         self.assertEqual(Inherits("minecraft:oak_planks"), derive.value(resolved[Subject("item", "mod:planks")]))
         self.assertEqual({Subject("item", "mod:planks"): {"herba": 1}}, emit.written(export, resolved))
 
-    def test_what_is_written_is_what_is_declared(self) -> None:
+
+class WriteTests(unittest.TestCase):
+    def test_the_written_maps_hold_exactly_the_entries(self) -> None:
         for seed in range(50):
             rng = random.Random(seed)
-            entries = {
+            entries: dict[Subject, Aspects] = {
                 Subject(rng.choice(["item", "entity"]), f"mod{rng.randrange(3)}:s{i}"): {
                     aspect: rng.randrange(1, 20) for aspect in rng.sample(sorted(ASPECTS), rng.randrange(1, 5))
                 }
@@ -128,7 +131,12 @@ class EmitTests(unittest.TestCase):
             }
             with tempfile.TemporaryDirectory() as datapack:
                 emit.write(Path(datapack), entries)
-                self.assertEqual(set(entries), emit.declared(Path(datapack)))
+                read = {
+                    Subject(kind, id): {entry["aspect"].removeprefix("thaumaturge:"): entry["amount"] for entry in listed}
+                    for kind, path in emit.MAPS.items()
+                    for id, listed in json.loads((Path(datapack) / path).read_text())["values"].items()
+                }
+            self.assertEqual(entries, read)
 
 
 if __name__ == "__main__":

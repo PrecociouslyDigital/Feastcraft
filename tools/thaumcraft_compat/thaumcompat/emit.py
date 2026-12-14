@@ -43,15 +43,6 @@ def write(datapack: Path, entries: Mapping[Subject, Aspects]) -> None:
         target.write_text(f'{{\n  "values": {{\n{lines}\n  }}\n}}\n')
 
 
-def declared(datapack: Path) -> set[Subject]:
-    """The subjects the datapack gives aspects now, which the export counts among what Thaumaturge knows."""
-    out: set[Subject] = set()
-    for kind, path in MAPS.items():
-        if (datapack / path).exists():
-            out |= {Subject(kind, id) for id in json.loads((datapack / path).read_text())["values"]}
-    return out
-
-
 def _step(resolution: Resolution) -> tuple[str, str]:
     if isinstance(resolution, Hand):
         return "hand", resolution.value.parent if isinstance(resolution.value, Inherits) else ""

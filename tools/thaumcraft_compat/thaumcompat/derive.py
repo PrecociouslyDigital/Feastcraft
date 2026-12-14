@@ -88,10 +88,11 @@ def crafted(recipe: Recipe, known: Mapping[str, Aspects]) -> Aspects | None:
     """Thaumaturge's rule: three quarters of the ingredients' aspects, shared among the results."""
     total: dict[str, int] = defaultdict(int)
     for slot in recipe.slots:
-        options = [(known[item], count) for item, count in slot if item in known]
+        options = [(sum(known[item].values()) * count, item, count) for item, count in slot if item in known]
         if not options:
             return None
-        aspects, count = min(options, key=lambda option: sum(option[0].values()) * option[1])
+        _, item, count = min(options)
+        aspects = known[item]
         for aspect, amount in aspects.items():
             total[aspect] += amount * count
     out = {aspect: min(MOST_OF_AN_ASPECT, math.floor(amount * CRAFTING_KEEPS / recipe.count)) for aspect, amount in total.items()}

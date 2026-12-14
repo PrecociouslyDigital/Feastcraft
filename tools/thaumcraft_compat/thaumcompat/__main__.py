@@ -21,9 +21,6 @@ INSTALLED_AS = Path("config/openloader/data/feastcraft_thaumcraft_compat")
 
 def aspects(export_dir: Path) -> None:
     loaded = packexport.load(export_dir)
-    # The export counts this datapack's entries as Thaumaturge's own; work them out afresh instead.
-    ours = emit.declared(DATAPACK)
-    loaded = dataclasses.replace(loaded, known={s: a for s, a in loaded.known.items() if s not in ours})
     hand = tables.hand(HERE / "aspects.toml", loaded)
     tag_parents = tables.tag_parents(HERE / "tags.toml", loaded)
     loaded = dataclasses.replace(loaded, known=loaded.known | tables.known(HERE / "aspects.toml", loaded))
