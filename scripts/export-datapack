@@ -50,8 +50,9 @@ fi
 rm -rf "$out"
 (
     cd "$launcher"
+    # No --no-launcher-update: with it, a pending launcher update stops the launch on a dialog.
     FEASTCRAFT_DATAPACK_EXPORT=$out nohup java -cp "$launcher/*" "-Duser.dir=$launcher" com.atlauncher.App \
-        --launch "$instance" --close-launcher --no-console --no-launcher-update >/dev/null 2>&1 &
+        --launch "$instance" --close-launcher --no-console >/dev/null 2>&1 &
 )
 
 deadline=$((SECONDS + timeout_seconds))
