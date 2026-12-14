@@ -89,6 +89,14 @@ def disabled_results(recipe: Json, replacements: dict[str, str]) -> bool:
     return bool(items) and items <= set(replacements)
 
 
+def only_takes_disabled(slots: tuple[tuple[tuple[str, int], ...], ...], replacements: dict[str, str]) -> bool:
+    """Whether every slot takes only disabled items, as a furnace recipe that smelts a tool down does.
+
+    A Tinkers tool can't stand in for the item there, since the recipe only exists to use the item up.
+    """
+    return bool(slots) and all(all(item in replacements for item, _ in slot) for slot in slots)
+
+
 def rewrite(recipe: Json, replacements: dict[str, str]) -> bool:
     """Swap every disabled item a recipe consumes for its Tinkers stand-in.
 
@@ -150,6 +158,7 @@ def build(export_dir: Path) -> None:
     # Some recipes' JSON doesn't name a fixed result, and it only shows in the
     # export's recipe table. Overrides come from both.
     row_results = {recipe.id: recipe.result for recipe in pack.recipes}
+    row_slots = {recipe.id: recipe.slots for recipe in pack.recipes}
     overridden = 0
     rewritten = 0
     for id, recipe in export.recipes(export_dir):
@@ -164,6 +173,11 @@ def build(export_dir: Path) -> None:
             overridden += 1
             continue
         if recipe_type.startswith(TINKERS_PREFIX):
+            continue
+        if only_takes_disabled(row_slots.get(id, ()), replacements):
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(json.dumps(FALSE, indent=2) + "\n")
+            overridden += 1
             continue
         if rewrite(recipe, replacements):
             target.parent.mkdir(parents=True, exist_ok=True)

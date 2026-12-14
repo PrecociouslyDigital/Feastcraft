@@ -120,3 +120,19 @@ class Datapack(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OnlyTakesDisabled(unittest.TestCase):
+    replacements = {"minecraft:copper_axe": "tconstruct:hand_axe", "minecraft:iron_axe": "tconstruct:hand_axe"}
+
+    def test_a_recipe_that_only_uses_up_disabled_items(self) -> None:
+        slots = ((("minecraft:copper_axe", 1), ("minecraft:iron_axe", 1)),)
+        self.assertTrue(smithy.only_takes_disabled(slots, self.replacements))
+
+    def test_any_other_item_in_any_slot_keeps_the_recipe(self) -> None:
+        for slots in [
+            ((("minecraft:copper_axe", 1), ("minecraft:stick", 1)),),
+            ((("minecraft:copper_axe", 1),), (("minecraft:stick", 1),)),
+            (),
+        ]:
+            self.assertFalse(smithy.only_takes_disabled(slots, self.replacements), slots)
