@@ -243,19 +243,18 @@ value = 25
 "tconstruct:clear_glass" = 3
 
 [made]
-# Thaumcraft's arcane crafting and crucible, which the export can't read.
-"thaumcraft:item_resource/meta_0" = 300  # Alumentum
-"thaumcraft:item_resource/meta_1" = 400  # Nitor
-"thaumcraft:item_resource/meta_2" = 250  # Thaumium Ingot
-"thaumcraft:item_resource/meta_4" = 120  # Magic Tallow
-"thaumcraft:item_resource/meta_7" = 300  # Enchanted Fabric
-"thaumcraft:item_resource/meta_14" = 150  # Salis Mundus
-"thaumcraft:item_resource/meta_16" = 1200  # Void Metal Ingot
-"thaumcraft:item_shard/meta_6" = 250  # Balanced Shard
-"thaumcraft:item_bauble_blanks/meta_0" = 400  # Mundane Amulet
-"thaumcraft:item_bauble_blanks/meta_1" = 300  # Mundane Ring
-"thaumcraft:item_bauble_blanks/meta_2" = 400  # Mundane Belt
-"thaumcraft:block_candle/meta_0" = 150  # Tallow Candle
+# Thaumaturge's arcane crafting and crucible also cost vis and essentia, which ingredient prices leave out.
+"thaumaturge:alumentum" = 300
+"thaumaturge:nitor_yellow" = 400
+"thaumaturge:ingot_thaumium" = 250
+"thaumaturge:tallow" = 120
+"thaumaturge:fabric" = 300
+"thaumaturge:salis_mundus" = 150
+"thaumaturge:ingot_void" = 1200
+"thaumaturge:amulet_mundane" = 400
+"thaumaturge:ring_mundane" = 300
+"thaumaturge:girdle_mundane" = 400
+"thaumaturge:candle_white" = 150
 # Botania's pure daisy turns stone and logs into these.
 "botania:livingrock" = 10
 "botania:livingwood_log" = 30

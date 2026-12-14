@@ -1,7 +1,7 @@
 # Bounty market
 
 Replaces Bountiful's villager-profession bounties with one market. Players hand in things they made
-(meals, preserves, Botania runes and flowers, Thaumcraft and Theurgy goods, Hexerei herbs) and are
+(meals, preserves, Botania runes and flowers, Thaumaturge and Theurgy goods, Hexerei herbs) and are
 paid in Ember Charcoal or raw things: seeds, saplings, crops, mob drops, ores. Crafting is what adds
 value, so a few made things buy a pile of raw ones.
 

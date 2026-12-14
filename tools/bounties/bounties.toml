@@ -104,13 +104,12 @@ ids = [
 ]
 weight = 1
 
-[objectives.thaumcraft]
+[objectives.thaumaturge]
 # Priced in prices.toml's [made].
 ids = [
-    "thaumcraft:item_resource/meta_0", "thaumcraft:item_resource/meta_1", "thaumcraft:item_resource/meta_2",
-    "thaumcraft:item_resource/meta_4", "thaumcraft:item_resource/meta_7", "thaumcraft:item_resource/meta_14",
-    "thaumcraft:item_resource/meta_16", "thaumcraft:item_shard/meta_6", "thaumcraft:item_bauble_blanks/meta_*",
-    "thaumcraft:block_candle/meta_0",
+    "thaumaturge:alumentum", "thaumaturge:nitor_yellow", "thaumaturge:ingot_thaumium", "thaumaturge:tallow",
+    "thaumaturge:fabric", "thaumaturge:salis_mundus", "thaumaturge:ingot_void", "thaumaturge:amulet_mundane",
+    "thaumaturge:ring_mundane", "thaumaturge:girdle_mundane", "thaumaturge:candle_white",
 ]
 rarity = "UNCOMMON"
 most = 16

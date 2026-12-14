@@ -20,7 +20,7 @@ class Raw:
 
 @dataclass(frozen=True)
 class Made:
-    """Made in a way the export can't see, such as Thaumcraft's arcane crafting."""
+    """Priced by hand, for goods whose recipes don't show their whole cost, such as Thaumaturge's arcane crafting."""
 
     value: float
 
