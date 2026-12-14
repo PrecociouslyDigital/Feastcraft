@@ -69,7 +69,7 @@ class Datapack(unittest.TestCase):
     def test_disabled_tag_lists_every_conversion(self) -> None:
         tag_file = DATAPACK / "data" / "feastcraft_smithy" / "tags" / "items" / "disabled.json"
         values = json.loads(tag_file.read_text())["values"]
-        self.assertEqual(set(values), self.disabled)
+        self.assertEqual({value["id"] for value in values}, self.disabled)
 
     def test_every_conversion_has_a_file(self) -> None:
         for item in self.disabled:
