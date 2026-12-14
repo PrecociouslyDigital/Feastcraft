@@ -24348,7 +24348,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "thaumcraft:item_thaumonomicon"
+        "item": "thaumaturge:thaumonomicon"
       }
     },
     "frame": {
@@ -24384,7 +24384,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "thaumcraft:item_thaumonomicon"
+        "item": "thaumaturge:thaumonomicon"
       }
     },
     "frame": {
@@ -24413,14 +24413,14 @@
       "extra": [
         "",
         {
-          "text": "Every 10 minutes, 2 temporary Warp fades"
+          "text": "Every 20 minutes, 1 Warp fades"
         }
       ]
     },
     "icon": {
       "type": "item",
       "data": {
-        "item": "thaumcraft:item_sanity_soap"
+        "item": "thaumaturge:sanity_soap"
       }
     },
     "frame": {
@@ -24454,7 +24454,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "thaumcraft:item_thaumonomicon"
+        "item": "thaumaturge:thaumonomicon"
       }
     },
     "frame": {
@@ -24490,7 +24490,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "thaumcraft:item_thaumonomicon"
+        "item": "thaumaturge:thaumonomicon"
       }
     },
     "frame": {
@@ -24526,7 +24526,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "thaumcraft:item_thaumonomicon"
+        "item": "thaumaturge:thaumonomicon"
       }
     },
     "frame": {
@@ -24555,14 +24555,14 @@
       "extra": [
         "",
         {
-          "text": "Every 30 minutes, +1 research point of every aspect"
+          "text": "Every 30 minutes, +1 observation in every research category"
         }
       ]
     },
     "icon": {
       "type": "item",
       "data": {
-        "item": "thaumcraft:item_thaumonomicon"
+        "item": "thaumaturge:thaumonomicon"
       }
     },
     "frame": {
@@ -24596,7 +24596,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "thaumcraft:item_thaumonomicon"
+        "item": "thaumaturge:thaumonomicon"
       }
     },
     "frame": {
@@ -24632,7 +24632,7 @@
     "icon": {
       "type": "item",
       "data": {
-        "item": "thaumcraft:item_thaumonomicon"
+        "item": "thaumaturge:thaumonomicon"
       }
     },
     "frame": {

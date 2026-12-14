@@ -4,6 +4,6 @@
   "interval": 36000,
   "entity_action": {
     "type": "origins:execute_command",
-    "command": "thaumcraft aspect @s all 1"
+    "command": "thaumaturge knowledge @s add observation all 1"
   }
 }

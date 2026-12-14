@@ -68,7 +68,7 @@ THAUMATURGY = Cluster(
     "Thaumaturgy",
     Wheel8(CLEAR_MIND, INITIATES_NOTES),
     smalls=(B(S.MAGIC_DAMAGE, 4), B(S.MAGIC_RESISTANCE, 4)),
-    icon="thaumcraft:item_thaumonomicon",
+    icon="thaumaturge:thaumonomicon",
     radius=970, angle=9, hangs_from=Far(6),
 )
 

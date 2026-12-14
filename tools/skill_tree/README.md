@@ -38,8 +38,8 @@ Open Loader loads it into every world from `config/openloader/data/feastcraft_sk
   datapack's own: nobody has one until Mana Well sets its count.
 - Wellspring's mana trickle is a reward type from `mods/skill_rewards`, since no command or power
   touches Botania mana.
-- Clear Mind and Initiate's Notes run Thaumcraft's `/thaumcraft` command, and Thaumcraft says so in
-  chat every time. That's why they run every 10 and 30 minutes, not more often.
+- Clear Mind and Initiate's Notes run Thaumaturge's `/thaumaturge` command, and Thaumaturge says so in
+  chat every time. That's why they run every 20 and 30 minutes, not more often.
 - Origins doesn't stack a power granted twice, so each resistance node gets its own power named
   after the node.
 - The datapack replaces Origins' origin layer with one that offers only Human and picks it.

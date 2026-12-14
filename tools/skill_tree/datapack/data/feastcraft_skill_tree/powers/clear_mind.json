@@ -1,9 +1,9 @@
 {
   "type": "origins:action_over_time",
   "hidden": true,
-  "interval": 12000,
+  "interval": 24000,
   "entity_action": {
     "type": "origins:execute_command",
-    "command": "thaumcraft warp @s add -2 TEMP"
+    "command": "thaumaturge warp remove normal 1"
   }
 }
