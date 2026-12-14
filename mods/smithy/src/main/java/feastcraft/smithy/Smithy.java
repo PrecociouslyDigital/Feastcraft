@@ -6,6 +6,7 @@ import feastcraft.smithy.convert.HideFromCreative;
 import feastcraft.smithy.convert.InventorySweep;
 import feastcraft.smithy.convert.JoinConversions;
 import feastcraft.smithy.convert.LootConversions;
+import feastcraft.smithy.convert.TinkersToolIngredient;
 import feastcraft.smithy.convert.TradeConversions;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.common.MinecraftForge;
@@ -21,6 +22,7 @@ public final class Smithy {
 
     public Smithy(FMLJavaModLoadingContext context) {
         IEventBus modBus = context.getModEventBus();
+        TinkersToolIngredient.register();
         LootConversions.register(modBus);
         HideFromCreative.register(modBus);
         // Conversions reloads with the datapacks, which is a game-bus event.

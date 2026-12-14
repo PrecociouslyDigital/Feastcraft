@@ -3,7 +3,14 @@
   "category": "equipment",
   "ingredients": [
     {
-      "item": "tconstruct:pickaxe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickaxe",
+      "materials": [
+        "tconstruct:bronze",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     },
     {
       "item": "forestry:carton"

@@ -26,10 +26,26 @@
       "item": "minecraft:lava_bucket"
     },
     "P": {
-      "item": "tconstruct:pickaxe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickaxe",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     "A": {
-      "item": "tconstruct:hand_axe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:hand_axe",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     }
   },
   "result": {

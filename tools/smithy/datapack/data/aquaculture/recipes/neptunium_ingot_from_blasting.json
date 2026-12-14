@@ -2,37 +2,102 @@
   "type": "minecraft:blasting",
   "ingredient": [
     {
-      "item": "tconstruct:hand_axe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:hand_axe",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:plate_boots"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_boots",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:chain"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:plate_chestplate"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_chestplate",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:chain"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:dagger"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:dagger",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     },
     {
       "item": "aquaculture:neptunium_fishing_rod"
     },
     {
-      "item": "tconstruct:plate_helmet"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_helmet",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:chain"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:kama"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:kama",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:plate_leggings"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_leggings",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:chain"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:pickaxe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickaxe",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:pickadze"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickadze",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:wood",
+        "tcintegrations:neptunium"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:sword"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:sword",
+      "materials": [
+        "tcintegrations:neptunium",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     },
     {
       "item": "aquaculture:neptunium_bow"

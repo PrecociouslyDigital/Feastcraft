@@ -13,7 +13,14 @@
       "item": "minecraft:dirt"
     },
     "H": {
-      "item": "tconstruct:kama"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:kama",
+      "materials": [
+        "feastcraft_smithy:infused_iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     }
   },
   "result": {

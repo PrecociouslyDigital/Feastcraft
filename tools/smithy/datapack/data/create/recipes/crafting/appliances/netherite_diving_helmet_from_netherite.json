@@ -4,7 +4,16 @@
     "item": "create:copper_diving_helmet"
   },
   "base": {
-    "item": "tconstruct:plate_helmet"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:plate_helmet",
+    "materials": [
+      "tconstruct:iron",
+      "tconstruct:chain"
+    ],
+    "modifiers": [
+      "tconstruct:netherite"
+    ],
+    "material_tier": 4
   },
   "result": {
     "item": "create:netherite_diving_helmet"

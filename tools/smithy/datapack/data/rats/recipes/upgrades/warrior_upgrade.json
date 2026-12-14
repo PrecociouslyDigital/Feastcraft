@@ -18,7 +18,17 @@
       "item": "rats:rat_upgrade_health"
     },
     "S": {
-      "item": "tconstruct:sword"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:sword",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [
+        "tconstruct:diamond"
+      ],
+      "tier": "minecraft:diamond"
     }
   },
   "pattern": [

@@ -16,9 +16,8 @@
         "items": [
           {
             "items": [
-              "minecraft:bow"
-            ],
-            "item": "tconstruct:longbow"
+              "tconstruct:longbow"
+            ]
           }
         ]
       },

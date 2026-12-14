@@ -9,7 +9,13 @@
       "tag": "forge:ingots/iron"
     },
     "S": {
-      "item": "tconstruct:plate_shield"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_shield",
+      "materials": [
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "material_tier": 0
     },
     "U": {
       "item": "rats:rat_upgrade_basic"

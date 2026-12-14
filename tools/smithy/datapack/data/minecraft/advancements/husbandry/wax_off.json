@@ -86,14 +86,13 @@
             "condition": "minecraft:match_tool",
             "predicate": {
               "items": [
-                "minecraft:wooden_axe",
-                "minecraft:golden_axe",
-                "minecraft:stone_axe",
-                "minecraft:iron_axe",
-                "minecraft:diamond_axe",
-                "minecraft:netherite_axe"
-              ],
-              "item": "tconstruct:hand_axe"
+                "tconstruct:hand_axe",
+                "tconstruct:hand_axe",
+                "tconstruct:hand_axe",
+                "tconstruct:hand_axe",
+                "tconstruct:hand_axe",
+                "tconstruct:hand_axe"
+              ]
             }
           }
         ]

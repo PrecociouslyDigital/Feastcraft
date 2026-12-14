@@ -18,11 +18,10 @@
         "items": [
           {
             "items": [
-              "iceandfire:dragonsteel_fire_sword",
-              "iceandfire:dragonsteel_ice_sword",
-              "iceandfire:dragonsteel_lightning_sword"
-            ],
-            "item": "tconstruct:sword"
+              "tconstruct:sword",
+              "tconstruct:sword",
+              "tconstruct:sword"
+            ]
           }
         ]
       }
@@ -33,11 +32,10 @@
         "items": [
           {
             "items": [
-              "iceandfire:dragonsteel_fire_axe",
-              "iceandfire:dragonsteel_ice_axe",
-              "iceandfire:dragonsteel_lightning_axe"
-            ],
-            "item": "tconstruct:hand_axe"
+              "tconstruct:hand_axe",
+              "tconstruct:hand_axe",
+              "tconstruct:hand_axe"
+            ]
           }
         ]
       }

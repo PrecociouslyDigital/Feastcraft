@@ -11,9 +11,8 @@
               "equipment": {
                 "feet": {
                   "items": [
-                    "minecraft:leather_boots"
-                  ],
-                  "item": "tconstruct:travelers_boots"
+                    "tconstruct:travelers_boots"
+                  ]
                 }
               },
               "stepping_on": {

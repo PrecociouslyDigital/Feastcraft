@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "thaumaturge:thaumium_hoe"
-            ],
-            "item": "tconstruct:kama"
+              "tconstruct:kama"
+            ]
           }
         ]
       },

@@ -27,7 +27,13 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:plate_helmet"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:plate_helmet",
+    "materials": [
+      "feastcraft_smithy:void_metal",
+      "tconstruct:chain"
+    ],
+    "modifiers": []
   },
   "components": [
     {

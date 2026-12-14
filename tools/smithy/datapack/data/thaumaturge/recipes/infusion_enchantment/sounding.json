@@ -19,7 +19,15 @@
     }
   ],
   "display_catalyst": {
-    "item": "tconstruct:pickaxe"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:pickaxe",
+    "materials": [
+      "tconstruct:rock",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": [],
+    "tier": "minecraft:stone"
   },
   "enchantment": "sounding",
   "research": {

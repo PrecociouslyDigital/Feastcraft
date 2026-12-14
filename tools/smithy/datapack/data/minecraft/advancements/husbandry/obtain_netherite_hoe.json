@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "minecraft:netherite_hoe"
-            ],
-            "item": "tconstruct:kama"
+              "tconstruct:kama"
+            ]
           }
         ]
       },

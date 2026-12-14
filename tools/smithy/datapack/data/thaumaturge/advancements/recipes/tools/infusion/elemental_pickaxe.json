@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "thaumaturge:thaumium_pickaxe"
-            ],
-            "item": "tconstruct:pickaxe"
+              "tconstruct:pickaxe"
+            ]
           }
         ]
       },

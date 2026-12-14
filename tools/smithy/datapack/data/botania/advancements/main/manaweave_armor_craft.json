@@ -6,12 +6,11 @@
         "items": [
           {
             "items": [
-              "botania:manaweave_helmet",
-              "botania:manaweave_chestplate",
-              "botania:manaweave_leggings",
-              "botania:manaweave_boots"
-            ],
-            "item": "tconstruct:travelers_boots"
+              "tconstruct:travelers_helmet",
+              "tconstruct:travelers_chestplate",
+              "tconstruct:travelers_leggings",
+              "tconstruct:travelers_boots"
+            ]
           }
         ]
       },

@@ -10,7 +10,16 @@
       "item": "naturesaura:token_rage"
     },
     "B": {
-      "item": "tconstruct:plate_boots"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_boots",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:chain"
+      ],
+      "modifiers": [
+        "tconstruct:diamond"
+      ],
+      "material_tier": 3
     },
     "T": {
       "item": "minecraft:tnt"

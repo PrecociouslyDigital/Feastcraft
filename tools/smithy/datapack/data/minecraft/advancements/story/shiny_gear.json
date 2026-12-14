@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "minecraft:diamond_boots"
-            ],
-            "item": "tconstruct:plate_boots"
+              "tconstruct:plate_boots"
+            ]
           }
         ]
       },
@@ -19,9 +18,8 @@
         "items": [
           {
             "items": [
-              "minecraft:diamond_chestplate"
-            ],
-            "item": "tconstruct:plate_chestplate"
+              "tconstruct:plate_chestplate"
+            ]
           }
         ]
       },
@@ -32,9 +30,8 @@
         "items": [
           {
             "items": [
-              "minecraft:diamond_helmet"
-            ],
-            "item": "tconstruct:plate_helmet"
+              "tconstruct:plate_helmet"
+            ]
           }
         ]
       },
@@ -45,9 +42,8 @@
         "items": [
           {
             "items": [
-              "minecraft:diamond_leggings"
-            ],
-            "item": "tconstruct:plate_leggings"
+              "tconstruct:plate_leggings"
+            ]
           }
         ]
       },

@@ -26,9 +26,8 @@
         "items": [
           {
             "items": [
-              "minecraft:shield"
-            ],
-            "item": "tconstruct:plate_shield"
+              "tconstruct:plate_shield"
+            ]
           }
         ]
       },

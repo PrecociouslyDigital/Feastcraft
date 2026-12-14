@@ -7,7 +7,12 @@
   ],
   "key": {
     "L": {
-      "item": "tconstruct:travelers_leggings"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:travelers_leggings",
+      "materials": [
+        "tconstruct:leather"
+      ],
+      "modifiers": []
     },
     "W": {
       "item": "minecraft:white_wool"

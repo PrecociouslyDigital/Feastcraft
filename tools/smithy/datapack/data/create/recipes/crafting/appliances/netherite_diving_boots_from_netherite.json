@@ -4,7 +4,16 @@
     "item": "create:copper_diving_boots"
   },
   "base": {
-    "item": "tconstruct:plate_boots"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:plate_boots",
+    "materials": [
+      "tconstruct:iron",
+      "tconstruct:chain"
+    ],
+    "modifiers": [
+      "tconstruct:netherite"
+    ],
+    "material_tier": 4
   },
   "result": {
     "item": "create:netherite_diving_boots"

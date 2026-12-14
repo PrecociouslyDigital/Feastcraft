@@ -1,7 +1,14 @@
 {
   "type": "minecraft:smithing_transform",
   "base": {
-    "item": "tconstruct:plate_chestplate"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:plate_chestplate",
+    "materials": [
+      "tconstruct:iron",
+      "tconstruct:chain"
+    ],
+    "modifiers": [],
+    "material_tier": 2
   },
   "template": {
     "item": "aquamirae:terrible_upgrade_smithing_template"

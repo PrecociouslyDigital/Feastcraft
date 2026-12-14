@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "minecraft:leather_boots"
-            ],
-            "item": "tconstruct:travelers_boots"
+              "tconstruct:travelers_boots"
+            ]
           }
         ]
       },

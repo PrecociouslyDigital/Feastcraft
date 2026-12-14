@@ -6,7 +6,15 @@
       "tag": "minecraft:arrows"
     },
     "B": {
-      "item": "tconstruct:longbow"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:longbow",
+      "materials": [
+        "tconstruct:wood",
+        "tconstruct:wood",
+        "tconstruct:wood",
+        "tconstruct:string"
+      ],
+      "modifiers": []
     },
     "U": {
       "item": "rats:rat_upgrade_basic"

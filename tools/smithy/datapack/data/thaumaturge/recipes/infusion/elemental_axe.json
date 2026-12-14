@@ -11,7 +11,14 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:hand_axe"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:hand_axe",
+    "materials": [
+      "feastcraft_smithy:thaumium",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": []
   },
   "components": [
     {

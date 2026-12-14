@@ -5,7 +5,13 @@
       "item": "aquaculture:gold_fishing_rod"
     },
     {
-      "item": "tconstruct:dagger"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:dagger",
+      "materials": [
+        "tconstruct:gold",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     }
   ],
   "result": "minecraft:gold_nugget",

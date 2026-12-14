@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_axe"
-            ],
-            "item": "tconstruct:hand_axe"
+              "tconstruct:hand_axe"
+            ]
           }
         ]
       },

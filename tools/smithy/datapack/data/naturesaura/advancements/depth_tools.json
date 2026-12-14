@@ -18,33 +18,28 @@
         "items": [
           {
             "items": [
-              "naturesaura:depth_pickaxe"
-            ],
-            "item": "tconstruct:pickaxe"
+              "tconstruct:pickaxe"
+            ]
           },
           {
             "items": [
-              "naturesaura:depth_sword"
-            ],
-            "item": "tconstruct:sword"
+              "tconstruct:sword"
+            ]
           },
           {
             "items": [
-              "naturesaura:depth_axe"
-            ],
-            "item": "tconstruct:hand_axe"
+              "tconstruct:hand_axe"
+            ]
           },
           {
             "items": [
-              "naturesaura:depth_shovel"
-            ],
-            "item": "tconstruct:pickadze"
+              "tconstruct:pickadze"
+            ]
           },
           {
             "items": [
-              "naturesaura:depth_hoe"
-            ],
-            "item": "tconstruct:kama"
+              "tconstruct:kama"
+            ]
           },
           {
             "items": [

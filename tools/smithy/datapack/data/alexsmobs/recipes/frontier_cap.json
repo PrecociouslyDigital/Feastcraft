@@ -13,7 +13,12 @@
       "item": "alexsmobs:raccoon_tail"
     },
     "C": {
-      "item": "tconstruct:travelers_helmet"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:travelers_helmet",
+      "materials": [
+        "tconstruct:leather"
+      ],
+      "modifiers": []
     }
   },
   "result": {

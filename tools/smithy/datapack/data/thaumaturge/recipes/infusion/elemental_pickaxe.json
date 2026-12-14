@@ -15,7 +15,14 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:pickaxe"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:pickaxe",
+    "materials": [
+      "feastcraft_smithy:thaumium",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": []
   },
   "components": [
     {

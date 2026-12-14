@@ -6,27 +6,23 @@
         "items": [
           {
             "items": [
-              "minecraft:netherite_helmet"
-            ],
-            "item": "tconstruct:plate_helmet"
+              "tconstruct:plate_helmet"
+            ]
           },
           {
             "items": [
-              "minecraft:netherite_chestplate"
-            ],
-            "item": "tconstruct:plate_chestplate"
+              "tconstruct:plate_chestplate"
+            ]
           },
           {
             "items": [
-              "minecraft:netherite_leggings"
-            ],
-            "item": "tconstruct:plate_leggings"
+              "tconstruct:plate_leggings"
+            ]
           },
           {
             "items": [
-              "minecraft:netherite_boots"
-            ],
-            "item": "tconstruct:plate_boots"
+              "tconstruct:plate_boots"
+            ]
           }
         ]
       },

@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "farmersdelight:diamond_knife"
-            ],
-            "item": "tconstruct:dagger"
+              "tconstruct:dagger"
+            ]
           }
         ]
       },
@@ -19,9 +18,8 @@
         "items": [
           {
             "items": [
-              "farmersdelight:flint_knife"
-            ],
-            "item": "tconstruct:dagger"
+              "tconstruct:dagger"
+            ]
           }
         ]
       },
@@ -32,9 +30,8 @@
         "items": [
           {
             "items": [
-              "farmersdelight:golden_knife"
-            ],
-            "item": "tconstruct:dagger"
+              "tconstruct:dagger"
+            ]
           }
         ]
       },
@@ -45,9 +42,8 @@
         "items": [
           {
             "items": [
-              "farmersdelight:iron_knife"
-            ],
-            "item": "tconstruct:dagger"
+              "tconstruct:dagger"
+            ]
           }
         ]
       },
@@ -58,9 +54,8 @@
         "items": [
           {
             "items": [
-              "farmersdelight:netherite_knife"
-            ],
-            "item": "tconstruct:dagger"
+              "tconstruct:dagger"
+            ]
           }
         ]
       },

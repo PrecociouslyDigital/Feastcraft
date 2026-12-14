@@ -12,9 +12,8 @@
         "items": [
           {
             "items": [
-              "croptopia:knife"
-            ],
-            "item": "tconstruct:dagger"
+              "tconstruct:dagger"
+            ]
           }
         ]
       }

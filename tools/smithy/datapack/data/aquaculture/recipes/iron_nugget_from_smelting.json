@@ -5,7 +5,14 @@
       "item": "aquaculture:iron_fishing_rod"
     },
     {
-      "item": "tconstruct:dagger"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:dagger",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     }
   ],
   "result": "minecraft:iron_nugget",

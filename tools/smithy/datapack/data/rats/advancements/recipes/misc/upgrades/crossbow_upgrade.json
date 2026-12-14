@@ -16,9 +16,8 @@
         "items": [
           {
             "items": [
-              "minecraft:crossbow"
-            ],
-            "item": "tconstruct:crossbow"
+              "tconstruct:crossbow"
+            ]
           }
         ]
       },

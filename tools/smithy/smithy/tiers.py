@@ -244,3 +244,41 @@ def conversion(item: str, tags: set[str], tool_definitions: dict[str, Any]) -> J
         materials = _materials(tool, head, tool_definitions)
         return {"tool": tool, "materials": materials, "modifiers": list(_modifier(item))}
     return None
+
+
+# First materials that stand for a vanilla tier, with the harvest tier and Tinkers material tier.
+TIER_MATERIALS_BY_RANK: dict[str, tuple[str, int]] = {
+    "tconstruct:wood": ("minecraft:wood", 0),
+    "tconstruct:rock": ("minecraft:stone", 1),
+    "tconstruct:iron": ("minecraft:iron", 2),
+}
+# Modifiers that lift a conversion to a higher vanilla tier.
+MODIFIER_TIERS: dict[str, tuple[str, int]] = {
+    "tconstruct:diamond": ("minecraft:diamond", 3),
+    "tconstruct:netherite": ("minecraft:netherite", 4),
+}
+# Tools whose first part is a head, so a better head stands in for the source's tier.
+HEAD_TOOLS = frozenset({"tconstruct:sword", "tconstruct:pickaxe", "tconstruct:hand_axe",
+                        "tconstruct:pickadze", "tconstruct:kama", "tconstruct:dagger"})
+
+
+def stand_in(made: Json) -> Json:
+    """The ingredient that takes the place of a retired item in a recipe.
+
+    A conversion from a vanilla tier also takes better Tinkers tools: a head with that harvest
+    tier or better, or plating with that Tinkers material tier or better. Every other material,
+    such as gold, has to match exactly.
+    """
+    out: Json = {"type": "feastcraft_smithy:tinkers_tool", "tool": made["tool"],
+                 "materials": made["materials"], "modifiers": made["modifiers"]}
+    tier = TIER_MATERIALS_BY_RANK.get(made["materials"][0])
+    if tier is None:
+        return out
+    for modifier in made["modifiers"]:
+        tier = MODIFIER_TIERS.get(modifier, tier)
+    harvest, material = tier
+    if made["tool"] in HEAD_TOOLS:
+        out["tier"] = harvest
+    elif made["tool"].startswith("tconstruct:plate_"):
+        out["material_tier"] = material
+    return out

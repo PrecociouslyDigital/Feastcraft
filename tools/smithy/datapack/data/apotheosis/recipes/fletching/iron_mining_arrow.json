@@ -8,7 +8,15 @@
   ],
   "ingredients": [
     {
-      "item": "tconstruct:pickaxe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickaxe",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     {
       "item": "minecraft:stick"

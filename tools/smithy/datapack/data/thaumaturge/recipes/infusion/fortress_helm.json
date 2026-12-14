@@ -15,7 +15,13 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:plate_helmet"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:plate_helmet",
+    "materials": [
+      "feastcraft_smithy:thaumium",
+      "tconstruct:chain"
+    ],
+    "modifiers": []
   },
   "components": [
     {

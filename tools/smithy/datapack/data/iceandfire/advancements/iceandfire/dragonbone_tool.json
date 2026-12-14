@@ -18,13 +18,12 @@
         "items": [
           {
             "items": [
-              "iceandfire:dragonbone_sword",
-              "iceandfire:dragonbone_axe",
-              "iceandfire:dragonbone_pickaxe",
-              "iceandfire:dragonbone_shovel",
-              "iceandfire:dragonbone_hoe"
-            ],
-            "item": "tconstruct:kama"
+              "tconstruct:sword",
+              "tconstruct:hand_axe",
+              "tconstruct:pickaxe",
+              "tconstruct:pickadze",
+              "tconstruct:kama"
+            ]
           }
         ]
       }

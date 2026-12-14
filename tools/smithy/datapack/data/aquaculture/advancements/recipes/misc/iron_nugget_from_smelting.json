@@ -24,9 +24,8 @@
         "items": [
           {
             "items": [
-              "aquaculture:iron_fillet_knife"
-            ],
-            "item": "tconstruct:dagger"
+              "tconstruct:dagger"
+            ]
           }
         ]
       }

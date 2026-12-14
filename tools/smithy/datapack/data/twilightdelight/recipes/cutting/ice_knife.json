@@ -1,7 +1,16 @@
 {
   "type": "twilightdelight:frozen",
   "ingredient": {
-    "item": "tconstruct:dagger"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:dagger",
+    "materials": [
+      "tconstruct:iron",
+      "tconstruct:wood"
+    ],
+    "modifiers": [
+      "tconstruct:diamond"
+    ],
+    "tier": "minecraft:diamond"
   },
   "result": {
     "item": "twilightdelight:ice_knife",

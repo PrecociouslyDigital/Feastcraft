@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "thaumaturge:thaumium_axe"
-            ],
-            "item": "tconstruct:hand_axe"
+              "tconstruct:hand_axe"
+            ]
           }
         ]
       },

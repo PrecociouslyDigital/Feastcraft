@@ -19,7 +19,15 @@
     }
   ],
   "display_catalyst": {
-    "item": "tconstruct:pickadze"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:pickadze",
+    "materials": [
+      "tconstruct:iron",
+      "tconstruct:wood",
+      "tconstruct:iron"
+    ],
+    "modifiers": [],
+    "tier": "minecraft:iron"
   },
   "enchantment": "destructive",
   "research": {

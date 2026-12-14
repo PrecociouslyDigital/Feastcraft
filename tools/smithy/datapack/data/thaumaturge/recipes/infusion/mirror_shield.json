@@ -15,7 +15,13 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:plate_shield"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:plate_shield",
+    "materials": [
+      "tconstruct:wood"
+    ],
+    "modifiers": [],
+    "material_tier": 0
   },
   "components": [
     {

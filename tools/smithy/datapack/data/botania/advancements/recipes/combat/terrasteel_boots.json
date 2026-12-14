@@ -16,9 +16,8 @@
         "items": [
           {
             "items": [
-              "botania:manasteel_boots"
-            ],
-            "item": "tconstruct:plate_boots"
+              "tconstruct:plate_boots"
+            ]
           }
         ]
       },

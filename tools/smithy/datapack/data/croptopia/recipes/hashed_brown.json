@@ -12,7 +12,14 @@
       "tag": "forge:olive_oils"
     },
     "4": {
-      "item": "tconstruct:dagger"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:dagger",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     }
   },
   "pattern": [

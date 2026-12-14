@@ -15,7 +15,13 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:plate_chestplate"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:plate_chestplate",
+    "materials": [
+      "feastcraft_smithy:thaumium",
+      "tconstruct:chain"
+    ],
+    "modifiers": []
   },
   "components": [
     {

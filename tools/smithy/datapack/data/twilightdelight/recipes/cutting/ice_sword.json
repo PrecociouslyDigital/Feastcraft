@@ -1,7 +1,17 @@
 {
   "type": "twilightdelight:frozen",
   "ingredient": {
-    "item": "tconstruct:sword"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:sword",
+    "materials": [
+      "tconstruct:iron",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": [
+      "tconstruct:diamond"
+    ],
+    "tier": "minecraft:diamond"
   },
   "result": {
     "item": "twilightforest:ice_sword",

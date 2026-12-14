@@ -29,6 +29,25 @@ Json = dict[str, Any]
 
 FALSE = {"conditions": [{"type": "forge:false"}]}
 
+# Recipe types that read their ingredients with Forge's Ingredient.fromJson, so the smithy's own
+# ingredient type works in them.
+FORGE_INGREDIENTS = frozenset({
+    "minecraft:crafting_shaped",
+    "minecraft:crafting_shapeless",
+    "minecraft:smithing_transform",
+    "minecraft:smelting",
+    "minecraft:blasting",
+    "minecraft:smoking",
+    "minecraft:campfire_cooking",
+    "botania:armor_upgrade",
+    "apotheosis:fletching",
+    "twilightdelight:frozen",
+    "thaumaturge:infusion",
+    "thaumaturge:infusion_enchantment",
+    "thaumaturge:runic_augment",
+    "thaumaturge:arcane_workbench_shaped",
+})
+
 # Tinkers recipes that melt or cast a disabled item are how it becomes ingots, so they stay.
 TINKERS_PREFIX = "tconstruct:"
 
@@ -97,8 +116,8 @@ def only_takes_disabled(slots: tuple[tuple[tuple[str, int], ...], ...], replacem
     return bool(slots) and all(all(item in replacements for item, _ in slot) for slot in slots)
 
 
-def rewrite(recipe: Json, replacements: dict[str, str]) -> bool:
-    """Swap every disabled item a recipe consumes for its Tinkers stand-in.
+def rewrite(recipe: Json, stand_ins: dict[str, Json]) -> bool:
+    """Swap every disabled item a recipe consumes for the smithy's ingredient that stands in for it.
 
     The result is not an ingredient: a recipe whose result is disabled is
     overridden whole, not rewritten into a mismatched Tinkers tool.
@@ -107,9 +126,24 @@ def rewrite(recipe: Json, replacements: dict[str, str]) -> bool:
     for container, item in list(export.recipe_items(recipe)):
         if container is recipe.get("result") or container is recipe.get("results"):
             continue
-        if item in replacements:
-            container["item"] = replacements[item]
+        if item in stand_ins and container.get("item") == item:
+            container.clear()
+            container.update(stand_ins[item])
             changed = True
+    return changed
+
+
+def swap_items(advancement: Json, replacements: dict[str, str]) -> bool:
+    """Swap every disabled item an advancement names for its Tinkers tool."""
+    changed = False
+    for container, item in list(export.advancement_items(advancement)):
+        if item not in replacements:
+            continue
+        if container.get("item") == item:
+            container["item"] = replacements[item]
+        else:
+            container["items"] = [replacements.get(id, id) for id in container["items"]]
+        changed = True
     return changed
 
 
@@ -155,6 +189,8 @@ def build(export_dir: Path) -> None:
         tag_file.write_text(json.dumps(disabled, indent=2) + "\n")
 
     replacements = {item: made["tool"] for item, made in converts.items()}
+    stand_ins = {item: tiers.stand_in(made) for item, made in converts.items()}
+    unreadable: set[str] = set()
     # Some recipes' JSON doesn't name a fixed result, and it only shows in the
     # export's recipe table. Overrides come from both.
     row_results = {recipe.id: recipe.result for recipe in pack.recipes}
@@ -179,17 +215,23 @@ def build(export_dir: Path) -> None:
             target.write_text(json.dumps(FALSE, indent=2) + "\n")
             overridden += 1
             continue
-        if rewrite(recipe, replacements):
+        if any(item in replacements for _, item in export.recipe_items(recipe)) and recipe_type not in FORGE_INGREDIENTS:
+            unreadable.add(recipe_type)
+            continue
+        if rewrite(recipe, stand_ins):
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(json.dumps(recipe, indent=2) + "\n")
             rewritten += 1
     for id, advancement in export.advancements(export_dir):
         namespace, _, path = id.partition(":")
-        if rewrite(advancement, replacements):
+        if swap_items(advancement, replacements):
             target = recipes_dir / namespace / "advancements" / f"{path}.json"
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(json.dumps(advancement, indent=2) + "\n")
 
+    if unreadable:
+        raise SystemExit(f"these recipe types take a disabled item, but aren't known to read Forge ingredients: "
+                         f"{', '.join(sorted(unreadable))}. Check each, then add it to FORGE_INGREDIENTS.")
     print(f"{len(converts)} conversions, {overridden} recipes overridden, {rewritten} rewritten")
 
 

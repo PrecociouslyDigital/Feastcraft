@@ -19,7 +19,14 @@
     }
   ],
   "display_catalyst": {
-    "item": "tconstruct:sword"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:sword",
+    "materials": [
+      "tconstruct:gold",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": []
   },
   "enchantment": "essence",
   "research": {

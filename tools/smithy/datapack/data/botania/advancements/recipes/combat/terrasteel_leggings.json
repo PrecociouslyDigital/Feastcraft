@@ -16,9 +16,8 @@
         "items": [
           {
             "items": [
-              "botania:manasteel_leggings"
-            ],
-            "item": "tconstruct:plate_leggings"
+              "tconstruct:plate_leggings"
+            ]
           }
         ]
       },

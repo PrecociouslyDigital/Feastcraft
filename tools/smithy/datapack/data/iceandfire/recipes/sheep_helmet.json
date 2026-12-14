@@ -6,7 +6,12 @@
   ],
   "key": {
     "L": {
-      "item": "tconstruct:travelers_helmet"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:travelers_helmet",
+      "materials": [
+        "tconstruct:leather"
+      ],
+      "modifiers": []
     },
     "W": {
       "item": "minecraft:white_wool"

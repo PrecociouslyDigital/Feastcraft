@@ -4,7 +4,12 @@
     "item": "frostiful:fur_upgrade_template"
   },
   "base": {
-    "item": "tconstruct:travelers_chestplate"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:travelers_chestplate",
+    "materials": [
+      "tconstruct:chain"
+    ],
+    "modifiers": []
   },
   "addition": {
     "item": "frostiful:fur_padding"

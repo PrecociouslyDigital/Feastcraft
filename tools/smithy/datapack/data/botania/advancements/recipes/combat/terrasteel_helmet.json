@@ -16,9 +16,8 @@
         "items": [
           {
             "items": [
-              "botania:manasteel_helmet"
-            ],
-            "item": "tconstruct:plate_helmet"
+              "tconstruct:plate_helmet"
+            ]
           }
         ]
       },

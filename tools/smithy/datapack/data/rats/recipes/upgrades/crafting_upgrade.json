@@ -3,7 +3,15 @@
   "category": "misc",
   "key": {
     "A": {
-      "item": "tconstruct:hand_axe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:hand_axe",
+      "materials": [
+        "tconstruct:rock",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:stone"
     },
     "C": {
       "tag": "forge:cheese"
@@ -12,7 +20,15 @@
       "tag": "minecraft:planks"
     },
     "S": {
-      "item": "tconstruct:pickaxe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickaxe",
+      "materials": [
+        "tconstruct:rock",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:stone"
     },
     "T": {
       "item": "minecraft:crafting_table"

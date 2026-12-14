@@ -9,7 +9,15 @@
       "item": "rats:farmer_hat"
     },
     "H": {
-      "item": "tconstruct:kama"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:kama",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     "S": {
       "tag": "forge:seeds"

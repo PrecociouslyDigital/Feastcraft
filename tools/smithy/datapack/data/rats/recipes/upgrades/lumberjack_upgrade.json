@@ -3,7 +3,15 @@
   "category": "misc",
   "key": {
     "A": {
-      "item": "tconstruct:hand_axe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:hand_axe",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     "B": {
       "item": "minecraft:black_wool"

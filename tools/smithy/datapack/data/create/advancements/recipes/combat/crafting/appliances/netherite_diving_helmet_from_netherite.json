@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "minecraft:netherite_helmet"
-            ],
-            "item": "tconstruct:plate_helmet"
+              "tconstruct:plate_helmet"
+            ]
           }
         ]
       },

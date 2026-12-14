@@ -19,7 +19,15 @@
     }
   ],
   "display_catalyst": {
-    "item": "tconstruct:hand_axe"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:hand_axe",
+    "materials": [
+      "tconstruct:rock",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": [],
+    "tier": "minecraft:stone"
   },
   "enchantment": "burrowing",
   "research": {

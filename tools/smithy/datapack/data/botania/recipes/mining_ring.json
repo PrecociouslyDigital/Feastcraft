@@ -9,7 +9,14 @@
       "tag": "botania:manasteel_ingots"
     },
     "P": {
-      "item": "tconstruct:pickaxe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickaxe",
+      "materials": [
+        "tconstruct:gold",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     }
   },
   "pattern": [

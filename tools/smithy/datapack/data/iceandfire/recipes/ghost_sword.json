@@ -3,7 +3,14 @@
   "category": "equipment",
   "ingredients": [
     {
-      "item": "tconstruct:sword"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:sword",
+      "materials": [
+        "tconstruct:blazing_bone",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     },
     {
       "item": "iceandfire:ghost_ingot"

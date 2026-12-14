@@ -4,7 +4,16 @@
     "item": "create:copper_backtank"
   },
   "base": {
-    "item": "tconstruct:plate_chestplate"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:plate_chestplate",
+    "materials": [
+      "tconstruct:iron",
+      "tconstruct:chain"
+    ],
+    "modifiers": [
+      "tconstruct:netherite"
+    ],
+    "material_tier": 4
   },
   "result": {
     "item": "create:netherite_backtank"

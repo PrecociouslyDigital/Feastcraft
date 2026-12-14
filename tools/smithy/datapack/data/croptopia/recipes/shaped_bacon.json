@@ -6,7 +6,14 @@
   ],
   "key": {
     "1": {
-      "item": "tconstruct:dagger"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:dagger",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     "2": {
       "item": "minecraft:porkchop"

@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "thaumaturge:void_chest"
-            ],
-            "item": "tconstruct:plate_chestplate"
+              "tconstruct:plate_chestplate"
+            ]
           }
         ]
       },

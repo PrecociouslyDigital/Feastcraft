@@ -15,7 +15,14 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:sword"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:sword",
+    "materials": [
+      "feastcraft_smithy:thaumium",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": []
   },
   "components": [
     {

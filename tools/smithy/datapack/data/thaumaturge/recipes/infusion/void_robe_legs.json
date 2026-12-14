@@ -23,7 +23,13 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:plate_leggings"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:plate_leggings",
+    "materials": [
+      "feastcraft_smithy:void_metal",
+      "tconstruct:chain"
+    ],
+    "modifiers": []
   },
   "components": [
     {

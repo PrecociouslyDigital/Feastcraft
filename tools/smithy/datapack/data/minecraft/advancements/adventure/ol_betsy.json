@@ -5,9 +5,8 @@
       "conditions": {
         "item": {
           "items": [
-            "minecraft:crossbow"
-          ],
-          "item": "tconstruct:crossbow"
+            "tconstruct:crossbow"
+          ]
         }
       },
       "trigger": "minecraft:shot_crossbow"

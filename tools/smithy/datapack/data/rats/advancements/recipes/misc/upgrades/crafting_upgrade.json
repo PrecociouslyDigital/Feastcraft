@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "minecraft:stone_axe"
-            ],
-            "item": "tconstruct:hand_axe"
+              "tconstruct:hand_axe"
+            ]
           }
         ]
       },
@@ -29,9 +28,8 @@
         "items": [
           {
             "items": [
-              "minecraft:stone_pickaxe"
-            ],
-            "item": "tconstruct:pickaxe"
+              "tconstruct:pickaxe"
+            ]
           }
         ]
       },

@@ -30,9 +30,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_hoe"
-            ],
-            "item": "tconstruct:kama"
+              "tconstruct:kama"
+            ]
           }
         ]
       },

@@ -5,46 +5,134 @@
   "experience": 0.1,
   "ingredient": [
     {
-      "item": "tconstruct:pickaxe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickaxe",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     {
-      "item": "tconstruct:pickadze"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickadze",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:iron"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     {
-      "item": "tconstruct:hand_axe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:hand_axe",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     {
-      "item": "tconstruct:kama"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:kama",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     {
-      "item": "tconstruct:sword"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:sword",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:iron"
     },
     {
-      "item": "tconstruct:plate_helmet"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_helmet",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:chain"
+      ],
+      "modifiers": [],
+      "material_tier": 2
     },
     {
-      "item": "tconstruct:plate_chestplate"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_chestplate",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:chain"
+      ],
+      "modifiers": [],
+      "material_tier": 2
     },
     {
-      "item": "tconstruct:plate_leggings"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_leggings",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:chain"
+      ],
+      "modifiers": [],
+      "material_tier": 2
     },
     {
-      "item": "tconstruct:plate_boots"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:plate_boots",
+      "materials": [
+        "tconstruct:iron",
+        "tconstruct:chain"
+      ],
+      "modifiers": [],
+      "material_tier": 2
     },
     {
       "item": "minecraft:iron_horse_armor"
     },
     {
-      "item": "tconstruct:travelers_helmet"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:travelers_helmet",
+      "materials": [
+        "tconstruct:chain"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:travelers_chestplate"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:travelers_chestplate",
+      "materials": [
+        "tconstruct:chain"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:travelers_leggings"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:travelers_leggings",
+      "materials": [
+        "tconstruct:chain"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:travelers_boots"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:travelers_boots",
+      "materials": [
+        "tconstruct:chain"
+      ],
+      "modifiers": []
     }
   ],
   "result": "minecraft:iron_nugget"

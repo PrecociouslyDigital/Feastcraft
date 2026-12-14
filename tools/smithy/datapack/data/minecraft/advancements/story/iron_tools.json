@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_pickaxe"
-            ],
-            "item": "tconstruct:pickaxe"
+              "tconstruct:pickaxe"
+            ]
           }
         ]
       },

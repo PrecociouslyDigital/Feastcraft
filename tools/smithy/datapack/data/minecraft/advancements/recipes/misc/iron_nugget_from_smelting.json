@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "minecraft:chainmail_boots"
-            ],
-            "item": "tconstruct:travelers_boots"
+              "tconstruct:travelers_boots"
+            ]
           }
         ]
       },
@@ -19,9 +18,8 @@
         "items": [
           {
             "items": [
-              "minecraft:chainmail_chestplate"
-            ],
-            "item": "tconstruct:travelers_chestplate"
+              "tconstruct:travelers_chestplate"
+            ]
           }
         ]
       },
@@ -32,9 +30,8 @@
         "items": [
           {
             "items": [
-              "minecraft:chainmail_helmet"
-            ],
-            "item": "tconstruct:travelers_helmet"
+              "tconstruct:travelers_helmet"
+            ]
           }
         ]
       },
@@ -45,9 +42,8 @@
         "items": [
           {
             "items": [
-              "minecraft:chainmail_leggings"
-            ],
-            "item": "tconstruct:travelers_leggings"
+              "tconstruct:travelers_leggings"
+            ]
           }
         ]
       },
@@ -58,9 +54,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_axe"
-            ],
-            "item": "tconstruct:hand_axe"
+              "tconstruct:hand_axe"
+            ]
           }
         ]
       },
@@ -71,9 +66,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_boots"
-            ],
-            "item": "tconstruct:plate_boots"
+              "tconstruct:plate_boots"
+            ]
           }
         ]
       },
@@ -84,9 +78,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_chestplate"
-            ],
-            "item": "tconstruct:plate_chestplate"
+              "tconstruct:plate_chestplate"
+            ]
           }
         ]
       },
@@ -97,9 +90,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_helmet"
-            ],
-            "item": "tconstruct:plate_helmet"
+              "tconstruct:plate_helmet"
+            ]
           }
         ]
       },
@@ -110,9 +102,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_hoe"
-            ],
-            "item": "tconstruct:kama"
+              "tconstruct:kama"
+            ]
           }
         ]
       },
@@ -135,9 +126,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_leggings"
-            ],
-            "item": "tconstruct:plate_leggings"
+              "tconstruct:plate_leggings"
+            ]
           }
         ]
       },
@@ -148,9 +138,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_pickaxe"
-            ],
-            "item": "tconstruct:pickaxe"
+              "tconstruct:pickaxe"
+            ]
           }
         ]
       },
@@ -161,9 +150,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_shovel"
-            ],
-            "item": "tconstruct:pickadze"
+              "tconstruct:pickadze"
+            ]
           }
         ]
       },
@@ -174,9 +162,8 @@
         "items": [
           {
             "items": [
-              "minecraft:iron_sword"
-            ],
-            "item": "tconstruct:sword"
+              "tconstruct:sword"
+            ]
           }
         ]
       },

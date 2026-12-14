@@ -62,9 +62,8 @@
         "items": [
           {
             "items": [
-              "minecraft:diamond_sword"
-            ],
-            "item": "tconstruct:sword"
+              "tconstruct:sword"
+            ]
           }
         ]
       },

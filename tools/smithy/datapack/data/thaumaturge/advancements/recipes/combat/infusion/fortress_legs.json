@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "thaumaturge:thaumium_legs"
-            ],
-            "item": "tconstruct:plate_leggings"
+              "tconstruct:plate_leggings"
+            ]
           }
         ]
       },

@@ -16,9 +16,8 @@
         "items": [
           {
             "items": [
-              "botania:manasteel_chestplate"
-            ],
-            "item": "tconstruct:plate_chestplate"
+              "tconstruct:plate_chestplate"
+            ]
           }
         ]
       },

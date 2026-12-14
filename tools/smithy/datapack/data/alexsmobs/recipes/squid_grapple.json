@@ -10,7 +10,14 @@
       "item": "alexsmobs:lost_tentacle"
     },
     "B": {
-      "item": "tconstruct:crossbow"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:crossbow",
+      "materials": [
+        "tconstruct:wood",
+        "tconstruct:wood",
+        "tconstruct:string"
+      ],
+      "modifiers": []
     },
     "C": {
       "item": "minecraft:copper_ingot"

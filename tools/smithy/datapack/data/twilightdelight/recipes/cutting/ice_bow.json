@@ -1,7 +1,15 @@
 {
   "type": "twilightdelight:frozen",
   "ingredient": {
-    "item": "tconstruct:longbow"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:longbow",
+    "materials": [
+      "tconstruct:wood",
+      "tconstruct:wood",
+      "tconstruct:wood",
+      "tconstruct:string"
+    ],
+    "modifiers": []
   },
   "result": {
     "item": "twilightforest:ice_bow",

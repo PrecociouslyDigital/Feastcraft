@@ -19,7 +19,15 @@
     }
   ],
   "display_catalyst": {
-    "item": "tconstruct:sword"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:sword",
+    "materials": [
+      "tconstruct:iron",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": [],
+    "tier": "minecraft:iron"
   },
   "enchantment": "arcing",
   "research": {

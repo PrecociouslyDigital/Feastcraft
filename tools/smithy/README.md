@@ -58,10 +58,17 @@ committing: the keeps are curation, not generation.
   Loader. The mod reads both through the reload listener.
 - A `forge:false` override for every live recipe whose result is disabled,
   including smithing upgrades, Forestry kits and Twilight Forest's fiery tools.
-- A rewrite of every live recipe that consumes a disabled item, with
-  `{"item": X}` replaced by the conversion's Tinkers item. The dispenser's bow
-  takes a longbow, the cooking pot takes a pickadze. Tinkers melting recipes for
-  disabled items are left alone: they are how a retired item becomes ingots.
+- A `forge:false` override for every recipe that takes only disabled items,
+  such as a furnace recipe that smelts a copper axe down.
+- A rewrite of every other live recipe that consumes a disabled item. Its
+  `{"item": X}` becomes the mod's `feastcraft_smithy:tinkers_tool` ingredient,
+  which takes the Tinkers tools X converts to. A conversion from a vanilla
+  tier also takes a better head or plating: a recipe that wanted a diamond
+  pickaxe takes a cobalt pickaxe, or an iron one with the Diamond modifier.
+  Every other material, such as gold, has to match. The generator only
+  rewrites recipe types listed in `FORGE_INGREDIENTS`, which read their
+  ingredients through Forge. Tinkers melting recipes for disabled items are
+  left alone: they are how a retired item becomes ingots.
 - The same id rewrite for advancement criteria, so "Isn't It Iron Pick", "Suit
   Up" and "Serious Dedication" stay obtainable — they pay skill points.
 

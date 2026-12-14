@@ -6,9 +6,8 @@
         "items": [
           {
             "items": [
-              "forestry:bronze_pickaxe"
-            ],
-            "item": "tconstruct:pickaxe"
+              "tconstruct:pickaxe"
+            ]
           }
         ]
       },

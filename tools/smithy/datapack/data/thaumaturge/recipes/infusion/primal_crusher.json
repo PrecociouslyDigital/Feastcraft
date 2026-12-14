@@ -35,10 +35,24 @@
   },
   "components": [
     {
-      "item": "tconstruct:pickaxe"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickaxe",
+      "materials": [
+        "feastcraft_smithy:void_metal",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": []
     },
     {
-      "item": "tconstruct:pickadze"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickadze",
+      "materials": [
+        "feastcraft_smithy:void_metal",
+        "tconstruct:wood",
+        "feastcraft_smithy:void_metal"
+      ],
+      "modifiers": []
     },
     {
       "item": "thaumaturge:elemental_pickaxe"

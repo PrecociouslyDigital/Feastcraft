@@ -6,7 +6,15 @@
       "tag": "forge:ingots/copper"
     },
     "Y": {
-      "item": "tconstruct:pickadze"
+      "type": "feastcraft_smithy:tinkers_tool",
+      "tool": "tconstruct:pickadze",
+      "materials": [
+        "tconstruct:wood",
+        "tconstruct:wood",
+        "tconstruct:wood"
+      ],
+      "modifiers": [],
+      "tier": "minecraft:wood"
     },
     "Z": [
       {

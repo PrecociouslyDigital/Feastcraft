@@ -4,7 +4,14 @@
     "item": "twilightdelight:experiment_110"
   },
   "base": {
-    "item": "tconstruct:sword"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:sword",
+    "materials": [
+      "tconstruct:fiery",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": []
   },
   "result": {
     "item": "twilightdelight:teardrop_sword"

@@ -7,7 +7,15 @@
     "item": "frostiful:fur_boots"
   },
   "addition": {
-    "item": "tconstruct:sword"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:sword",
+    "materials": [
+      "tconstruct:iron",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": [],
+    "tier": "minecraft:iron"
   },
   "result": {
     "item": "frostiful:ice_skates"

@@ -15,7 +15,14 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:kama"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:kama",
+    "materials": [
+      "feastcraft_smithy:thaumium",
+      "tconstruct:wood",
+      "tconstruct:wood"
+    ],
+    "modifiers": []
   },
   "components": [
     {

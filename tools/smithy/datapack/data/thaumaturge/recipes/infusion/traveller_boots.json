@@ -11,7 +11,12 @@
     }
   ],
   "catalyst": {
-    "item": "tconstruct:travelers_boots"
+    "type": "feastcraft_smithy:tinkers_tool",
+    "tool": "tconstruct:travelers_boots",
+    "materials": [
+      "tconstruct:leather"
+    ],
+    "modifiers": []
   },
   "components": [
     {
