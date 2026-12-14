@@ -49,9 +49,9 @@ subjects, which keeps it under 32,000 bytes. The most probable aspects over even
 most four, at 2, 5, 10 or 15 by probability. That mapping is crude, so a raw material that matters belongs
 in `aspects.toml`.
 
-Jev answers first. Where Jev is unsure, mammoth-1 is asked too and its answer wins. mammoth-1 knows
-more about the world, but it's paid, so it only gets the tenth of subjects where no aspect is
-clearly there.
+Jev answers first. It's paid, but cheap. Where Jev is unsure, mammoth-1 is asked too and its answer
+wins. mammoth-1 knows more about the world, but it only answers about 1,000 requests a day for
+free, so it only gets the tenth of subjects where no aspect is clearly there.
 
 `aspects` writes the requests it has no answer for to `build/pending`, and prints how to send them:
 
