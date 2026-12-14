@@ -4,6 +4,10 @@ Writes out the data a fresh world in the real pack would load, merged across eve
 datapack and generated pack, so there is one place to grep for a recipe, tag, loot table or
 advancement and see what the game ends up with.
 
+The datapacks this repo's tools generate, the Open Loader packs named `feastcraft_*`, are left out.
+This keeps each tool from reading its own output. To see one of those packs, look at its
+`datapack/` folder under `tools/`.
+
 ```sh
 scripts/export-datapack                        # Feastcraft3 into build/datapack-export
 scripts/export-datapack instance=Feastcraft2 out=/tmp/fc2

@@ -41,6 +41,7 @@ import net.minecraft.server.WorldLoader;
 import net.minecraft.server.packs.PackResources;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.server.packs.repository.PackRepository;
+import net.minecraft.server.packs.repository.RepositorySource;
 import net.minecraft.server.packs.repository.ServerPacksSource;
 import net.minecraft.server.packs.resources.CloseableResourceManager;
 import net.minecraft.server.packs.resources.Resource;
@@ -63,8 +64,11 @@ import net.minecraftforge.forgespi.language.IModFileInfo;
  * <li>{@code recipes.tsv} lists the recipes the game is left with after loading those files.
  * <li>{@code aspects.tsv} lists the aspects Thaumaturge gives items and mobs.
  * </ul>
+ * The repo's generated datapacks are left out, so no tool reads its own output.
  */
 final class MergedData {
+    // Open Loader's ids for the repo's generated datapacks, such as data/feastcraft_smithy.
+    private static final String GENERATED_PACKS = "data/feastcraft_";
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create();
 
     private MergedData() {
@@ -74,7 +78,8 @@ final class MergedData {
     static void write(Path output) {
         Minecraft minecraft = Minecraft.getInstance();
         PackRepository repository = new PackRepository(new ServerPacksSource());
-        ModLoader.get().postEvent(new AddPackFindersEvent(PackType.SERVER_DATA, repository::addPackFinder));
+        ModLoader.get().postEvent(new AddPackFindersEvent(PackType.SERVER_DATA,
+                finder -> repository.addPackFinder(withoutGeneratedPacks(finder))));
         // The load the Create World screen does before there is a world.
         WorldLoader.PackConfig freshWorld = new WorldLoader.PackConfig(repository, WorldDataConfiguration.DEFAULT, false, true);
         WorldLoader.InitConfig load = new WorldLoader.InitConfig(freshWorld, Commands.CommandSelection.INTEGRATED, 2);
@@ -85,7 +90,7 @@ final class MergedData {
                         Files.createDirectories(output);
                         bindItemTags(serverResources, registries.compositeAccess());
                         RecipeList.write(output, serverResources.getRecipeManager(), registries.compositeAccess());
-                        AspectList.write(output, resources, serverResources.getRecipeManager(), registries.compositeAccess());
+                        AspectList.write(output, serverResources.getRecipeManager(), registries.compositeAccess());
                         writeFiles(output, resources);
                     } catch (IOException e) {
                         throw new UncheckedIOException(e);
@@ -95,6 +100,14 @@ final class MergedData {
         // The load finishes on this thread, so it has to keep running its tasks while it waits.
         minecraft.managedBlock(written::isDone);
         written.join();
+    }
+
+    private static RepositorySource withoutGeneratedPacks(RepositorySource finder) {
+        return packs -> finder.loadPacks(pack -> {
+            if (!pack.getId().startsWith(GENERATED_PACKS)) {
+                packs.accept(pack);
+            }
+        });
     }
 
     /**
