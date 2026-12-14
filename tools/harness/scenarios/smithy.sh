@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # The smithy in play: a zombie's plain gear arrives as Tinkers tools, dungeon loot holds no
-# vanilla tools, a given diamond pickaxe becomes a Tinkers pickaxe with the Diamond modifier,
+# vanilla tools, a given diamond pickaxe becomes a Tinkers pickaxe with the Diamond modifier, a given
+# golden pickaxe becomes a gold-headed Tinkers pickaxe with vanilla's stats,
 # and an ancient will works on a full Terrestrial plate set.
 #
 #   scripts/harness up mod=smithy && tools/harness/scenarios/smithy.sh
@@ -27,6 +28,17 @@ expect "the pickaxe is a Tinkers pickaxe" '.lines[-1].text | contains("tconstruc
 expect "it left vanilla behind" '(.lines[-1].text | contains("diamond_pickaxe")) | not' "$give"
 expect "it carries the Diamond modifier" '.lines[-1].text | contains("tconstruct:diamond")' "$give"
 shot smithy_given_pickaxe
+
+step "Given a golden pickaxe"
+run "/clear @s" >/dev/null
+run "/give @s minecraft:golden_pickaxe" >/dev/null
+call wait ticks=30 >/dev/null
+give=$(run "/data get entity @s Inventory")
+expect "the pickaxe is a Tinkers pickaxe" '.lines[-1].text | contains("tconstruct:pickaxe")' "$give"
+expect "its head is gold" '.lines[-1].text | contains("\"tconstruct:gold\"")' "$give"
+expect "it mines at gold tier" '.lines[-1].text | contains("\"minecraft:gold\"")' "$give"
+expect "it lasts as long as a vanilla golden pickaxe" '.lines[-1].text | test("tconstruct:durability\"?: ?32")' "$give"
+shot smithy_given_golden_pickaxe
 
 step "A zombie's plain gear"
 run "/kill @e[type=!player]" >/dev/null

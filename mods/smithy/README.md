@@ -43,6 +43,10 @@ originals from Tinkers' own modifiers: Void Metal repairs itself (Preserved),
 Necromium leeches (Lifesteal), Resonarium swings on its vibration (Kinetic),
 Warden carapace ignores knockback. Warp isn't recreated.
 
+Gold gets head stats too, which Tinkers leaves out: a gold head on a wooden handle
+and binding makes the vanilla golden tool, with 32 durability, mining speed 12 and
+gold harvest tier. Gold heads are cast from molten gold, like the other metals.
+
 Part sprites come from `/tconstruct generate part_textures all` in the harness
 — see `breadcrumbs/mods/smithy/`.
 

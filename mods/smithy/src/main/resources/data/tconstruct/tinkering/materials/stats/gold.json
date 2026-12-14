@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 32,
+      "melee_attack": 0.0,
+      "mining_speed": 12.0,
+      "mining_tier": "minecraft:gold"
+    }
+  }
+}
