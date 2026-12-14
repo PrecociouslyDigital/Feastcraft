@@ -7478,7 +7478,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_alexscaves_pewen_log": {
       "type": "item",
@@ -7489,7 +7489,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_alexscaves_pewen_sapling": {
       "type": "item",
@@ -7500,7 +7500,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_alexscaves_thornwood_log": {
       "type": "item",
@@ -7511,7 +7511,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_alexscaves_thornwood_sapling": {
       "type": "item",
@@ -7522,7 +7522,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_aspen_log": {
       "type": "item",
@@ -7533,7 +7533,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_aspen_sapling": {
       "type": "item",
@@ -7544,7 +7544,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_crustose_log": {
       "type": "item",
@@ -7555,7 +7555,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_currant_seedling": {
       "type": "item",
@@ -7566,7 +7566,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_dry_laurel_sapling": {
       "type": "item",
@@ -7577,7 +7577,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_green_aspen_sapling": {
       "type": "item",
@@ -7588,7 +7588,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_grimwood": {
       "type": "item",
@@ -7599,7 +7599,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_grimwood_log": {
       "type": "item",
@@ -7610,7 +7610,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_grimwood_sapling": {
       "type": "item",
@@ -7621,7 +7621,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_kousa_log": {
       "type": "item",
@@ -7632,7 +7632,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_kousa_sapling": {
       "type": "item",
@@ -7643,7 +7643,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_laurel_log": {
       "type": "item",
@@ -7654,7 +7654,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_laurel_sapling": {
       "type": "item",
@@ -7665,7 +7665,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_morado_log": {
       "type": "item",
@@ -7676,7 +7676,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_morado_sapling": {
       "type": "item",
@@ -7687,7 +7687,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_rosewood": {
       "type": "item",
@@ -7698,7 +7698,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_rosewood_log": {
       "type": "item",
@@ -7709,7 +7709,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_rosewood_sapling": {
       "type": "item",
@@ -7720,7 +7720,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_watchful_aspen_log": {
       "type": "item",
@@ -7731,7 +7731,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_yucca_log": {
       "type": "item",
@@ -7742,7 +7742,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_atmospheric_yucca_sapling": {
       "type": "item",
@@ -7753,7 +7753,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_autumnity_maple_log": {
       "type": "item",
@@ -7764,7 +7764,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_autumnity_maple_sapling": {
       "type": "item",
@@ -7775,7 +7775,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_autumnity_orange_maple_sapling": {
       "type": "item",
@@ -7786,7 +7786,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_autumnity_red_maple_sapling": {
       "type": "item",
@@ -7797,7 +7797,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_autumnity_sappy_maple_log": {
       "type": "item",
@@ -7808,7 +7808,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_autumnity_yellow_maple_sapling": {
       "type": "item",
@@ -7819,7 +7819,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_cypress_sapling": {
       "type": "item",
@@ -7830,7 +7830,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_dead_log": {
       "type": "item",
@@ -7841,7 +7841,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_dead_sapling": {
       "type": "item",
@@ -7852,7 +7852,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_empyreal_log": {
       "type": "item",
@@ -7863,7 +7863,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_empyreal_sapling": {
       "type": "item",
@@ -7874,7 +7874,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_fir_log": {
       "type": "item",
@@ -7885,7 +7885,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_fir_sapling": {
       "type": "item",
@@ -7896,7 +7896,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_flowering_oak_sapling": {
       "type": "item",
@@ -7907,7 +7907,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_hellbark_log": {
       "type": "item",
@@ -7918,7 +7918,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_hellbark_sapling": {
       "type": "item",
@@ -7929,7 +7929,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_jacaranda_log": {
       "type": "item",
@@ -7940,7 +7940,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_jacaranda_sapling": {
       "type": "item",
@@ -7951,7 +7951,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_magic_log": {
       "type": "item",
@@ -7962,7 +7962,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_magic_sapling": {
       "type": "item",
@@ -7973,7 +7973,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_mahogany_log": {
       "type": "item",
@@ -7984,7 +7984,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_mahogany_sapling": {
       "type": "item",
@@ -7995,7 +7995,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_maple_log": {
       "type": "item",
@@ -8006,7 +8006,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_orange_maple_sapling": {
       "type": "item",
@@ -8017,7 +8017,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_origin_sapling": {
       "type": "item",
@@ -8028,7 +8028,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_palm_log": {
       "type": "item",
@@ -8039,7 +8039,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_palm_sapling": {
       "type": "item",
@@ -8050,7 +8050,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_pine_log": {
       "type": "item",
@@ -8061,7 +8061,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_pine_sapling": {
       "type": "item",
@@ -8072,7 +8072,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_rainbow_birch_sapling": {
       "type": "item",
@@ -8083,7 +8083,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_red_maple_sapling": {
       "type": "item",
@@ -8094,7 +8094,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_redwood_log": {
       "type": "item",
@@ -8105,7 +8105,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_redwood_sapling": {
       "type": "item",
@@ -8116,7 +8116,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_snowblossom_sapling": {
       "type": "item",
@@ -8127,7 +8127,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_umbran_log": {
       "type": "item",
@@ -8138,7 +8138,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_umbran_sapling": {
       "type": "item",
@@ -8149,7 +8149,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_willow_log": {
       "type": "item",
@@ -8160,7 +8160,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_willow_sapling": {
       "type": "item",
@@ -8171,7 +8171,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomesoplenty_yellow_maple_sapling": {
       "type": "item",
@@ -8182,7 +8182,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_araucaria_sapling": {
       "type": "item",
@@ -8193,7 +8193,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_aspen_log": {
       "type": "item",
@@ -8204,7 +8204,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_aspen_sapling": {
       "type": "item",
@@ -8215,7 +8215,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_baobab_log": {
       "type": "item",
@@ -8226,7 +8226,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_baobab_sapling": {
       "type": "item",
@@ -8237,7 +8237,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_blue_enchanted_log": {
       "type": "item",
@@ -8248,7 +8248,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_blue_enchanted_sapling": {
       "type": "item",
@@ -8259,7 +8259,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_blue_spruce_sapling": {
       "type": "item",
@@ -8270,7 +8270,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_brown_birch_sapling": {
       "type": "item",
@@ -8281,7 +8281,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_brown_oak_sapling": {
       "type": "item",
@@ -8292,7 +8292,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_brown_zelkova_sapling": {
       "type": "item",
@@ -8303,7 +8303,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_cika_log": {
       "type": "item",
@@ -8314,7 +8314,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_cika_sapling": {
       "type": "item",
@@ -8325,7 +8325,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_cypress_log": {
       "type": "item",
@@ -8336,7 +8336,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_cypress_sapling": {
       "type": "item",
@@ -8347,7 +8347,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_ebony_log": {
       "type": "item",
@@ -8358,7 +8358,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_ebony_sapling": {
       "type": "item",
@@ -8369,7 +8369,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_fir_log": {
       "type": "item",
@@ -8380,7 +8380,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_fir_sapling": {
       "type": "item",
@@ -8391,7 +8391,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_florus_stem": {
       "type": "item",
@@ -8402,7 +8402,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_green_enchanted_log": {
       "type": "item",
@@ -8413,7 +8413,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_green_enchanted_sapling": {
       "type": "item",
@@ -8424,7 +8424,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_holly_log": {
       "type": "item",
@@ -8435,7 +8435,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_holly_sapling": {
       "type": "item",
@@ -8446,7 +8446,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_indigo_jacaranda_sapling": {
       "type": "item",
@@ -8457,7 +8457,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_ironwood_log": {
       "type": "item",
@@ -8468,7 +8468,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_ironwood_sapling": {
       "type": "item",
@@ -8479,7 +8479,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_jacaranda_log": {
       "type": "item",
@@ -8490,7 +8490,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_jacaranda_sapling": {
       "type": "item",
@@ -8501,7 +8501,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_mahogany_log": {
       "type": "item",
@@ -8512,7 +8512,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_mahogany_sapling": {
       "type": "item",
@@ -8523,7 +8523,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_maple_log": {
       "type": "item",
@@ -8534,7 +8534,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_maple_sapling": {
       "type": "item",
@@ -8545,7 +8545,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_orange_birch_sapling": {
       "type": "item",
@@ -8556,7 +8556,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_orange_oak_sapling": {
       "type": "item",
@@ -8567,7 +8567,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_orange_spruce_sapling": {
       "type": "item",
@@ -8578,7 +8578,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_orchard_sapling": {
       "type": "item",
@@ -8589,7 +8589,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_palm_log": {
       "type": "item",
@@ -8600,7 +8600,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_palm_sapling": {
       "type": "item",
@@ -8611,7 +8611,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_palo_verde_log": {
       "type": "item",
@@ -8622,7 +8622,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_palo_verde_sapling": {
       "type": "item",
@@ -8633,7 +8633,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_pine_log": {
       "type": "item",
@@ -8644,7 +8644,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_pine_sapling": {
       "type": "item",
@@ -8655,7 +8655,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_rainbow_eucalyptus_log": {
       "type": "item",
@@ -8666,7 +8666,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_rainbow_eucalyptus_sapling": {
       "type": "item",
@@ -8677,7 +8677,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_red_birch_sapling": {
       "type": "item",
@@ -8688,7 +8688,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_red_maple_sapling": {
       "type": "item",
@@ -8699,7 +8699,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_red_oak_sapling": {
       "type": "item",
@@ -8710,7 +8710,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_red_spruce_sapling": {
       "type": "item",
@@ -8721,7 +8721,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_redwood_log": {
       "type": "item",
@@ -8732,7 +8732,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_redwood_sapling": {
       "type": "item",
@@ -8743,7 +8743,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_sakura_log": {
       "type": "item",
@@ -8754,7 +8754,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_silver_maple_sapling": {
       "type": "item",
@@ -8765,7 +8765,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_skyris_log": {
       "type": "item",
@@ -8776,7 +8776,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_skyris_sapling": {
       "type": "item",
@@ -8787,7 +8787,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_white_mangrove_log": {
       "type": "item",
@@ -8798,7 +8798,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_white_mangrove_sapling": {
       "type": "item",
@@ -8809,7 +8809,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_white_sakura_sapling": {
       "type": "item",
@@ -8820,7 +8820,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_willow_log": {
       "type": "item",
@@ -8831,7 +8831,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_willow_sapling": {
       "type": "item",
@@ -8842,7 +8842,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_witch_hazel_log": {
       "type": "item",
@@ -8853,7 +8853,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_witch_hazel_sapling": {
       "type": "item",
@@ -8864,7 +8864,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_yellow_birch_sapling": {
       "type": "item",
@@ -8875,7 +8875,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_yellow_sakura_sapling": {
       "type": "item",
@@ -8886,7 +8886,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_yellow_spruce_sapling": {
       "type": "item",
@@ -8897,7 +8897,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_yucca_sapling": {
       "type": "item",
@@ -8908,7 +8908,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_zelkova_log": {
       "type": "item",
@@ -8919,7 +8919,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_biomeswevegone_zelkova_sapling": {
       "type": "item",
@@ -8930,7 +8930,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_botania_dreamwood": {
       "type": "item",
@@ -8941,7 +8941,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_botania_dreamwood_log": {
       "type": "item",
@@ -8952,7 +8952,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_botania_glimmering_dreamwood": {
       "type": "item",
@@ -8963,7 +8963,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_botania_glimmering_dreamwood_log": {
       "type": "item",
@@ -8974,7 +8974,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_botania_glimmering_livingwood": {
       "type": "item",
@@ -8985,7 +8985,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_botania_glimmering_livingwood_log": {
       "type": "item",
@@ -8996,7 +8996,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_botania_livingwood": {
       "type": "item",
@@ -9007,7 +9007,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_caverns_and_chasms_azalea_log": {
       "type": "item",
@@ -9018,7 +9018,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_almond_sapling": {
       "type": "item",
@@ -9029,7 +9029,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_apple_sapling": {
       "type": "item",
@@ -9040,7 +9040,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_apricot_sapling": {
       "type": "item",
@@ -9051,7 +9051,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_avocado_sapling": {
       "type": "item",
@@ -9062,7 +9062,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_banana_sapling": {
       "type": "item",
@@ -9073,7 +9073,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_cashew_sapling": {
       "type": "item",
@@ -9084,7 +9084,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_cherry_sapling": {
       "type": "item",
@@ -9095,7 +9095,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_cinnamon_log": {
       "type": "item",
@@ -9106,7 +9106,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_cinnamon_sapling": {
       "type": "item",
@@ -9117,7 +9117,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_coconut_sapling": {
       "type": "item",
@@ -9128,7 +9128,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_date_sapling": {
       "type": "item",
@@ -9139,7 +9139,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_dragonfruit_sapling": {
       "type": "item",
@@ -9150,7 +9150,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_fig_sapling": {
       "type": "item",
@@ -9161,7 +9161,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_grapefruit_sapling": {
       "type": "item",
@@ -9172,7 +9172,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_kumquat_sapling": {
       "type": "item",
@@ -9183,7 +9183,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_lemon_sapling": {
       "type": "item",
@@ -9194,7 +9194,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_lime_sapling": {
       "type": "item",
@@ -9205,7 +9205,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_mango_sapling": {
       "type": "item",
@@ -9216,7 +9216,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_nectarine_sapling": {
       "type": "item",
@@ -9227,7 +9227,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_nutmeg_sapling": {
       "type": "item",
@@ -9238,7 +9238,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_orange_sapling": {
       "type": "item",
@@ -9249,7 +9249,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_peach_sapling": {
       "type": "item",
@@ -9260,7 +9260,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_pear_sapling": {
       "type": "item",
@@ -9271,7 +9271,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_pecan_sapling": {
       "type": "item",
@@ -9282,7 +9282,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_persimmon_sapling": {
       "type": "item",
@@ -9293,7 +9293,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_plum_sapling": {
       "type": "item",
@@ -9304,7 +9304,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_starfruit_sapling": {
       "type": "item",
@@ -9315,7 +9315,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_croptopia_walnut_sapling": {
       "type": "item",
@@ -9326,7 +9326,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_deeperdarker_echo_sapling": {
       "type": "item",
@@ -9337,7 +9337,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_endergetic_glowing_poise_stem": {
       "type": "item",
@@ -9348,7 +9348,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_endergetic_poise_stem": {
       "type": "item",
@@ -9359,7 +9359,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_blue_wisteria_sapling": {
       "type": "item",
@@ -9370,7 +9370,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_cheerful_plum_sapling": {
       "type": "item",
@@ -9381,7 +9381,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_moody_plum_sapling": {
       "type": "item",
@@ -9392,7 +9392,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_pine_log": {
       "type": "item",
@@ -9403,7 +9403,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_pine_sapling": {
       "type": "item",
@@ -9414,7 +9414,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_pink_wisteria_sapling": {
       "type": "item",
@@ -9425,7 +9425,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_plum_log": {
       "type": "item",
@@ -9436,7 +9436,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_plum_sapling": {
       "type": "item",
@@ -9447,7 +9447,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_purple_wisteria_sapling": {
       "type": "item",
@@ -9458,7 +9458,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_white_wisteria_sapling": {
       "type": "item",
@@ -9469,7 +9469,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_willow_log": {
       "type": "item",
@@ -9480,7 +9480,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_willow_sapling": {
       "type": "item",
@@ -9491,7 +9491,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_environmental_wisteria_log": {
       "type": "item",
@@ -9502,7 +9502,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_acacia_desert_fireproof_log": {
       "type": "item",
@@ -9513,7 +9513,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_acacia_desert_log": {
       "type": "item",
@@ -9524,7 +9524,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_acacia_fireproof_log": {
       "type": "item",
@@ -9535,7 +9535,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_balsa_fireproof_log": {
       "type": "item",
@@ -9546,7 +9546,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_balsa_log": {
       "type": "item",
@@ -9557,7 +9557,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_baobab_fireproof_log": {
       "type": "item",
@@ -9568,7 +9568,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_baobab_log": {
       "type": "item",
@@ -9579,7 +9579,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_beech_fireproof_log": {
       "type": "item",
@@ -9590,7 +9590,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_beech_log": {
       "type": "item",
@@ -9601,7 +9601,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_birch_fireproof_log": {
       "type": "item",
@@ -9612,7 +9612,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_cherry_fireproof_log": {
       "type": "item",
@@ -9623,7 +9623,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_chestnut_fireproof_log": {
       "type": "item",
@@ -9634,7 +9634,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_chestnut_log": {
       "type": "item",
@@ -9645,7 +9645,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_citrus_fireproof_log": {
       "type": "item",
@@ -9656,7 +9656,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_citrus_log": {
       "type": "item",
@@ -9667,7 +9667,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_cocobolo_fireproof_log": {
       "type": "item",
@@ -9678,7 +9678,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_cocobolo_log": {
       "type": "item",
@@ -9689,7 +9689,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_coconut_fireproof_log": {
       "type": "item",
@@ -9700,7 +9700,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_coconut_log": {
       "type": "item",
@@ -9711,7 +9711,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_dark_oak_fireproof_log": {
       "type": "item",
@@ -9722,7 +9722,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_dogwood_fireproof_log": {
       "type": "item",
@@ -9733,7 +9733,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_dogwood_log": {
       "type": "item",
@@ -9744,7 +9744,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_ebony_fireproof_log": {
       "type": "item",
@@ -9755,7 +9755,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_ebony_log": {
       "type": "item",
@@ -9766,7 +9766,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_elm_fireproof_log": {
       "type": "item",
@@ -9777,7 +9777,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_elm_log": {
       "type": "item",
@@ -9788,7 +9788,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_feijoa_fireproof_log": {
       "type": "item",
@@ -9799,7 +9799,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_feijoa_log": {
       "type": "item",
@@ -9810,7 +9810,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_fir_fireproof_log": {
       "type": "item",
@@ -9821,7 +9821,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_fir_log": {
       "type": "item",
@@ -9832,7 +9832,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_giganteum_fireproof_log": {
       "type": "item",
@@ -9843,7 +9843,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_giganteum_log": {
       "type": "item",
@@ -9854,7 +9854,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_ginkgo_fireproof_log": {
       "type": "item",
@@ -9865,7 +9865,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_ginkgo_log": {
       "type": "item",
@@ -9876,7 +9876,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_greenheart_fireproof_log": {
       "type": "item",
@@ -9887,7 +9887,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_greenheart_log": {
       "type": "item",
@@ -9898,7 +9898,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_hill_cherry_fireproof_log": {
       "type": "item",
@@ -9909,7 +9909,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_hill_cherry_log": {
       "type": "item",
@@ -9920,7 +9920,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_ipe_fireproof_log": {
       "type": "item",
@@ -9931,7 +9931,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_ipe_log": {
       "type": "item",
@@ -9942,7 +9942,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_jacaranda_fireproof_log": {
       "type": "item",
@@ -9953,7 +9953,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_jacaranda_log": {
       "type": "item",
@@ -9964,7 +9964,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_jungle_fireproof_log": {
       "type": "item",
@@ -9975,7 +9975,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_kapok_fireproof_log": {
       "type": "item",
@@ -9986,7 +9986,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_kapok_log": {
       "type": "item",
@@ -9997,7 +9997,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_kauri_fireproof_log": {
       "type": "item",
@@ -10008,7 +10008,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_kauri_log": {
       "type": "item",
@@ -10019,7 +10019,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_larch_fireproof_log": {
       "type": "item",
@@ -10030,7 +10030,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_larch_log": {
       "type": "item",
@@ -10041,7 +10041,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_lime_fireproof_log": {
       "type": "item",
@@ -10052,7 +10052,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_lime_log": {
       "type": "item",
@@ -10063,7 +10063,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_macrocarpa_fireproof_log": {
       "type": "item",
@@ -10074,7 +10074,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_macrocarpa_log": {
       "type": "item",
@@ -10085,7 +10085,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_mahoe_fireproof_log": {
       "type": "item",
@@ -10096,7 +10096,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_mahoe_log": {
       "type": "item",
@@ -10107,7 +10107,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_mahogany_fireproof_log": {
       "type": "item",
@@ -10118,7 +10118,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_mahogany_log": {
       "type": "item",
@@ -10129,7 +10129,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_maple_fireproof_log": {
       "type": "item",
@@ -10140,7 +10140,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_maple_log": {
       "type": "item",
@@ -10151,7 +10151,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_oak_fireproof_log": {
       "type": "item",
@@ -10162,7 +10162,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_olive_fireproof_log": {
       "type": "item",
@@ -10173,7 +10173,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_olive_log": {
       "type": "item",
@@ -10184,7 +10184,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_orange_fireproof_log": {
       "type": "item",
@@ -10195,7 +10195,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_orange_log": {
       "type": "item",
@@ -10206,7 +10206,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_padauk_fireproof_log": {
       "type": "item",
@@ -10217,7 +10217,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_padauk_log": {
       "type": "item",
@@ -10228,7 +10228,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_palm_fireproof_log": {
       "type": "item",
@@ -10239,7 +10239,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_palm_log": {
       "type": "item",
@@ -10250,7 +10250,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_papaya_fireproof_log": {
       "type": "item",
@@ -10261,7 +10261,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_papaya_log": {
       "type": "item",
@@ -10272,7 +10272,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_pear_fireproof_log": {
       "type": "item",
@@ -10283,7 +10283,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_pear_log": {
       "type": "item",
@@ -10294,7 +10294,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_pewen_fireproof_log": {
       "type": "item",
@@ -10305,7 +10305,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_pewen_log": {
       "type": "item",
@@ -10316,7 +10316,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_pine_fireproof_log": {
       "type": "item",
@@ -10327,7 +10327,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_pine_log": {
       "type": "item",
@@ -10338,7 +10338,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_plum_fireproof_log": {
       "type": "item",
@@ -10349,7 +10349,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_plum_log": {
       "type": "item",
@@ -10360,7 +10360,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_poplar_fireproof_log": {
       "type": "item",
@@ -10371,7 +10371,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_poplar_log": {
       "type": "item",
@@ -10382,7 +10382,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_sapling": {
       "type": "item",
@@ -10393,7 +10393,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_sequoia_fireproof_log": {
       "type": "item",
@@ -10404,7 +10404,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_sequoia_log": {
       "type": "item",
@@ -10415,7 +10415,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_spruce_fireproof_log": {
       "type": "item",
@@ -10426,7 +10426,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_teak_fireproof_log": {
       "type": "item",
@@ -10437,7 +10437,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_teak_log": {
       "type": "item",
@@ -10448,7 +10448,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_walnut_fireproof_log": {
       "type": "item",
@@ -10459,7 +10459,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_walnut_log": {
       "type": "item",
@@ -10470,7 +10470,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_wenge_fireproof_log": {
       "type": "item",
@@ -10481,7 +10481,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_wenge_log": {
       "type": "item",
@@ -10492,7 +10492,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_willow_fireproof_log": {
       "type": "item",
@@ -10503,7 +10503,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_willow_log": {
       "type": "item",
@@ -10514,7 +10514,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_zebrawood_fireproof_log": {
       "type": "item",
@@ -10525,7 +10525,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_forestry_zebrawood_log": {
       "type": "item",
@@ -10536,7 +10536,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_apple_sapling": {
       "type": "item",
@@ -10547,7 +10547,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_bayberry_sapling": {
       "type": "item",
@@ -10558,7 +10558,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_durian_sapling": {
       "type": "item",
@@ -10569,7 +10569,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_fig_sapling": {
       "type": "item",
@@ -10580,7 +10580,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_hawberry_sapling": {
       "type": "item",
@@ -10591,7 +10591,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_kiwi_sapling": {
       "type": "item",
@@ -10602,7 +10602,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_lychee_sapling": {
       "type": "item",
@@ -10613,7 +10613,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_mango_sapling": {
       "type": "item",
@@ -10624,7 +10624,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_mangosteen_sapling": {
       "type": "item",
@@ -10635,7 +10635,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_orange_sapling": {
       "type": "item",
@@ -10646,7 +10646,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_peach_sapling": {
       "type": "item",
@@ -10657,7 +10657,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_pear_sapling": {
       "type": "item",
@@ -10668,7 +10668,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_fruitsdelight_persimmon_sapling": {
       "type": "item",
@@ -10679,7 +10679,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_garnished_nut_log": {
       "type": "item",
@@ -10690,7 +10690,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_garnished_sepia_stem": {
       "type": "item",
@@ -10701,7 +10701,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_hexerei_mahogany_log": {
       "type": "item",
@@ -10712,7 +10712,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_hexerei_mahogany_sapling": {
       "type": "item",
@@ -10723,7 +10723,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_hexerei_willow_log": {
       "type": "item",
@@ -10734,7 +10734,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_hexerei_willow_sapling": {
       "type": "item",
@@ -10745,7 +10745,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_hexerei_witch_hazel_log": {
       "type": "item",
@@ -10756,7 +10756,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_hexerei_witch_hazel_sapling": {
       "type": "item",
@@ -10767,7 +10767,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_acacia_log": {
       "type": "item",
@@ -10778,7 +10778,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_acacia_sapling": {
       "type": "item",
@@ -10789,7 +10789,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_azalea": {
       "type": "item",
@@ -10800,7 +10800,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_birch_log": {
       "type": "item",
@@ -10811,7 +10811,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_birch_sapling": {
       "type": "item",
@@ -10822,7 +10822,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_cherry_log": {
       "type": "item",
@@ -10833,7 +10833,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_cherry_sapling": {
       "type": "item",
@@ -10844,7 +10844,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_crimson_stem": {
       "type": "item",
@@ -10855,7 +10855,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_dark_oak_log": {
       "type": "item",
@@ -10866,7 +10866,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_dark_oak_sapling": {
       "type": "item",
@@ -10877,7 +10877,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_flowering_azalea": {
       "type": "item",
@@ -10888,7 +10888,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_jungle_log": {
       "type": "item",
@@ -10899,7 +10899,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_jungle_sapling": {
       "type": "item",
@@ -10910,7 +10910,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_mangrove_log": {
       "type": "item",
@@ -10921,7 +10921,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_mangrove_propagule": {
       "type": "item",
@@ -10932,7 +10932,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_oak_log": {
       "type": "item",
@@ -10943,7 +10943,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_oak_sapling": {
       "type": "item",
@@ -10954,7 +10954,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_spruce_log": {
       "type": "item",
@@ -10965,7 +10965,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_spruce_sapling": {
       "type": "item",
@@ -10976,7 +10976,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_minecraft_warped_stem": {
       "type": "item",
@@ -10987,7 +10987,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_naturesaura_ancient_bark": {
       "type": "item",
@@ -10998,7 +10998,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_naturesaura_ancient_log": {
       "type": "item",
@@ -11009,7 +11009,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_quark_ancient_log": {
       "type": "item",
@@ -11020,7 +11020,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_quark_ancient_sapling": {
       "type": "item",
@@ -11031,7 +11031,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_quark_azalea_log": {
       "type": "item",
@@ -11042,7 +11042,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_quark_blossom_log": {
       "type": "item",
@@ -11053,7 +11053,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_quark_blue_blossom_sapling": {
       "type": "item",
@@ -11064,7 +11064,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_quark_lavender_blossom_sapling": {
       "type": "item",
@@ -11075,7 +11075,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_quark_orange_blossom_sapling": {
       "type": "item",
@@ -11086,7 +11086,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_quark_red_blossom_sapling": {
       "type": "item",
@@ -11097,7 +11097,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_quark_yellow_blossom_sapling": {
       "type": "item",
@@ -11108,7 +11108,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_tconstruct_bloodshroom_log": {
       "type": "item",
@@ -11119,7 +11119,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_tconstruct_earth_slime_sapling": {
       "type": "item",
@@ -11130,7 +11130,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_tconstruct_ender_slime_sapling": {
       "type": "item",
@@ -11141,7 +11141,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_tconstruct_enderbark_log": {
       "type": "item",
@@ -11152,7 +11152,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_tconstruct_greenheart_log": {
       "type": "item",
@@ -11163,7 +11163,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_tconstruct_sky_slime_sapling": {
       "type": "item",
@@ -11174,7 +11174,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_tconstruct_skyroot_log": {
       "type": "item",
@@ -11185,40 +11185,84 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
-    "trees_rew_thaumcraft_block_magical_log": {
+    "trees_rew_thaumaturge_greatwood": {
       "type": "item",
-      "content": "thaumcraft:block_magical_log",
+      "content": "thaumaturge:greatwood",
       "rarity": "COMMON",
       "amount": {
         "min": 8,
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
-    "trees_rew_thaumcraft_block_magical_log_meta_0": {
+    "trees_rew_thaumaturge_log_greatwood": {
       "type": "item",
-      "content": "thaumcraft:block_magical_log/meta_0",
+      "content": "thaumaturge:log_greatwood",
       "rarity": "COMMON",
       "amount": {
         "min": 8,
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
-    "trees_rew_thaumcraft_block_magical_log_meta_1": {
+    "trees_rew_thaumaturge_log_silverwood": {
       "type": "item",
-      "content": "thaumcraft:block_magical_log/meta_1",
+      "content": "thaumaturge:log_silverwood",
       "rarity": "COMMON",
       "amount": {
         "min": 8,
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
+    },
+    "trees_rew_thaumaturge_sapling_greatwood": {
+      "type": "item",
+      "content": "thaumaturge:sapling_greatwood",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 4,
+        "max": 30
+      },
+      "unitWorth": 40,
+      "weightMult": 0.004167
+    },
+    "trees_rew_thaumaturge_sapling_silverwood": {
+      "type": "item",
+      "content": "thaumaturge:sapling_silverwood",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 4,
+        "max": 30
+      },
+      "unitWorth": 40,
+      "weightMult": 0.004167
+    },
+    "trees_rew_thaumaturge_silverwood": {
+      "type": "item",
+      "content": "thaumaturge:silverwood",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 8,
+        "max": 60
+      },
+      "unitWorth": 20,
+      "weightMult": 0.004167
+    },
+    "trees_rew_thaumaturge_taint_log": {
+      "type": "item",
+      "content": "thaumaturge:taint_log",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 8,
+        "max": 60
+      },
+      "unitWorth": 20,
+      "weightMult": 0.004167
     },
     "trees_rew_twilightdelight_ironwood_log": {
       "type": "item",
@@ -11229,7 +11273,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_twilightdelight_ironwood_sapling": {
       "type": "item",
@@ -11240,7 +11284,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_twilightforest_canopy_log": {
       "type": "item",
@@ -11251,7 +11295,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_twilightforest_dark_log": {
       "type": "item",
@@ -11262,7 +11306,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_twilightforest_mangrove_log": {
       "type": "item",
@@ -11273,7 +11317,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_twilightforest_mining_log": {
       "type": "item",
@@ -11284,7 +11328,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_twilightforest_sorting_log": {
       "type": "item",
@@ -11295,7 +11339,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_twilightforest_time_log": {
       "type": "item",
@@ -11306,7 +11350,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_twilightforest_transformation_log": {
       "type": "item",
@@ -11317,7 +11361,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_twilightforest_twilight_oak_log": {
       "type": "item",
@@ -11328,7 +11372,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_upgrade_aquatic_driftwood": {
       "type": "item",
@@ -11339,7 +11383,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_upgrade_aquatic_driftwood_log": {
       "type": "item",
@@ -11350,7 +11394,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_upgrade_aquatic_river_log": {
       "type": "item",
@@ -11361,7 +11405,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_upgrade_aquatic_river_sapling": {
       "type": "item",
@@ -11372,7 +11416,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "trees_rew_vintagedelight_magic_peanut": {
       "type": "item",
@@ -11383,7 +11427,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.004213
+      "weightMult": 0.004167
     },
     "fertilizer_rew_alexscaves_fertilizer": {
       "type": "item",
@@ -11581,7 +11625,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_abnormals_delight_perch_slice": {
       "type": "item",
@@ -11592,7 +11636,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_abnormals_delight_pike_slice": {
       "type": "item",
@@ -11603,7 +11647,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_abnormals_delight_venison_shanks": {
       "type": "item",
@@ -11614,7 +11658,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_bioluminesscence": {
       "type": "item",
@@ -11625,7 +11669,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_candy_cane": {
       "type": "item",
@@ -11636,7 +11680,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_caramel": {
       "type": "item",
@@ -11647,7 +11691,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_charred_remnant": {
       "type": "item",
@@ -11658,7 +11702,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_chocolate_ice_cream_scoop": {
       "type": "item",
@@ -11669,7 +11713,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_corrodent_teeth": {
       "type": "item",
@@ -11680,7 +11724,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_dark_tatters": {
       "type": "item",
@@ -11691,7 +11735,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_dinosaur_chop": {
       "type": "item",
@@ -11702,7 +11746,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_ferrouslime_ball": {
       "type": "item",
@@ -11713,7 +11757,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_gelatin_red": {
       "type": "item",
@@ -11724,7 +11768,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_gingerbread_crumbs": {
       "type": "item",
@@ -11735,7 +11779,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_green_soylent": {
       "type": "item",
@@ -11746,7 +11790,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_guano": {
       "type": "item",
@@ -11757,7 +11801,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_gumball_pile": {
       "type": "item",
@@ -11768,7 +11812,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_heavy_bone": {
       "type": "item",
@@ -11779,7 +11823,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_heavyweight": {
       "type": "item",
@@ -11790,7 +11834,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_lanternfish": {
       "type": "item",
@@ -11801,7 +11845,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_moth_dust": {
       "type": "item",
@@ -11812,7 +11856,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_occult_gem": {
       "type": "item",
@@ -11823,7 +11867,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_pure_darkness": {
       "type": "item",
@@ -11834,7 +11878,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_radgill": {
       "type": "item",
@@ -11845,7 +11889,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_radiant_essence": {
       "type": "item",
@@ -11856,7 +11900,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_raw_azure_neodymium": {
       "type": "item",
@@ -11867,7 +11911,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_raw_scarlet_neodymium": {
       "type": "item",
@@ -11878,7 +11922,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_scrap_metal": {
       "type": "item",
@@ -11889,7 +11933,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_sea_glass_shards": {
       "type": "item",
@@ -11900,7 +11944,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_sea_pig": {
       "type": "item",
@@ -11911,7 +11955,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_sharpened_candy_cane": {
       "type": "item",
@@ -11922,7 +11966,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_sweet_puff": {
       "type": "item",
@@ -11933,7 +11977,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_sweet_tooth": {
       "type": "item",
@@ -11944,7 +11988,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_sweetberry_ice_cream_scoop": {
       "type": "item",
@@ -11955,7 +11999,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_sweetish_fish_red": {
       "type": "item",
@@ -11966,7 +12010,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_tectonic_shard": {
       "type": "item",
@@ -11977,7 +12021,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_telecore": {
       "type": "item",
@@ -11988,7 +12032,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_tough_hide": {
       "type": "item",
@@ -11999,7 +12043,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_toxic_paste": {
       "type": "item",
@@ -12010,7 +12054,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_trilocaris_tail": {
       "type": "item",
@@ -12021,7 +12065,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_tripodfish": {
       "type": "item",
@@ -12032,7 +12076,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_uranium": {
       "type": "item",
@@ -12043,7 +12087,7 @@
         "max": 12
       },
       "unitWorth": 100,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_uranium_shard": {
       "type": "item",
@@ -12054,7 +12098,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_vanilla_ice_cream_scoop": {
       "type": "item",
@@ -12065,7 +12109,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexscaves_vesper_wing": {
       "type": "item",
@@ -12076,7 +12120,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsdelight_raw_bison": {
       "type": "item",
@@ -12087,7 +12131,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsdelight_raw_bunfungus": {
       "type": "item",
@@ -12098,7 +12142,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_banana_slug_slime": {
       "type": "item",
@@ -12109,7 +12153,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_bear_dust": {
       "type": "item",
@@ -12120,7 +12164,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_bear_fur": {
       "type": "item",
@@ -12131,7 +12175,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_bison_fur": {
       "type": "item",
@@ -12142,7 +12186,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_blobfish": {
       "type": "item",
@@ -12153,7 +12197,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_blood_sac": {
       "type": "item",
@@ -12164,7 +12208,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_bone_serpent_tooth": {
       "type": "item",
@@ -12175,7 +12219,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_capsid": {
       "type": "item",
@@ -12186,7 +12230,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_centipede_leg": {
       "type": "item",
@@ -12197,7 +12241,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_cockroach_wing_fragment": {
       "type": "item",
@@ -12208,7 +12252,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_cosmic_cod": {
       "type": "item",
@@ -12219,7 +12263,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_crocodile_scute": {
       "type": "item",
@@ -12230,7 +12274,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_dropbear_claw": {
       "type": "item",
@@ -12241,7 +12285,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_elastic_tendon": {
       "type": "item",
@@ -12252,7 +12296,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_emu_feather": {
       "type": "item",
@@ -12263,7 +12307,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_farseer_arm": {
       "type": "item",
@@ -12274,7 +12318,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_fish_bones": {
       "type": "item",
@@ -12285,7 +12329,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_flying_fish": {
       "type": "item",
@@ -12296,7 +12340,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_froststalker_horn": {
       "type": "item",
@@ -12307,7 +12351,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_gazelle_horn": {
       "type": "item",
@@ -12318,7 +12362,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_guster_eye": {
       "type": "item",
@@ -12329,7 +12373,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_hemolymph_sac": {
       "type": "item",
@@ -12340,7 +12384,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_kangaroo_hide": {
       "type": "item",
@@ -12351,7 +12395,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_kangaroo_meat": {
       "type": "item",
@@ -12362,7 +12406,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_leafcutter_ant_pupa": {
       "type": "item",
@@ -12373,7 +12417,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_lobster_tail": {
       "type": "item",
@@ -12384,7 +12428,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_maggot": {
       "type": "item",
@@ -12395,7 +12439,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_mimicream": {
       "type": "item",
@@ -12406,7 +12450,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_moose_ribs": {
       "type": "item",
@@ -12417,7 +12461,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_mosquito_proboscis": {
       "type": "item",
@@ -12428,7 +12472,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_raccoon_tail": {
       "type": "item",
@@ -12439,7 +12483,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_rainbow_jelly": {
       "type": "item",
@@ -12450,7 +12494,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_rattlesnake_rattle": {
       "type": "item",
@@ -12461,7 +12505,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_raw_catfish": {
       "type": "item",
@@ -12472,7 +12516,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_roadrunner_feather": {
       "type": "item",
@@ -12483,7 +12527,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_rocky_shell": {
       "type": "item",
@@ -12494,7 +12538,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_skreecher_soul": {
       "type": "item",
@@ -12505,7 +12549,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_soul_heart": {
       "type": "item",
@@ -12516,7 +12560,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_straddlite": {
       "type": "item",
@@ -12527,7 +12571,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_tarantula_hawk_wing_fragment": {
       "type": "item",
@@ -12538,7 +12582,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_void_worm_eye": {
       "type": "item",
@@ -12549,7 +12593,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_void_worm_mandible": {
       "type": "item",
@@ -12560,7 +12604,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_alexsmobs_warped_muscle": {
       "type": "item",
@@ -12571,7 +12615,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_arapaima": {
       "type": "item",
@@ -12582,7 +12626,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_arrau_turtle": {
       "type": "item",
@@ -12593,7 +12637,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_atlantic_cod": {
       "type": "item",
@@ -12604,7 +12648,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_atlantic_halibut": {
       "type": "item",
@@ -12615,7 +12659,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_atlantic_herring": {
       "type": "item",
@@ -12626,7 +12670,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_bayad": {
       "type": "item",
@@ -12637,7 +12681,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_blackfish": {
       "type": "item",
@@ -12648,7 +12692,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_bluegill": {
       "type": "item",
@@ -12659,7 +12703,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_boulti": {
       "type": "item",
@@ -12670,7 +12714,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_box_turtle": {
       "type": "item",
@@ -12681,7 +12725,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_brown_shrooma": {
       "type": "item",
@@ -12692,7 +12736,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_brown_trout": {
       "type": "item",
@@ -12703,7 +12747,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_capitaine": {
       "type": "item",
@@ -12714,7 +12758,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_carp": {
       "type": "item",
@@ -12725,7 +12769,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_catfish": {
       "type": "item",
@@ -12736,7 +12780,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_gar": {
       "type": "item",
@@ -12747,7 +12791,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_jellyfish": {
       "type": "item",
@@ -12758,7 +12802,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_minnow": {
       "type": "item",
@@ -12769,7 +12813,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_muskellunge": {
       "type": "item",
@@ -12780,7 +12824,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_pacific_halibut": {
       "type": "item",
@@ -12791,7 +12835,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_perch": {
       "type": "item",
@@ -12802,7 +12846,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_pink_salmon": {
       "type": "item",
@@ -12813,7 +12857,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_piranha": {
       "type": "item",
@@ -12824,7 +12868,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_pollock": {
       "type": "item",
@@ -12835,7 +12879,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_rainbow_trout": {
       "type": "item",
@@ -12846,7 +12890,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_red_grouper": {
       "type": "item",
@@ -12857,7 +12901,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_red_shrooma": {
       "type": "item",
@@ -12868,7 +12912,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_smallmouth_bass": {
       "type": "item",
@@ -12879,7 +12923,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_starshell_turtle": {
       "type": "item",
@@ -12890,7 +12934,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_synodontis": {
       "type": "item",
@@ -12901,7 +12945,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_tambaqui": {
       "type": "item",
@@ -12912,7 +12956,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquaculture_tuna": {
       "type": "item",
@@ -12923,7 +12967,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquamirae_abyssal_amethyst": {
       "type": "item",
@@ -12934,7 +12978,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquamirae_angler_fang": {
       "type": "item",
@@ -12945,7 +12989,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquamirae_esca": {
       "type": "item",
@@ -12956,7 +13000,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquamirae_fin": {
       "type": "item",
@@ -12967,7 +13011,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquamirae_jellyfish_jelly": {
       "type": "item",
@@ -12978,7 +13022,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquamirae_sharp_bones": {
       "type": "item",
@@ -12989,7 +13033,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_aquamirae_spinefish": {
       "type": "item",
@@ -13000,7 +13044,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_atmospheric_carmine_husk": {
       "type": "item",
@@ -13011,7 +13055,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_autumnity_snail_goo": {
       "type": "item",
@@ -13022,7 +13066,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_autumnity_turkey": {
       "type": "item",
@@ -13033,7 +13077,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_autumnity_turkey_piece": {
       "type": "item",
@@ -13044,7 +13088,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_cavebiomesdelight_ice_cube": {
       "type": "item",
@@ -13055,7 +13099,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_caverns_and_chasms_cavefish": {
       "type": "item",
@@ -13066,7 +13110,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_caverns_and_chasms_oxidized_copper_ingot": {
       "type": "item",
@@ -13077,7 +13121,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_caverns_and_chasms_saddled_egg": {
       "type": "item",
@@ -13088,7 +13132,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_caverns_and_chasms_spinel": {
       "type": "item",
@@ -13099,7 +13143,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_caverns_and_chasms_waxed_oxidized_copper_ingot": {
       "type": "item",
@@ -13110,7 +13154,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_caverns_and_chasms_zirconia": {
       "type": "item",
@@ -13121,7 +13165,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_croptopia_anchovy": {
       "type": "item",
@@ -13132,7 +13176,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_croptopia_calamari": {
       "type": "item",
@@ -13143,7 +13187,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_croptopia_clam": {
       "type": "item",
@@ -13154,7 +13198,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_croptopia_crab": {
       "type": "item",
@@ -13165,7 +13209,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_croptopia_glowing_calamari": {
       "type": "item",
@@ -13176,7 +13220,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_croptopia_oyster": {
       "type": "item",
@@ -13187,7 +13231,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_croptopia_roe": {
       "type": "item",
@@ -13198,7 +13242,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_croptopia_shrimp": {
       "type": "item",
@@ -13209,7 +13253,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_croptopia_tuna": {
       "type": "item",
@@ -13220,7 +13264,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_deeperdarker_resonarium": {
       "type": "item",
@@ -13231,7 +13275,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_deeperdarker_sculk_bone": {
       "type": "item",
@@ -13242,7 +13286,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_deeperdarker_soul_dust": {
       "type": "item",
@@ -13253,7 +13297,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_endergetic_booflo_hide": {
       "type": "item",
@@ -13264,7 +13308,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_endergetic_eetle_egg": {
       "type": "item",
@@ -13275,7 +13319,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_endergetic_portaplasm": {
       "type": "item",
@@ -13286,7 +13330,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_environmental_duck": {
       "type": "item",
@@ -13297,7 +13341,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_environmental_koi": {
       "type": "item",
@@ -13308,7 +13352,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_environmental_venison": {
       "type": "item",
@@ -13319,7 +13363,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_environmental_yak_hair": {
       "type": "item",
@@ -13330,7 +13374,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_farmersdelight_bacon": {
       "type": "item",
@@ -13341,7 +13385,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_farmersdelight_chicken_cuts": {
       "type": "item",
@@ -13352,7 +13396,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_farmersdelight_cod_slice": {
       "type": "item",
@@ -13363,7 +13407,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_farmersdelight_minced_beef": {
       "type": "item",
@@ -13374,7 +13418,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_farmersdelight_mutton_chops": {
       "type": "item",
@@ -13385,7 +13429,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_farmersdelight_salmon_slice": {
       "type": "item",
@@ -13396,7 +13440,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_crushed_ender_pearl": {
       "type": "item",
@@ -13407,7 +13451,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_dimmed_scale": {
       "type": "item",
@@ -13418,7 +13462,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_enflamed_mandible": {
       "type": "item",
@@ -13429,7 +13473,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_ghast_tendril": {
       "type": "item",
@@ -13440,7 +13484,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_irate_tusk": {
       "type": "item",
@@ -13451,7 +13495,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_lustrous_pearl": {
       "type": "item",
@@ -13462,7 +13506,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_meat_scraps": {
       "type": "item",
@@ -13473,7 +13517,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_molten_remnant": {
       "type": "item",
@@ -13484,7 +13528,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_numbing_parchment": {
       "type": "item",
@@ -13495,7 +13539,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_polar_bear_hide": {
       "type": "item",
@@ -13506,7 +13550,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_preliminary_nucleus": {
       "type": "item",
@@ -13517,7 +13561,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_raw_polar_bear_meat": {
       "type": "item",
@@ -13528,7 +13572,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_raw_tenebrous_meat": {
       "type": "item",
@@ -13539,7 +13583,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_tusk": {
       "type": "item",
@@ -13550,7 +13594,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_vex_wing": {
       "type": "item",
@@ -13561,7 +13605,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_garnished_voltaic_sea_grass": {
       "type": "item",
@@ -13572,7 +13616,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_goated_goats_chevon": {
       "type": "item",
@@ -13583,7 +13627,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_amphithere_feather": {
       "type": "item",
@@ -13594,7 +13638,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_cockatrice_eye": {
       "type": "item",
@@ -13605,7 +13649,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_cyclops_eye": {
       "type": "item",
@@ -13616,7 +13660,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_deathworm_chitin_red": {
       "type": "item",
@@ -13627,7 +13671,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_deathworm_chitin_white": {
       "type": "item",
@@ -13638,7 +13682,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_deathworm_chitin_yellow": {
       "type": "item",
@@ -13649,7 +13693,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_deathworm_tounge": {
       "type": "item",
@@ -13660,7 +13704,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_dragonbone": {
       "type": "item",
@@ -13671,7 +13715,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_dragonscales_blue": {
       "type": "item",
@@ -13682,7 +13726,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_dragonscales_electric": {
       "type": "item",
@@ -13693,7 +13737,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_dragonscales_red": {
       "type": "item",
@@ -13704,7 +13748,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_dread_shard": {
       "type": "item",
@@ -13715,7 +13759,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_ectoplasm": {
       "type": "item",
@@ -13726,7 +13770,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_fire_dragon_flesh": {
       "type": "item",
@@ -13737,7 +13781,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_hippocampus_fin": {
       "type": "item",
@@ -13748,7 +13792,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_hippogryph_talon": {
       "type": "item",
@@ -13759,7 +13803,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_hydra_fang": {
       "type": "item",
@@ -13770,7 +13814,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_hydra_heart": {
       "type": "item",
@@ -13781,7 +13825,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_ice_dragon_flesh": {
       "type": "item",
@@ -13792,7 +13836,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_lightning_dragon_flesh": {
       "type": "item",
@@ -13803,7 +13847,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_myrmex_desert_chitin": {
       "type": "item",
@@ -13814,7 +13858,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_myrmex_desert_resin": {
       "type": "item",
@@ -13825,7 +13869,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_myrmex_jungle_chitin": {
       "type": "item",
@@ -13836,7 +13880,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_myrmex_jungle_resin": {
       "type": "item",
@@ -13847,7 +13891,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_myrmex_stinger": {
       "type": "item",
@@ -13858,7 +13902,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_pixie_dust": {
       "type": "item",
@@ -13869,7 +13913,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_pixie_wings": {
       "type": "item",
@@ -13880,7 +13924,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_sapphire_gem": {
       "type": "item",
@@ -13891,7 +13935,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_sea_serpent_fang": {
       "type": "item",
@@ -13902,7 +13946,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_sea_serpent_scales_blue": {
       "type": "item",
@@ -13913,7 +13957,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_shiny_scales": {
       "type": "item",
@@ -13924,7 +13968,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_siren_tear": {
       "type": "item",
@@ -13935,7 +13979,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_stymphalian_bird_feather": {
       "type": "item",
@@ -13946,7 +13990,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_troll_leather_forest": {
       "type": "item",
@@ -13957,7 +14001,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_troll_leather_frost": {
       "type": "item",
@@ -13968,7 +14012,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_troll_leather_mountain": {
       "type": "item",
@@ -13979,7 +14023,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_troll_tusk": {
       "type": "item",
@@ -13990,7 +14034,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_iceandfire_witherbone": {
       "type": "item",
@@ -14001,7 +14045,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_ancient_debris": {
       "type": "item",
@@ -14012,7 +14056,7 @@
         "max": 1
       },
       "unitWorth": 1000,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_bamboo": {
       "type": "item",
@@ -14023,7 +14067,7 @@
         "max": 64
       },
       "unitWorth": 5,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_basalt": {
       "type": "item",
@@ -14034,7 +14078,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_beef": {
       "type": "item",
@@ -14045,7 +14089,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_black_wool": {
       "type": "item",
@@ -14056,7 +14100,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_blackstone": {
       "type": "item",
@@ -14067,7 +14111,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_blaze_powder": {
       "type": "item",
@@ -14078,7 +14122,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_blaze_rod": {
       "type": "item",
@@ -14089,7 +14133,7 @@
         "max": 4
       },
       "unitWorth": 250,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_blue_ice": {
       "type": "item",
@@ -14100,7 +14144,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_blue_wool": {
       "type": "item",
@@ -14111,7 +14155,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_bone": {
       "type": "item",
@@ -14122,7 +14166,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_brown_wool": {
       "type": "item",
@@ -14133,7 +14177,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_charcoal": {
       "type": "item",
@@ -14144,7 +14188,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_chicken": {
       "type": "item",
@@ -14155,7 +14199,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_clay_ball": {
       "type": "item",
@@ -14166,7 +14210,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_coal": {
       "type": "item",
@@ -14177,7 +14221,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_coarse_dirt": {
       "type": "item",
@@ -14188,7 +14232,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_cod": {
       "type": "item",
@@ -14199,7 +14243,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_cyan_wool": {
       "type": "item",
@@ -14210,7 +14254,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_deepslate": {
       "type": "item",
@@ -14221,7 +14265,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_diamond": {
       "type": "item",
@@ -14232,7 +14276,7 @@
         "max": 2
       },
       "unitWorth": 500,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_dirt": {
       "type": "item",
@@ -14243,7 +14287,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_emerald": {
       "type": "item",
@@ -14254,7 +14298,7 @@
         "max": 4
       },
       "unitWorth": 300,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_ender_pearl": {
       "type": "item",
@@ -14265,7 +14309,7 @@
         "max": 4
       },
       "unitWorth": 250,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_feather": {
       "type": "item",
@@ -14276,7 +14320,7 @@
         "max": 64
       },
       "unitWorth": 15,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_fermented_spider_eye": {
       "type": "item",
@@ -14287,7 +14331,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_flint": {
       "type": "item",
@@ -14298,7 +14342,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_ghast_tear": {
       "type": "item",
@@ -14309,7 +14353,7 @@
         "max": 3
       },
       "unitWorth": 400,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_glow_ink_sac": {
       "type": "item",
@@ -14320,7 +14364,7 @@
         "max": 20
       },
       "unitWorth": 60,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_glow_lichen": {
       "type": "item",
@@ -14331,7 +14375,7 @@
         "max": 64
       },
       "unitWorth": 5,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_glowstone_dust": {
       "type": "item",
@@ -14342,7 +14386,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_gray_wool": {
       "type": "item",
@@ -14353,7 +14397,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_green_wool": {
       "type": "item",
@@ -14364,7 +14408,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_gunpowder": {
       "type": "item",
@@ -14375,7 +14419,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_honeycomb": {
       "type": "item",
@@ -14386,7 +14430,7 @@
         "max": 64
       },
       "unitWorth": 15,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_ink_sac": {
       "type": "item",
@@ -14397,7 +14441,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_lapis_lazuli": {
       "type": "item",
@@ -14408,7 +14452,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_leather": {
       "type": "item",
@@ -14419,7 +14463,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_light_blue_wool": {
       "type": "item",
@@ -14430,7 +14474,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_light_gray_wool": {
       "type": "item",
@@ -14441,7 +14485,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_lime_wool": {
       "type": "item",
@@ -14452,7 +14496,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_magenta_wool": {
       "type": "item",
@@ -14463,7 +14507,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_magma_block": {
       "type": "item",
@@ -14474,7 +14518,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_magma_cream": {
       "type": "item",
@@ -14485,7 +14529,7 @@
         "max": 15
       },
       "unitWorth": 80,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_mutton": {
       "type": "item",
@@ -14496,7 +14540,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_nautilus_shell": {
       "type": "item",
@@ -14507,7 +14551,7 @@
         "max": 8
       },
       "unitWorth": 150,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_obsidian": {
       "type": "item",
@@ -14518,7 +14562,7 @@
         "max": 40
       },
       "unitWorth": 30,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_ochre_froglight": {
       "type": "item",
@@ -14529,7 +14573,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_orange_wool": {
       "type": "item",
@@ -14540,7 +14584,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_packed_ice": {
       "type": "item",
@@ -14551,7 +14595,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_pearlescent_froglight": {
       "type": "item",
@@ -14562,7 +14606,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_phantom_membrane": {
       "type": "item",
@@ -14573,7 +14617,7 @@
         "max": 4
       },
       "unitWorth": 250,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_pink_wool": {
       "type": "item",
@@ -14584,7 +14628,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_pointed_dripstone": {
       "type": "item",
@@ -14595,7 +14639,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_poppy": {
       "type": "item",
@@ -14606,7 +14650,7 @@
         "max": 64
       },
       "unitWorth": 5,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_porkchop": {
       "type": "item",
@@ -14617,7 +14661,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_prismarine_crystals": {
       "type": "item",
@@ -14628,7 +14672,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_prismarine_shard": {
       "type": "item",
@@ -14639,7 +14683,7 @@
         "max": 40
       },
       "unitWorth": 30,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_pufferfish": {
       "type": "item",
@@ -14650,7 +14694,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_purple_wool": {
       "type": "item",
@@ -14661,7 +14705,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_rabbit": {
       "type": "item",
@@ -14672,7 +14716,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_rabbit_foot": {
       "type": "item",
@@ -14683,7 +14727,7 @@
         "max": 8
       },
       "unitWorth": 150,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_rabbit_hide": {
       "type": "item",
@@ -14694,7 +14738,7 @@
         "max": 64
       },
       "unitWorth": 15,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_red_sand": {
       "type": "item",
@@ -14705,7 +14749,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_red_wool": {
       "type": "item",
@@ -14716,7 +14760,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_redstone": {
       "type": "item",
@@ -14727,7 +14771,7 @@
         "max": 60
       },
       "unitWorth": 20,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_rotten_flesh": {
       "type": "item",
@@ -14738,7 +14782,7 @@
         "max": 64
       },
       "unitWorth": 5,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_salmon": {
       "type": "item",
@@ -14749,7 +14793,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_sand": {
       "type": "item",
@@ -14760,7 +14804,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_scute": {
       "type": "item",
@@ -14771,7 +14815,7 @@
         "max": 8
       },
       "unitWorth": 150,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_seagrass": {
       "type": "item",
@@ -14782,7 +14826,7 @@
         "max": 64
       },
       "unitWorth": 5,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_shulker_shell": {
       "type": "item",
@@ -14793,7 +14837,7 @@
         "max": 2
       },
       "unitWorth": 500,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_slime_ball": {
       "type": "item",
@@ -14804,7 +14848,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_snowball": {
       "type": "item",
@@ -14815,7 +14859,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_soul_sand": {
       "type": "item",
@@ -14826,7 +14870,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_spider_eye": {
       "type": "item",
@@ -14837,7 +14881,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_stone": {
       "type": "item",
@@ -14848,7 +14892,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_string": {
       "type": "item",
@@ -14859,7 +14903,7 @@
         "max": 64
       },
       "unitWorth": 15,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_sugar": {
       "type": "item",
@@ -14870,7 +14914,7 @@
         "max": 64
       },
       "unitWorth": 15,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_tropical_fish": {
       "type": "item",
@@ -14881,7 +14925,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_tuff": {
       "type": "item",
@@ -14892,7 +14936,7 @@
         "max": 64
       },
       "unitWorth": 2,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_verdant_froglight": {
       "type": "item",
@@ -14903,7 +14947,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_wet_sponge": {
       "type": "item",
@@ -14914,7 +14958,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_white_wool": {
       "type": "item",
@@ -14925,7 +14969,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_minecraft_yellow_wool": {
       "type": "item",
@@ -14936,7 +14980,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_miners_delight_arthropod": {
       "type": "item",
@@ -14947,7 +14991,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_miners_delight_baked_squid": {
       "type": "item",
@@ -14958,7 +15002,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_miners_delight_glow_squid": {
       "type": "item",
@@ -14969,7 +15013,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_miners_delight_spider_leg": {
       "type": "item",
@@ -14980,7 +15024,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_miners_delight_squid": {
       "type": "item",
@@ -14991,7 +15035,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_miners_delight_tentacles": {
       "type": "item",
@@ -15002,7 +15046,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_mowziesmobs_bluff_rod": {
       "type": "item",
@@ -15013,7 +15057,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_mowziesmobs_elokosa_paw_crescent": {
       "type": "item",
@@ -15024,7 +15068,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_mowziesmobs_elokosa_paw_full": {
       "type": "item",
@@ -15035,7 +15079,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_mowziesmobs_elokosa_paw_gibbous": {
       "type": "item",
@@ -15046,7 +15090,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_mowziesmobs_elokosa_paw_half": {
       "type": "item",
@@ -15057,7 +15101,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_mowziesmobs_elokosa_paw_new": {
       "type": "item",
@@ -15068,7 +15112,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_mowziesmobs_glowing_jelly": {
       "type": "item",
@@ -15079,7 +15123,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_mowziesmobs_ice_crystal": {
       "type": "item",
@@ -15090,7 +15134,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_mowziesmobs_naga_fang": {
       "type": "item",
@@ -15101,7 +15145,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_anglerfish": {
       "type": "item",
@@ -15112,7 +15156,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_antler": {
       "type": "item",
@@ -15123,7 +15167,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_azure_froglass": {
       "type": "item",
@@ -15134,7 +15178,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_bass": {
       "type": "item",
@@ -15145,7 +15189,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_blobfish": {
       "type": "item",
@@ -15156,7 +15200,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_bushmeat": {
       "type": "item",
@@ -15167,7 +15211,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_catfish": {
       "type": "item",
@@ -15178,7 +15222,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_clam_meat": {
       "type": "item",
@@ -15189,7 +15233,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_crab_meat": {
       "type": "item",
@@ -15200,7 +15244,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_crimson_froglass": {
       "type": "item",
@@ -15211,7 +15255,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_drumstick": {
       "type": "item",
@@ -15222,7 +15266,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_duck": {
       "type": "item",
@@ -15233,7 +15277,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_fat": {
       "type": "item",
@@ -15244,7 +15288,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_fur": {
       "type": "item",
@@ -15255,7 +15299,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_glow_goop": {
       "type": "item",
@@ -15266,7 +15310,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_hide": {
       "type": "item",
@@ -15277,7 +15321,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_lizard_tail": {
       "type": "item",
@@ -15288,7 +15332,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_mammoth_meat": {
       "type": "item",
@@ -15299,7 +15343,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_morsel": {
       "type": "item",
@@ -15310,7 +15354,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_piranha": {
       "type": "item",
@@ -15321,7 +15365,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_scorpion_poison_gland": {
       "type": "item",
@@ -15332,7 +15376,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_snail_shell": {
       "type": "item",
@@ -15343,7 +15387,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_tooth": {
       "type": "item",
@@ -15354,7 +15398,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_venison": {
       "type": "item",
@@ -15365,7 +15409,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_naturalist_verdant_froglass": {
       "type": "item",
@@ -15376,7 +15420,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_blazefish": {
       "type": "item",
@@ -15387,7 +15431,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_bonefish": {
       "type": "item",
@@ -15398,7 +15442,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_eyeball": {
       "type": "item",
@@ -15409,7 +15453,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_eyeball_fish": {
       "type": "item",
@@ -15420,7 +15464,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_fortress_grouper": {
       "type": "item",
@@ -15431,7 +15475,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_fortress_grouper_plate": {
       "type": "item",
@@ -15442,7 +15486,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_glowdine": {
       "type": "item",
@@ -15453,7 +15497,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_lava_pufferfish": {
       "type": "item",
@@ -15464,7 +15508,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_magmacubefish": {
       "type": "item",
@@ -15475,7 +15519,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_obsidianfish": {
       "type": "item",
@@ -15486,7 +15530,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_searing_cod": {
       "type": "item",
@@ -15497,7 +15541,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_soulsucker": {
       "type": "item",
@@ -15508,7 +15552,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_netherdepthsupgrade_wither_bonefish": {
       "type": "item",
@@ -15519,7 +15563,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_nethersdelight_hoglin_loin": {
       "type": "item",
@@ -15530,7 +15574,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_nethersdelight_strider_slice": {
       "type": "item",
@@ -15541,7 +15585,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_progressivebosses_elder_guardian_spike": {
       "type": "item",
@@ -15552,7 +15596,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_quark_crab_leg": {
       "type": "item",
@@ -15563,7 +15607,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_quark_crab_shell": {
       "type": "item",
@@ -15574,7 +15618,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_quark_diamond_heart": {
       "type": "item",
@@ -15585,7 +15629,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_quark_soul_bead": {
       "type": "item",
@@ -15596,7 +15640,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_filth": {
       "type": "item",
@@ -15607,7 +15651,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_herb_bundle": {
       "type": "item",
@@ -15618,7 +15662,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_nether_cheese": {
       "type": "item",
@@ -15629,7 +15673,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_pied_wool": {
       "type": "item",
@@ -15640,7 +15684,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_plague_essence": {
       "type": "item",
@@ -15651,7 +15695,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_plague_leech": {
       "type": "item",
@@ -15662,7 +15706,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_rat_paw": {
       "type": "item",
@@ -15673,7 +15717,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_rat_pelt": {
       "type": "item",
@@ -15684,7 +15728,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_raw_rat": {
       "type": "item",
@@ -15695,7 +15739,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_rats_tangled_rat_tails": {
       "type": "item",
@@ -15706,7 +15750,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_savage_and_ravage_creeper_spores": {
       "type": "item",
@@ -15717,7 +15761,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_savage_and_ravage_wand_of_freezing": {
       "type": "item",
@@ -15728,7 +15772,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tconstruct_bacon": {
       "type": "item",
@@ -15739,7 +15783,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tconstruct_ender_slime_ball": {
       "type": "item",
@@ -15750,7 +15794,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tconstruct_knightmetal_shard": {
       "type": "item",
@@ -15761,7 +15805,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tconstruct_sky_slime_ball": {
       "type": "item",
@@ -15772,7 +15816,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tconstruct_steel_shard": {
       "type": "item",
@@ -15783,7 +15827,205 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_brain": {
+      "type": "item",
+      "content": "thaumaturge:brain",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_crystal_aer": {
+      "type": "item",
+      "content": "thaumaturge:crystal_aer",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_crystal_terra": {
+      "type": "item",
+      "content": "thaumaturge:crystal_terra",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_curio_knowledge": {
+      "type": "item",
+      "content": "thaumaturge:curio_knowledge",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_curio_rites": {
+      "type": "item",
+      "content": "thaumaturge:curio_rites",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_eldritch_eye": {
+      "type": "item",
+      "content": "thaumaturge:eldritch_eye",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_essentia_crystal": {
+      "type": "item",
+      "content": "thaumaturge:essentia_crystal",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_loot_bag_rare": {
+      "type": "item",
+      "content": "thaumaturge:loot_bag_rare",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_mechanism_simple": {
+      "type": "item",
+      "content": "thaumaturge:mechanism_simple",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_mind_biothaumic": {
+      "type": "item",
+      "content": "thaumaturge:mind_biothaumic",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_mind_clockwork": {
+      "type": "item",
+      "content": "thaumaturge:mind_clockwork",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_morphic_resonator": {
+      "type": "item",
+      "content": "thaumaturge:morphic_resonator",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_plank_greatwood": {
+      "type": "item",
+      "content": "thaumaturge:plank_greatwood",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_plate_brass": {
+      "type": "item",
+      "content": "thaumaturge:plate_brass",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_plate_iron": {
+      "type": "item",
+      "content": "thaumaturge:plate_iron",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_primordial_pearl": {
+      "type": "item",
+      "content": "thaumaturge:primordial_pearl",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_taint_tendril": {
+      "type": "item",
+      "content": "thaumaturge:taint_tendril",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
+    },
+    "animals_rew_thaumaturge_tainted_goo": {
+      "type": "item",
+      "content": "thaumaturge:tainted_goo",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 6,
+        "max": 48
+      },
+      "unitWorth": 25,
+      "weightMult": 0.00578
     },
     "animals_rew_tide_abyss_angler": {
       "type": "item",
@@ -15794,7 +16036,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_alpha_fish": {
       "type": "item",
@@ -15805,7 +16047,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_amber_rockfish": {
       "type": "item",
@@ -15816,7 +16058,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_anchovy": {
       "type": "item",
@@ -15827,7 +16069,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_angelfish": {
       "type": "item",
@@ -15838,7 +16080,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_anglerfish": {
       "type": "item",
@@ -15849,7 +16091,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_aquathorn": {
       "type": "item",
@@ -15860,7 +16102,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_arapaima": {
       "type": "item",
@@ -15871,7 +16113,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_ash_perch": {
       "type": "item",
@@ -15882,7 +16124,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_bedrock_bug": {
       "type": "item",
@@ -15893,7 +16135,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_bedrock_tetra": {
       "type": "item",
@@ -15904,7 +16146,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_black_crappie": {
       "type": "item",
@@ -15915,7 +16157,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_blazing_swordfish": {
       "type": "item",
@@ -15926,7 +16168,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_blossom_bass": {
       "type": "item",
@@ -15937,7 +16179,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_blue_neonfish": {
       "type": "item",
@@ -15948,7 +16190,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_bluegill": {
       "type": "item",
@@ -15959,7 +16201,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_brook_trout": {
       "type": "item",
@@ -15970,7 +16212,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_bull_shark": {
       "type": "item",
@@ -15981,7 +16223,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_carp": {
       "type": "item",
@@ -15992,7 +16234,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_catfish": {
       "type": "item",
@@ -16003,7 +16245,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_cave_crawler": {
       "type": "item",
@@ -16014,7 +16256,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_cave_eel": {
       "type": "item",
@@ -16025,7 +16267,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_chasm_eel": {
       "type": "item",
@@ -16036,7 +16278,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_chorus_cod": {
       "type": "item",
@@ -16047,7 +16289,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_coelacanth": {
       "type": "item",
@@ -16058,7 +16300,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_crimson_fangjaw": {
       "type": "item",
@@ -16069,7 +16311,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_crystal_shrimp": {
       "type": "item",
@@ -16080,7 +16322,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_crystalline_carp": {
       "type": "item",
@@ -16091,7 +16333,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_darkness_eater": {
       "type": "item",
@@ -16102,7 +16344,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_deep_blue": {
       "type": "item",
@@ -16113,7 +16355,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_deep_grouper": {
       "type": "item",
@@ -16124,7 +16366,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_devils_hole_pupfish": {
       "type": "item",
@@ -16135,7 +16377,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_dragon_fish": {
       "type": "item",
@@ -16146,7 +16388,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_dripstone_darter": {
       "type": "item",
@@ -16157,7 +16399,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_dutchman_sock": {
       "type": "item",
@@ -16168,7 +16410,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_echo_snapper": {
       "type": "item",
@@ -16179,7 +16421,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_elytrout": {
       "type": "item",
@@ -16190,7 +16432,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_ember_koi": {
       "type": "item",
@@ -16201,7 +16443,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_ender_glider": {
       "type": "item",
@@ -16212,7 +16454,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_enderfin": {
       "type": "item",
@@ -16223,7 +16465,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_endergazer": {
       "type": "item",
@@ -16234,7 +16476,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_fish_slice": {
       "type": "item",
@@ -16245,7 +16487,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_flounder": {
       "type": "item",
@@ -16256,7 +16498,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_frostbite_flounder": {
       "type": "item",
@@ -16267,7 +16509,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_gilded_minnow": {
       "type": "item",
@@ -16278,7 +16520,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_glowfish": {
       "type": "item",
@@ -16289,7 +16531,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_great_white_shark": {
       "type": "item",
@@ -16300,7 +16542,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_guppy": {
       "type": "item",
@@ -16311,7 +16553,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_incandescent_larva": {
       "type": "item",
@@ -16322,7 +16564,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_inferno_guppy": {
       "type": "item",
@@ -16333,7 +16575,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_iron_tetra": {
       "type": "item",
@@ -16344,7 +16586,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_judgment_fish": {
       "type": "item",
@@ -16355,7 +16597,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_lapis_lanternfish": {
       "type": "item",
@@ -16366,7 +16608,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_largemouth_bass": {
       "type": "item",
@@ -16377,7 +16619,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_luminescent_jellyfish": {
       "type": "item",
@@ -16388,7 +16630,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_mackerel": {
       "type": "item",
@@ -16399,7 +16641,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_magma_mackerel": {
       "type": "item",
@@ -16410,7 +16652,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_mahi_mahi": {
       "type": "item",
@@ -16421,7 +16663,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_manta_ray": {
       "type": "item",
@@ -16432,7 +16674,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_mantyvern": {
       "type": "item",
@@ -16443,7 +16685,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_marstilus": {
       "type": "item",
@@ -16454,7 +16696,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_midas_fish": {
       "type": "item",
@@ -16465,7 +16707,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_mirage_catfish": {
       "type": "item",
@@ -16476,7 +16718,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_mooneye": {
       "type": "item",
@@ -16487,7 +16729,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_nephrosilu": {
       "type": "item",
@@ -16498,7 +16740,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_neptune_koi": {
       "type": "item",
@@ -16509,7 +16751,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_obsidian_pike": {
       "type": "item",
@@ -16520,7 +16762,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_ocean_perch": {
       "type": "item",
@@ -16531,7 +16773,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_pale_clubfish": {
       "type": "item",
@@ -16542,7 +16784,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_pentapus": {
       "type": "item",
@@ -16553,7 +16795,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_pike": {
       "type": "item",
@@ -16564,7 +16806,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_pluto_snail": {
       "type": "item",
@@ -16575,7 +16817,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_rainbow_trout": {
       "type": "item",
@@ -16586,7 +16828,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_red_40": {
       "type": "item",
@@ -16597,7 +16839,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_red_snapper": {
       "type": "item",
@@ -16608,7 +16850,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_sailfish": {
       "type": "item",
@@ -16619,7 +16861,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_sand_tiger_shark": {
       "type": "item",
@@ -16630,7 +16872,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_saturn_cuttlefish": {
       "type": "item",
@@ -16641,7 +16883,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_shadow_shark": {
       "type": "item",
@@ -16652,7 +16894,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_shadow_snapper": {
       "type": "item",
@@ -16663,7 +16905,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_shooting_starfish": {
       "type": "item",
@@ -16674,7 +16916,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_sleepy_carp": {
       "type": "item",
@@ -16685,7 +16927,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_slimy_salmon": {
       "type": "item",
@@ -16696,7 +16938,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_smallmouth_bass": {
       "type": "item",
@@ -16707,7 +16949,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_snatcher_squid": {
       "type": "item",
@@ -16718,7 +16960,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_snook": {
       "type": "item",
@@ -16729,7 +16971,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_soulscale": {
       "type": "item",
@@ -16740,7 +16982,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_spore_stalker": {
       "type": "item",
@@ -16751,7 +16993,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_sturgeon": {
       "type": "item",
@@ -16762,7 +17004,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_sun_emblem": {
       "type": "item",
@@ -16773,7 +17015,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_swordfish": {
       "type": "item",
@@ -16784,7 +17026,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_tuna": {
       "type": "item",
@@ -16795,7 +17037,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_uranias_pisces": {
       "type": "item",
@@ -16806,7 +17048,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_vengeance": {
       "type": "item",
@@ -16817,7 +17059,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_violet_carp": {
       "type": "item",
@@ -16828,7 +17070,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_voidseeker": {
       "type": "item",
@@ -16839,7 +17081,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_volcano_tuna": {
       "type": "item",
@@ -16850,7 +17092,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_walleye": {
       "type": "item",
@@ -16861,7 +17103,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_warped_guppy": {
       "type": "item",
@@ -16872,7 +17114,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_white_crappie": {
       "type": "item",
@@ -16883,7 +17125,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_witherfin": {
       "type": "item",
@@ -16894,7 +17136,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_tide_yellow_perch": {
       "type": "item",
@@ -16905,7 +17147,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_alpha_yeti_fur": {
       "type": "item",
@@ -16916,7 +17158,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_arctic_fur": {
       "type": "item",
@@ -16927,7 +17169,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_armor_shard": {
       "type": "item",
@@ -16938,7 +17180,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_borer_essence": {
       "type": "item",
@@ -16949,7 +17191,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_carminite": {
       "type": "item",
@@ -16960,7 +17202,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_fiery_blood": {
       "type": "item",
@@ -16971,7 +17213,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_fiery_tears": {
       "type": "item",
@@ -16982,7 +17224,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_hydra_chop": {
       "type": "item",
@@ -16993,7 +17235,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_naga_scale": {
       "type": "item",
@@ -17004,7 +17246,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_raven_feather": {
       "type": "item",
@@ -17015,7 +17257,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_raw_meef": {
       "type": "item",
@@ -17026,7 +17268,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_twilightforest_raw_venison": {
       "type": "item",
@@ -17037,7 +17279,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_upgrade_aquatic_lionfish": {
       "type": "item",
@@ -17048,7 +17290,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_upgrade_aquatic_perch": {
       "type": "item",
@@ -17059,7 +17301,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_upgrade_aquatic_pike": {
       "type": "item",
@@ -17070,7 +17312,7 @@
         "max": 24
       },
       "unitWorth": 50,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "animals_rew_upgrade_aquatic_thrasher_tooth": {
       "type": "item",
@@ -17081,7 +17323,7 @@
         "max": 48
       },
       "unitWorth": 25,
-      "weightMult": 0.005988
+      "weightMult": 0.00578
     },
     "ores_rew_caverns_and_chasms_raw_silver": {
       "type": "item",
@@ -17092,7 +17334,7 @@
         "max": 12
       },
       "unitWorth": 100,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ores_rew_caverns_and_chasms_raw_tin": {
       "type": "item",
@@ -17103,7 +17345,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ores_rew_create_raw_zinc": {
       "type": "item",
@@ -17114,7 +17356,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ores_rew_forestry_raw_tin": {
       "type": "item",
@@ -17125,7 +17367,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ores_rew_iceandfire_raw_silver": {
       "type": "item",
@@ -17136,7 +17378,7 @@
         "max": 12
       },
       "unitWorth": 100,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ores_rew_minecraft_raw_copper": {
       "type": "item",
@@ -17147,7 +17389,7 @@
         "max": 30
       },
       "unitWorth": 40,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ores_rew_minecraft_raw_gold": {
       "type": "item",
@@ -17158,7 +17400,7 @@
         "max": 12
       },
       "unitWorth": 100,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ores_rew_minecraft_raw_iron": {
       "type": "item",
@@ -17169,7 +17411,7 @@
         "max": 20
       },
       "unitWorth": 60,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ores_rew_tconstruct_raw_cobalt": {
       "type": "item",
@@ -17180,7 +17422,18 @@
         "max": 12
       },
       "unitWorth": 100,
-      "weightMult": 0.136364
+      "weightMult": 0.125
+    },
+    "ores_rew_thaumaturge_raw_cinnabar": {
+      "type": "item",
+      "content": "thaumaturge:raw_cinnabar",
+      "rarity": "COMMON",
+      "amount": {
+        "min": 3,
+        "max": 20
+      },
+      "unitWorth": 60,
+      "weightMult": 0.125
     },
     "ores_rew_twilightforest_armor_shard_cluster": {
       "type": "item",
@@ -17191,7 +17444,7 @@
         "max": 20
       },
       "unitWorth": 60,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ores_rew_twilightforest_raw_ironwood": {
       "type": "item",
@@ -17202,7 +17455,7 @@
         "max": 20
       },
       "unitWorth": 60,
-      "weightMult": 0.136364
+      "weightMult": 0.125
     },
     "ember_rew_feastcraft_expeditions_ember_charcoal": {
       "type": "item",
@@ -17213,7 +17466,7 @@
         "max": 4
       },
       "unitWorth": 250,
-      "weightMult": 5.727132
+      "weightMult": 5.741128
     }
   }
 }

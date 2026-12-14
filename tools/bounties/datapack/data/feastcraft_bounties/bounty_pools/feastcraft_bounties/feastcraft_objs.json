@@ -10373,137 +10373,126 @@
       "unitWorth": 190.6,
       "weightMult": 0.090909
     },
-    "thaumcraft_obj_thaumcraft_block_candle_meta_0": {
+    "thaumaturge_obj_thaumaturge_alumentum": {
       "type": "item",
-      "content": "thaumcraft:block_candle/meta_0",
-      "rarity": "UNCOMMON",
-      "amount": {
-        "min": 1,
-        "max": 16
-      },
-      "unitWorth": 150,
-      "weightMult": 0.083333
-    },
-    "thaumcraft_obj_thaumcraft_item_bauble_blanks_meta_0": {
-      "type": "item",
-      "content": "thaumcraft:item_bauble_blanks/meta_0",
-      "rarity": "UNCOMMON",
-      "amount": {
-        "min": 1,
-        "max": 16
-      },
-      "unitWorth": 400,
-      "weightMult": 0.083333
-    },
-    "thaumcraft_obj_thaumcraft_item_bauble_blanks_meta_1": {
-      "type": "item",
-      "content": "thaumcraft:item_bauble_blanks/meta_1",
+      "content": "thaumaturge:alumentum",
       "rarity": "UNCOMMON",
       "amount": {
         "min": 1,
         "max": 16
       },
       "unitWorth": 300,
-      "weightMult": 0.083333
+      "weightMult": 0.090909
     },
-    "thaumcraft_obj_thaumcraft_item_bauble_blanks_meta_2": {
+    "thaumaturge_obj_thaumaturge_amulet_mundane": {
       "type": "item",
-      "content": "thaumcraft:item_bauble_blanks/meta_2",
+      "content": "thaumaturge:amulet_mundane",
       "rarity": "UNCOMMON",
       "amount": {
         "min": 1,
         "max": 16
       },
       "unitWorth": 400,
-      "weightMult": 0.083333
+      "weightMult": 0.090909
     },
-    "thaumcraft_obj_thaumcraft_item_resource_meta_0": {
+    "thaumaturge_obj_thaumaturge_candle_white": {
       "type": "item",
-      "content": "thaumcraft:item_resource/meta_0",
-      "rarity": "UNCOMMON",
-      "amount": {
-        "min": 1,
-        "max": 16
-      },
-      "unitWorth": 300,
-      "weightMult": 0.083333
-    },
-    "thaumcraft_obj_thaumcraft_item_resource_meta_1": {
-      "type": "item",
-      "content": "thaumcraft:item_resource/meta_1",
-      "rarity": "UNCOMMON",
-      "amount": {
-        "min": 1,
-        "max": 16
-      },
-      "unitWorth": 400,
-      "weightMult": 0.083333
-    },
-    "thaumcraft_obj_thaumcraft_item_resource_meta_14": {
-      "type": "item",
-      "content": "thaumcraft:item_resource/meta_14",
+      "content": "thaumaturge:candle_white",
       "rarity": "UNCOMMON",
       "amount": {
         "min": 1,
         "max": 16
       },
       "unitWorth": 150,
-      "weightMult": 0.083333
+      "weightMult": 0.090909
     },
-    "thaumcraft_obj_thaumcraft_item_resource_meta_16": {
+    "thaumaturge_obj_thaumaturge_fabric": {
       "type": "item",
-      "content": "thaumcraft:item_resource/meta_16",
+      "content": "thaumaturge:fabric",
+      "rarity": "UNCOMMON",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 300,
+      "weightMult": 0.090909
+    },
+    "thaumaturge_obj_thaumaturge_girdle_mundane": {
+      "type": "item",
+      "content": "thaumaturge:girdle_mundane",
+      "rarity": "UNCOMMON",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 400,
+      "weightMult": 0.090909
+    },
+    "thaumaturge_obj_thaumaturge_ingot_thaumium": {
+      "type": "item",
+      "content": "thaumaturge:ingot_thaumium",
+      "rarity": "UNCOMMON",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 250,
+      "weightMult": 0.090909
+    },
+    "thaumaturge_obj_thaumaturge_ingot_void": {
+      "type": "item",
+      "content": "thaumaturge:ingot_void",
       "rarity": "UNCOMMON",
       "amount": {
         "min": 1,
         "max": 16
       },
       "unitWorth": 1200,
-      "weightMult": 0.083333
+      "weightMult": 0.090909
     },
-    "thaumcraft_obj_thaumcraft_item_resource_meta_2": {
+    "thaumaturge_obj_thaumaturge_nitor_yellow": {
       "type": "item",
-      "content": "thaumcraft:item_resource/meta_2",
+      "content": "thaumaturge:nitor_yellow",
       "rarity": "UNCOMMON",
       "amount": {
         "min": 1,
         "max": 16
       },
-      "unitWorth": 250,
-      "weightMult": 0.083333
+      "unitWorth": 400,
+      "weightMult": 0.090909
     },
-    "thaumcraft_obj_thaumcraft_item_resource_meta_4": {
+    "thaumaturge_obj_thaumaturge_ring_mundane": {
       "type": "item",
-      "content": "thaumcraft:item_resource/meta_4",
-      "rarity": "UNCOMMON",
-      "amount": {
-        "min": 1,
-        "max": 16
-      },
-      "unitWorth": 120,
-      "weightMult": 0.083333
-    },
-    "thaumcraft_obj_thaumcraft_item_resource_meta_7": {
-      "type": "item",
-      "content": "thaumcraft:item_resource/meta_7",
+      "content": "thaumaturge:ring_mundane",
       "rarity": "UNCOMMON",
       "amount": {
         "min": 1,
         "max": 16
       },
       "unitWorth": 300,
-      "weightMult": 0.083333
+      "weightMult": 0.090909
     },
-    "thaumcraft_obj_thaumcraft_item_shard_meta_6": {
+    "thaumaturge_obj_thaumaturge_salis_mundus": {
       "type": "item",
-      "content": "thaumcraft:item_shard/meta_6",
+      "content": "thaumaturge:salis_mundus",
       "rarity": "UNCOMMON",
       "amount": {
         "min": 1,
         "max": 16
       },
-      "unitWorth": 250,
-      "weightMult": 0.083333
+      "unitWorth": 150,
+      "weightMult": 0.090909
+    },
+    "thaumaturge_obj_thaumaturge_tallow": {
+      "type": "item",
+      "content": "thaumaturge:tallow",
+      "rarity": "UNCOMMON",
+      "amount": {
+        "min": 1,
+        "max": 16
+      },
+      "unitWorth": 120,
+      "weightMult": 0.090909
     },
     "hexerei_obj_hexerei_candle": {
       "type": "item",
@@ -10635,7 +10624,7 @@
         "max": 64
       },
       "unitWorth": 18.1,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_salt_mineral": {
       "type": "item",
@@ -10646,7 +10635,7 @@
         "max": 64
       },
       "unitWorth": 9.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_salt_plant": {
       "type": "item",
@@ -10657,7 +10646,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_salt_strata": {
       "type": "item",
@@ -10668,7 +10657,7 @@
         "max": 64
       },
       "unitWorth": 5.6,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_acacia_log": {
       "type": "item",
@@ -10679,7 +10668,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_almond": {
       "type": "item",
@@ -10690,7 +10679,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_amethyst": {
       "type": "item",
@@ -10701,7 +10690,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_andesite": {
       "type": "item",
@@ -10712,7 +10701,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_animals_abundant": {
       "type": "item",
@@ -10723,7 +10712,7 @@
         "max": 64
       },
       "unitWorth": 22.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_animals_common": {
       "type": "item",
@@ -10734,7 +10723,7 @@
         "max": 64
       },
       "unitWorth": 43.1,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_animals_rare": {
       "type": "item",
@@ -10745,7 +10734,7 @@
         "max": 64
       },
       "unitWorth": 95.3,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_apatite": {
       "type": "item",
@@ -10756,7 +10745,7 @@
         "max": 64
       },
       "unitWorth": 15.7,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_apple": {
       "type": "item",
@@ -10767,7 +10756,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_apricot": {
       "type": "item",
@@ -10778,7 +10767,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_arrow": {
       "type": "item",
@@ -10789,7 +10778,7 @@
         "max": 64
       },
       "unitWorth": 31.8,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_artichoke": {
       "type": "item",
@@ -10800,7 +10789,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_asparagus": {
       "type": "item",
@@ -10811,7 +10800,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_avocado": {
       "type": "item",
@@ -10822,7 +10811,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_banana": {
       "type": "item",
@@ -10833,7 +10822,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_barley": {
       "type": "item",
@@ -10844,7 +10833,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_basalt": {
       "type": "item",
@@ -10855,7 +10844,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_basil": {
       "type": "item",
@@ -10866,7 +10855,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_beef": {
       "type": "item",
@@ -10877,7 +10866,7 @@
         "max": 64
       },
       "unitWorth": 85.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_beetroot": {
       "type": "item",
@@ -10888,7 +10877,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_bellpepper": {
       "type": "item",
@@ -10899,7 +10888,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_birch_log": {
       "type": "item",
@@ -10910,7 +10899,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_blackbean": {
       "type": "item",
@@ -10921,7 +10910,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_blackberry": {
       "type": "item",
@@ -10932,7 +10921,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_blackstone": {
       "type": "item",
@@ -10943,7 +10932,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_blaze_rod": {
       "type": "item",
@@ -10954,7 +10943,7 @@
         "max": 64
       },
       "unitWorth": 405.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_blueberry": {
       "type": "item",
@@ -10965,7 +10954,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_bone": {
       "type": "item",
@@ -10976,7 +10965,7 @@
         "max": 64
       },
       "unitWorth": 45.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_broccoli": {
       "type": "item",
@@ -10987,7 +10976,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cabbage": {
       "type": "item",
@@ -10998,7 +10987,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cantaloupe": {
       "type": "item",
@@ -11009,7 +10998,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_carrot": {
       "type": "item",
@@ -11020,7 +11009,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cashew": {
       "type": "item",
@@ -11031,7 +11020,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cauliflower": {
       "type": "item",
@@ -11042,7 +11031,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_celery": {
       "type": "item",
@@ -11053,7 +11042,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cherry": {
       "type": "item",
@@ -11064,7 +11053,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cherry_log": {
       "type": "item",
@@ -11075,7 +11064,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_chicken": {
       "type": "item",
@@ -11086,7 +11075,7 @@
         "max": 64
       },
       "unitWorth": 85.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_chile_pepper": {
       "type": "item",
@@ -11097,7 +11086,18 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
+    },
+    "theurgy_obj_theurgy_alchemical_sulfur_cinnabar": {
+      "type": "item",
+      "content": "theurgy:alchemical_sulfur_cinnabar",
+      "rarity": "UNCOMMON",
+      "amount": {
+        "min": 1,
+        "max": 64
+      },
+      "unitWorth": 24.2,
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_clay_ball": {
       "type": "item",
@@ -11108,7 +11108,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_coal": {
       "type": "item",
@@ -11119,7 +11119,7 @@
         "max": 64
       },
       "unitWorth": 29.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_coarse_dirt": {
       "type": "item",
@@ -11130,7 +11130,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cobbled_deepslate": {
       "type": "item",
@@ -11141,7 +11141,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cobblestone": {
       "type": "item",
@@ -11152,7 +11152,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cocoa_beans": {
       "type": "item",
@@ -11163,7 +11163,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_coconut": {
       "type": "item",
@@ -11174,7 +11174,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cod": {
       "type": "item",
@@ -11185,7 +11185,7 @@
         "max": 64
       },
       "unitWorth": 85.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_coffee_beans": {
       "type": "item",
@@ -11196,7 +11196,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_copper": {
       "type": "item",
@@ -11207,7 +11207,7 @@
         "max": 64
       },
       "unitWorth": 17.8,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_corn": {
       "type": "item",
@@ -11218,7 +11218,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cranberry": {
       "type": "item",
@@ -11229,7 +11229,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_crimson_stem": {
       "type": "item",
@@ -11240,7 +11240,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_crops_abundant": {
       "type": "item",
@@ -11251,7 +11251,7 @@
         "max": 64
       },
       "unitWorth": 59.4,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_crops_fig": {
       "type": "item",
@@ -11262,7 +11262,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_cucumber": {
       "type": "item",
@@ -11273,7 +11273,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_currant": {
       "type": "item",
@@ -11284,7 +11284,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_dark_oak_log": {
       "type": "item",
@@ -11295,7 +11295,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_date": {
       "type": "item",
@@ -11306,7 +11306,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_deepslate": {
       "type": "item",
@@ -11317,7 +11317,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_diamond": {
       "type": "item",
@@ -11328,7 +11328,7 @@
         "max": 64
       },
       "unitWorth": 29.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_diorite": {
       "type": "item",
@@ -11339,7 +11339,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_dirt": {
       "type": "item",
@@ -11350,7 +11350,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_dragonfruit": {
       "type": "item",
@@ -11361,7 +11361,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_earthen_matters_abundant": {
       "type": "item",
@@ -11372,7 +11372,7 @@
         "max": 64
       },
       "unitWorth": 15.4,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_earthen_matters_common": {
       "type": "item",
@@ -11383,7 +11383,7 @@
         "max": 64
       },
       "unitWorth": 26.1,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_egg": {
       "type": "item",
@@ -11394,7 +11394,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_eggplant": {
       "type": "item",
@@ -11405,7 +11405,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_elderberry": {
       "type": "item",
@@ -11416,7 +11416,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_emerald": {
       "type": "item",
@@ -11427,7 +11427,7 @@
         "max": 64
       },
       "unitWorth": 29.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_end_stone": {
       "type": "item",
@@ -11438,7 +11438,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_ender_pearl": {
       "type": "item",
@@ -11449,7 +11449,7 @@
         "max": 64
       },
       "unitWorth": 405.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_feather": {
       "type": "item",
@@ -11460,7 +11460,7 @@
         "max": 64
       },
       "unitWorth": 29.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_flax": {
       "type": "item",
@@ -11471,7 +11471,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_garlic": {
       "type": "item",
@@ -11482,7 +11482,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_gems_abundant": {
       "type": "item",
@@ -11493,7 +11493,7 @@
         "max": 64
       },
       "unitWorth": 11.6,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_gems_common": {
       "type": "item",
@@ -11504,7 +11504,7 @@
         "max": 64
       },
       "unitWorth": 16.5,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_gems_precious": {
       "type": "item",
@@ -11515,7 +11515,7 @@
         "max": 64
       },
       "unitWorth": 59.4,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_gems_rare": {
       "type": "item",
@@ -11526,7 +11526,7 @@
         "max": 64
       },
       "unitWorth": 28.8,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_ghast_tear": {
       "type": "item",
@@ -11537,7 +11537,7 @@
         "max": 64
       },
       "unitWorth": 645.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_ginger": {
       "type": "item",
@@ -11548,7 +11548,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_glow_ink_sac": {
       "type": "item",
@@ -11559,7 +11559,7 @@
         "max": 64
       },
       "unitWorth": 101.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_glowstone": {
       "type": "item",
@@ -11570,7 +11570,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_gold": {
       "type": "item",
@@ -11581,7 +11581,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_granite": {
       "type": "item",
@@ -11592,7 +11592,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_grape": {
       "type": "item",
@@ -11603,7 +11603,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_grapefruit": {
       "type": "item",
@@ -11614,7 +11614,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_grass_block": {
       "type": "item",
@@ -11625,7 +11625,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_gravel": {
       "type": "item",
@@ -11636,7 +11636,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_greenbean": {
       "type": "item",
@@ -11647,7 +11647,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_greenonion": {
       "type": "item",
@@ -11658,7 +11658,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_gunpowder": {
       "type": "item",
@@ -11669,7 +11669,7 @@
         "max": 64
       },
       "unitWorth": 69.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_honeydew": {
       "type": "item",
@@ -11680,7 +11680,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_hops": {
       "type": "item",
@@ -11691,7 +11691,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_ice": {
       "type": "item",
@@ -11702,7 +11702,7 @@
         "max": 64
       },
       "unitWorth": 5.6,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_infested_cobblestone": {
       "type": "item",
@@ -11713,7 +11713,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_infested_stone": {
       "type": "item",
@@ -11724,7 +11724,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_ink_sac": {
       "type": "item",
@@ -11735,7 +11735,7 @@
         "max": 64
       },
       "unitWorth": 45.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_iron": {
       "type": "item",
@@ -11746,7 +11746,7 @@
         "max": 64
       },
       "unitWorth": 24.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_jungle_log": {
       "type": "item",
@@ -11757,7 +11757,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_kale": {
       "type": "item",
@@ -11768,7 +11768,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_kiwi": {
       "type": "item",
@@ -11779,7 +11779,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_kumquat": {
       "type": "item",
@@ -11790,7 +11790,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_lapis": {
       "type": "item",
@@ -11801,7 +11801,7 @@
         "max": 64
       },
       "unitWorth": 13.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_leather": {
       "type": "item",
@@ -11812,7 +11812,7 @@
         "max": 64
       },
       "unitWorth": 69.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_leek": {
       "type": "item",
@@ -11823,7 +11823,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_lemon": {
       "type": "item",
@@ -11834,7 +11834,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_lettuce": {
       "type": "item",
@@ -11845,7 +11845,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_lime": {
       "type": "item",
@@ -11856,7 +11856,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_logs_abundant": {
       "type": "item",
@@ -11867,7 +11867,7 @@
         "max": 64
       },
       "unitWorth": 72.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_magma_block": {
       "type": "item",
@@ -11878,7 +11878,7 @@
         "max": 64
       },
       "unitWorth": 45.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_magma_cream": {
       "type": "item",
@@ -11889,7 +11889,7 @@
         "max": 64
       },
       "unitWorth": 133.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mango": {
       "type": "item",
@@ -11900,7 +11900,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mangrove_log": {
       "type": "item",
@@ -11911,7 +11911,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_metals_abundant": {
       "type": "item",
@@ -11922,7 +11922,7 @@
         "max": 64
       },
       "unitWorth": 13.9,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_metals_common": {
       "type": "item",
@@ -11933,7 +11933,7 @@
         "max": 64
       },
       "unitWorth": 22.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_metals_precious": {
       "type": "item",
@@ -11944,7 +11944,7 @@
         "max": 64
       },
       "unitWorth": 95.3,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_metals_rare": {
       "type": "item",
@@ -11955,7 +11955,7 @@
         "max": 64
       },
       "unitWorth": 43.1,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mobs_abundant": {
       "type": "item",
@@ -11966,7 +11966,7 @@
         "max": 64
       },
       "unitWorth": 7.7,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mobs_common": {
       "type": "item",
@@ -11977,7 +11977,7 @@
         "max": 64
       },
       "unitWorth": 6.8,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mobs_precious": {
       "type": "item",
@@ -11988,7 +11988,7 @@
         "max": 64
       },
       "unitWorth": 40.8,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mobs_rare": {
       "type": "item",
@@ -11999,7 +11999,7 @@
         "max": 64
       },
       "unitWorth": 9.1,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_moss_block": {
       "type": "item",
@@ -12010,7 +12010,7 @@
         "max": 64
       },
       "unitWorth": 13.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mossy_cobblestone": {
       "type": "item",
@@ -12021,7 +12021,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mud": {
       "type": "item",
@@ -12032,7 +12032,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_muddy_mangrove_roots": {
       "type": "item",
@@ -12043,7 +12043,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mustard": {
       "type": "item",
@@ -12054,7 +12054,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mutton": {
       "type": "item",
@@ -12065,7 +12065,7 @@
         "max": 64
       },
       "unitWorth": 85.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_mycelium": {
       "type": "item",
@@ -12076,7 +12076,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_nectarine": {
       "type": "item",
@@ -12087,7 +12087,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_nether_wart": {
       "type": "item",
@@ -12098,7 +12098,7 @@
         "max": 64
       },
       "unitWorth": 165.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_netherite": {
       "type": "item",
@@ -12109,7 +12109,7 @@
         "max": 64
       },
       "unitWorth": 1605.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_netherrack": {
       "type": "item",
@@ -12120,7 +12120,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_nutmeg": {
       "type": "item",
@@ -12131,7 +12131,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_oak_log": {
       "type": "item",
@@ -12142,7 +12142,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_oat": {
       "type": "item",
@@ -12153,7 +12153,7 @@
         "max": 64
       },
       "unitWorth": 29.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_obsidian": {
       "type": "item",
@@ -12164,7 +12164,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_olive": {
       "type": "item",
@@ -12175,7 +12175,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_onion": {
       "type": "item",
@@ -12186,7 +12186,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_orange": {
       "type": "item",
@@ -12197,7 +12197,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_other_minerals_abundant": {
       "type": "item",
@@ -12208,7 +12208,7 @@
         "max": 64
       },
       "unitWorth": 13.9,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_other_minerals_common": {
       "type": "item",
@@ -12219,7 +12219,7 @@
         "max": 64
       },
       "unitWorth": 22.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_other_minerals_precious": {
       "type": "item",
@@ -12230,7 +12230,7 @@
         "max": 64
       },
       "unitWorth": 95.3,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_other_minerals_rare": {
       "type": "item",
@@ -12241,7 +12241,7 @@
         "max": 64
       },
       "unitWorth": 43.1,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_peach": {
       "type": "item",
@@ -12252,7 +12252,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_peanut": {
       "type": "item",
@@ -12263,7 +12263,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_pear": {
       "type": "item",
@@ -12274,7 +12274,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_pecan": {
       "type": "item",
@@ -12285,7 +12285,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_pepper": {
       "type": "item",
@@ -12296,7 +12296,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_persimmon": {
       "type": "item",
@@ -12307,7 +12307,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_phantom_membrane": {
       "type": "item",
@@ -12318,7 +12318,7 @@
         "max": 64
       },
       "unitWorth": 405.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_pineapple": {
       "type": "item",
@@ -12329,7 +12329,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_plum": {
       "type": "item",
@@ -12340,7 +12340,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_podzol": {
       "type": "item",
@@ -12351,7 +12351,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_porkchop": {
       "type": "item",
@@ -12362,7 +12362,7 @@
         "max": 64
       },
       "unitWorth": 85.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_potato": {
       "type": "item",
@@ -12373,7 +12373,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_prismarine": {
       "type": "item",
@@ -12384,7 +12384,7 @@
         "max": 64
       },
       "unitWorth": 69.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_prismarine_shard": {
       "type": "item",
@@ -12395,7 +12395,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_pufferfish": {
       "type": "item",
@@ -12406,7 +12406,7 @@
         "max": 64
       },
       "unitWorth": 85.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_purpur_block": {
       "type": "item",
@@ -12417,7 +12417,7 @@
         "max": 64
       },
       "unitWorth": 435.4,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_quartz": {
       "type": "item",
@@ -12428,7 +12428,7 @@
         "max": 64
       },
       "unitWorth": 14.6,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_rabbit": {
       "type": "item",
@@ -12439,7 +12439,7 @@
         "max": 64
       },
       "unitWorth": 85.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_rabbit_foot": {
       "type": "item",
@@ -12450,7 +12450,7 @@
         "max": 64
       },
       "unitWorth": 245.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_rabbit_hide": {
       "type": "item",
@@ -12461,7 +12461,7 @@
         "max": 64
       },
       "unitWorth": 29.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_radish": {
       "type": "item",
@@ -12472,7 +12472,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_raspberry": {
       "type": "item",
@@ -12483,7 +12483,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_red_sand": {
       "type": "item",
@@ -12494,7 +12494,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_red_sandstone": {
       "type": "item",
@@ -12505,7 +12505,7 @@
         "max": 64
       },
       "unitWorth": 33.5,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_redstone": {
       "type": "item",
@@ -12516,7 +12516,7 @@
         "max": 64
       },
       "unitWorth": 15.7,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_rhubarb": {
       "type": "item",
@@ -12527,7 +12527,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_rice": {
       "type": "item",
@@ -12538,7 +12538,7 @@
         "max": 64
       },
       "unitWorth": 29.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_rooted_dirt": {
       "type": "item",
@@ -12549,7 +12549,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_rotten_flesh": {
       "type": "item",
@@ -12560,7 +12560,7 @@
         "max": 64
       },
       "unitWorth": 13.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_rutabaga": {
       "type": "item",
@@ -12571,7 +12571,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_saguaro": {
       "type": "item",
@@ -12582,7 +12582,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_salmon": {
       "type": "item",
@@ -12593,7 +12593,7 @@
         "max": 64
       },
       "unitWorth": 85.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_sand": {
       "type": "item",
@@ -12604,7 +12604,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_sandstone": {
       "type": "item",
@@ -12615,7 +12615,7 @@
         "max": 64
       },
       "unitWorth": 33.5,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_sapphire": {
       "type": "item",
@@ -12626,7 +12626,7 @@
         "max": 64
       },
       "unitWorth": 45.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_shulker_shell": {
       "type": "item",
@@ -12637,7 +12637,7 @@
         "max": 64
       },
       "unitWorth": 805.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_silver": {
       "type": "item",
@@ -12648,7 +12648,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_slime_ball": {
       "type": "item",
@@ -12659,7 +12659,7 @@
         "max": 64
       },
       "unitWorth": 69.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_snowball": {
       "type": "item",
@@ -12670,7 +12670,7 @@
         "max": 64
       },
       "unitWorth": 35.8,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_soul_sand": {
       "type": "item",
@@ -12681,7 +12681,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_soul_soil": {
       "type": "item",
@@ -12692,7 +12692,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_soybean": {
       "type": "item",
@@ -12703,7 +12703,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_spider_eye": {
       "type": "item",
@@ -12714,7 +12714,7 @@
         "max": 64
       },
       "unitWorth": 45.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_spinach": {
       "type": "item",
@@ -12725,7 +12725,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_spruce_log": {
       "type": "item",
@@ -12736,7 +12736,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_squash": {
       "type": "item",
@@ -12747,7 +12747,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_stone": {
       "type": "item",
@@ -12758,7 +12758,7 @@
         "max": 64
       },
       "unitWorth": 8.2,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_strawberry": {
       "type": "item",
@@ -12769,7 +12769,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_string": {
       "type": "item",
@@ -12780,7 +12780,7 @@
         "max": 64
       },
       "unitWorth": 29.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_sweetpotato": {
       "type": "item",
@@ -12791,7 +12791,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_tea_leaves": {
       "type": "item",
@@ -12802,7 +12802,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_terracotta": {
       "type": "item",
@@ -12813,7 +12813,7 @@
         "max": 64
       },
       "unitWorth": 58.6,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_tin": {
       "type": "item",
@@ -12824,7 +12824,7 @@
         "max": 64
       },
       "unitWorth": 17.8,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_tomatillo": {
       "type": "item",
@@ -12835,7 +12835,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_tomato": {
       "type": "item",
@@ -12846,7 +12846,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_tropical_fish": {
       "type": "item",
@@ -12857,7 +12857,7 @@
         "max": 64
       },
       "unitWorth": 85.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_turmeric": {
       "type": "item",
@@ -12868,7 +12868,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_turnip": {
       "type": "item",
@@ -12879,7 +12879,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_turtle_scute": {
       "type": "item",
@@ -12890,7 +12890,7 @@
         "max": 64
       },
       "unitWorth": 245.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_uranium": {
       "type": "item",
@@ -12901,7 +12901,7 @@
         "max": 64
       },
       "unitWorth": 58.3,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_vanilla": {
       "type": "item",
@@ -12912,7 +12912,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_warped_stem": {
       "type": "item",
@@ -12923,7 +12923,7 @@
         "max": 64
       },
       "unitWorth": 37.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_water_bucket": {
       "type": "item",
@@ -12934,7 +12934,7 @@
         "max": 64
       },
       "unitWorth": 32.5,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_wheat": {
       "type": "item",
@@ -12945,7 +12945,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_white_wool": {
       "type": "item",
@@ -12956,7 +12956,7 @@
         "max": 64
       },
       "unitWorth": 45.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_wither_skeleton_skull": {
       "type": "item",
@@ -12967,7 +12967,7 @@
         "max": 64
       },
       "unitWorth": 1605.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_yam": {
       "type": "item",
@@ -12978,7 +12978,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_zinc": {
       "type": "item",
@@ -12989,7 +12989,7 @@
         "max": 64
       },
       "unitWorth": 17.8,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_alchemical_sulfur_zucchini": {
       "type": "item",
@@ -13000,7 +13000,7 @@
         "max": 64
       },
       "unitWorth": 53.0,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_mercury_crystal": {
       "type": "item",
@@ -13011,7 +13011,7 @@
         "max": 64
       },
       "unitWorth": 49.3,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_mercury_shard": {
       "type": "item",
@@ -13022,7 +13022,7 @@
         "max": 64
       },
       "unitWorth": 6.9,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     },
     "theurgy_obj_theurgy_purified_gold": {
       "type": "item",
@@ -13033,7 +13033,7 @@
         "max": 64
       },
       "unitWorth": 13.3,
-      "weightMult": 0.004566
+      "weightMult": 0.004545
     }
   }
 }
