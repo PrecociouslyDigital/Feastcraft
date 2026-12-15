@@ -34,7 +34,7 @@ class ConversionProperties {
     private static final Path SMITHY_PACK = Path.of("..", "..", "tools", "smithy", "datapack");
 
     private static List<String> disabled() {
-        return values("data/feastcraft_smithy/tags/items/disabled.json", "values");
+        return tagIds("data/feastcraft_smithy/tags/items/disabled.json");
     }
 
     private static Set<String> convertedSources() {
@@ -52,14 +52,14 @@ class ConversionProperties {
         return sources;
     }
 
-    private static List<String> values(String path, String array) {
+    private static List<String> tagIds(String path) {
         Path file = SMITHY_PACK.resolve(path);
         assertTrue(Files.exists(file), path);
         try (Reader reader = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {
-            JsonArray values = JsonParser.parseReader(reader).getAsJsonObject().getAsJsonArray(array);
+            JsonArray values = JsonParser.parseReader(reader).getAsJsonObject().getAsJsonArray("values");
             List<String> read = new ArrayList<>();
             for (JsonElement element : values) {
-                read.add(element.getAsString());
+                read.add(element.getAsJsonObject().get("id").getAsString());
             }
             return read;
         } catch (IOException e) {
