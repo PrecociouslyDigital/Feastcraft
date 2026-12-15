@@ -50,6 +50,16 @@ gold harvest tier. Gold heads are cast from molten gold, like the other metals.
 Part sprites come from `/tconstruct generate part_textures all` in the harness
 — see `breadcrumbs/mods/smithy/`.
 
+## Harvesting with Tinkers tools
+
+Tinkers replants a ripe crop by using up a `tconstruct:seeds` drop, and breaks
+the crop when it has none. Ripe Croptopia crops drop only produce.
+`SeedlessCropHarvest` sets such crops back to age 0 instead, so a scythe
+harvests them.
+
+Immersive Weathering's leaf piles are added to `minecraft:mineable/hoe`, so a
+scythe breaks them across its whole area.
+
 ## Ancient wills
 
 Botania's Gaia wills check for a Botania Terrasteel helmet, but the Terrestrial

@@ -8,6 +8,7 @@ import feastcraft.smithy.convert.JoinConversions;
 import feastcraft.smithy.convert.LootConversions;
 import feastcraft.smithy.convert.TinkersToolIngredient;
 import feastcraft.smithy.convert.TradeConversions;
+import feastcraft.smithy.harvest.SeedlessCropHarvest;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -32,6 +33,7 @@ public final class Smithy {
         MinecraftForge.EVENT_BUS.addListener(InventorySweep::onServerTick);
         MinecraftForge.EVENT_BUS.addListener(TradeConversions::onVillagerTrades);
         MinecraftForge.EVENT_BUS.addListener(TradeConversions::onWandererTrades);
+        MinecraftForge.EVENT_BUS.addListener(SeedlessCropHarvest::onToolHarvest);
     }
 
     public static ResourceLocation id(String path) {

@@ -2,7 +2,7 @@
 # The smithy in play: a zombie's plain gear arrives as Tinkers tools, dungeon loot holds no
 # vanilla tools, a given diamond pickaxe becomes a Tinkers pickaxe with the Diamond modifier, a given
 # golden pickaxe becomes a gold-headed Tinkers pickaxe with vanilla's stats,
-# and an ancient will works on a full Terrestrial plate set.
+# an ancient will works on a full Terrestrial plate set, and a scythe replants ripe Croptopia crops.
 #
 #   scripts/harness up mod=smithy && tools/harness/scenarios/smithy.sh
 source "$(dirname "$0")/lib.sh"
@@ -131,3 +131,22 @@ awk -v a="$with_will" -v b="$without_will" 'BEGIN { exit !(a > b) }' &&
     echo "ok   the will healed the wielder" ||
     { echo "FAIL the will healed the wielder" >&2; exit 1; }
 shot smithy_guthan_will
+
+step "A scythe harvests ripe Croptopia crops"
+run "/kill @e[type=!player]" >/dev/null
+run "/clear @s" >/dev/null
+run "/fill 19 $((y - 1)) 21 21 $((y - 1)) 23 minecraft:farmland" >/dev/null
+run "/fill 19 $y 21 21 $y 23 croptopia:tomato_crop[age=7]" >/dev/null
+run "/give @s tconstruct:scythe{tic_materials:[\"tconstruct:iron\",\"tconstruct:wood\",\"tconstruct:iron\",\"tconstruct:wood\"],tic_upgrades:[{name:\"tconstruct:magnetic\",level:1}]}" >/dev/null
+call select slot="$(hotbar_slot 'tconstruct:scythe')" >/dev/null
+run "/tp @s 20.5 $y 19.5" >/dev/null
+call look x=20.5 y=$((y + 1)) z=22.5 >/dev/null
+call use >/dev/null
+call wait ticks=40 >/dev/null
+for x in 19 20 21; do
+    for z in 21 22 23; do
+        expect_reply "the crop at $x $z is replanted" "/execute if block $x $y $z croptopia:tomato_crop[age=0]" "Test passed"
+    done
+done
+expect_reply "Magnetic pulled tomatoes to the player" '/execute if entity @s[nbt={Inventory:[{id:"croptopia:tomato"}]}]' "Test passed"
+shot smithy_scythe_harvest

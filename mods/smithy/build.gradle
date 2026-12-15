@@ -26,3 +26,8 @@ dependencies {
     compileOnly 'io.github.llamalad7:mixinextras-forge:0.5.5'
     annotationProcessor 'io.github.llamalad7:mixinextras-common:0.5.5'
 }
+// Croptopia, for the harness scenario that harvests seedless crops.
+dependencies {
+    modRuntimeOnly 'curse.maven:croptopia-415438:8066550'
+    modRuntimeOnly 'curse.maven:epherolib-885449:4889101'
+}
