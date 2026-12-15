@@ -5,6 +5,7 @@ import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import net.minecraft.client.KeyboardHandler;
 import net.minecraft.client.Minecraft;
+import net.minecraftforge.fml.util.ObfuscationReflectionHelper;
 import org.lwjgl.glfw.GLFW;
 
 /**
@@ -12,8 +13,9 @@ import org.lwjgl.glfw.GLFW;
  * screens and mods see real typing.
  */
 final class Keyboard {
-    // The harness only runs in dev, where the client has Mojang's names.
-    private static final Method CHAR_TYPED = charTyped();
+    // KeyboardHandler.charTyped. Looked up by SRG name, which works in dev and in the real pack.
+    private static final Method CHAR_TYPED =
+            ObfuscationReflectionHelper.findMethod(KeyboardHandler.class, "m_90889_", long.class, int.class, int.class);
 
     private Keyboard() {
     }
@@ -44,15 +46,5 @@ final class Keyboard {
                 throw new IllegalStateException("typing " + Character.toString(codePoint), e.getCause());
             }
         });
-    }
-
-    private static Method charTyped() {
-        try {
-            Method method = KeyboardHandler.class.getDeclaredMethod("charTyped", long.class, int.class, int.class);
-            method.setAccessible(true);
-            return method;
-        } catch (NoSuchMethodException e) {
-            throw new IllegalStateException(e);
-        }
     }
 }
