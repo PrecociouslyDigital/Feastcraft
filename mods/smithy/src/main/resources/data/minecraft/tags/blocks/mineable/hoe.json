@@ -1,0 +1,6 @@
+{
+  "values": [
+    {"id": "#immersive_weathering:leaf_piles", "required": false},
+    {"id": "biomeswevegone:leaf_pile", "required": false}
+  ]
+}
