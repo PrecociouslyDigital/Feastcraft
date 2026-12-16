@@ -1,0 +1,18 @@
+{
+  "tool": "feastcraft_arsenal:spear",
+  "text": [
+    {
+      "text": "The Spear jabs like a weak sword from further away."
+    },
+    {
+      "text": "Hold right-click to lower it and charge. Damage grows with how fast you and the target close.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "1.1 Attack Speed",
+    "50% Mining Speed",
+    "Charge",
+    "+1.5 Reach"
+  ]
+}

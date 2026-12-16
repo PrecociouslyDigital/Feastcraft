@@ -1,0 +1,19 @@
+{
+  "tool": "feastcraft_arsenal:mace",
+  "text": [
+    {
+      "text": "The Mace is a slow, heavy weapon. Its head can only be cast over a Heavy Core, a rare chest find."
+    },
+    {
+      "text": "Falling onto a target adds damage for each block fallen and throws back everything nearby.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+3 Attack Damage",
+    "0.6 Attack Speed",
+    "200% Durability Multiplier",
+    "50% Mining Speed",
+    "Smash"
+  ]
+}

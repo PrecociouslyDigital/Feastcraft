@@ -54,4 +54,4 @@ Its Smash trait copies vanilla's mace:
 - Living things within 2.5 blocks of the target are thrown back, twice as hard after a fall of more
   than 5 blocks. The wielder's pets and allies are spared.
 
-`art/draw.py` draws the mace and heavy core sprites from pixel maps.
+`art/draw.py` draws the mace and heavy core sprites, and the Mace Head slot icon, from pixel maps.

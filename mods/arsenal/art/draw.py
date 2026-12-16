@@ -9,7 +9,7 @@ import struct
 import zlib
 from pathlib import Path
 
-TEXTURES = Path(__file__).resolve().parent.parent / "src/main/resources/assets/feastcraft_arsenal/textures/item"
+TEXTURES = Path(__file__).resolve().parent.parent / "src/main/resources/assets/feastcraft_arsenal/textures"
 
 # Greys from Tinkers' own sprites, dark to light.
 GREYS = {"1": 0x3F, "2": 0x66, "3": 0x8C, "4": 0xB2, "5": 0xD8, "6": 0xFF}
@@ -74,6 +74,16 @@ def part(head: list[list[tuple[int, int, int, int]]]) -> list[list[tuple[int, in
     return moved
 
 
+def pattern(shape: list[list[tuple[int, int, int, int]]]) -> list[list[tuple[int, int, int, int]]]:
+    """A one-pixel grey outline of the shape, like Tinkers' slot icons."""
+    def solid(x: int, y: int) -> bool:
+        return 0 <= x < 16 and 0 <= y < 16 and shape[y][x][3] > 0
+
+    edge = (0x32, 0x32, 0x32, 255)
+    return [[edge if solid(x, y) and not all(solid(x + dx, y + dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))
+             else (0, 0, 0, 0) for x in range(16)] for y in range(16)]
+
+
 # Dense dark iron around a glowing core.
 HEAVY_CORE = """
 ................
@@ -108,10 +118,11 @@ def heavy_core() -> list[list[tuple[int, int, int, int]]]:
 
 
 SPRITES = {
-    "tool/mace/head.png": grey(MACE_HEAD),
-    "tool/mace/head_broken.png": broken(grey(MACE_HEAD)),
-    "tool/parts/mace_head.png": part(grey(MACE_HEAD)),
-    "heavy_core.png": heavy_core(),
+    "item/tool/mace/head.png": grey(MACE_HEAD),
+    "item/tool/mace/head_broken.png": broken(grey(MACE_HEAD)),
+    "item/tool/parts/mace_head.png": part(grey(MACE_HEAD)),
+    "item/heavy_core.png": heavy_core(),
+    "gui/tinker_pattern/mace_head.png": pattern(part(grey(MACE_HEAD))),
 }
 
 if __name__ == "__main__":
