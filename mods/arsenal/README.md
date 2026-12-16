@@ -23,7 +23,7 @@ Each attribute is a damage multiplier with a base of 1, so a tree node's `multip
 A Tinkers tool from a small blade and two tool handles. It jabs like a weak sword with 1.5 more
 blocks of reach, and its Charge trait copies vanilla's spear charge:
 
-- Hold right-click to lower it. After a short delay, anything in reach takes damage from how fast the
+- Hold right-click to lower it. Unlike drawing a bow, this doesn't slow you down. After a short delay, anything in reach takes damage from how fast the
   two of you are closing: 0.7 per block a second for wood up to 1.2 for netherite, from 4.6 blocks a
   second.
 - The tool's harvest tier picks vanilla's row, so an iron head charges like an iron spear.
