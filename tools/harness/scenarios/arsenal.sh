@@ -63,7 +63,7 @@ between() {
 }
 
 step "Platform"
-for c in "/gamerule doMobSpawning false" "/gamerule doDaylightCycle false" "/time set noon" "/difficulty easy" \
+for c in "/gamerule doMobSpawning false" "/gamerule doMobLoot false" "/gamerule doDaylightCycle false" "/time set noon" "/difficulty easy" \
     "/fill 0 $((y - 1)) 0 40 $((y - 1)) 40 minecraft:stone" "/fill 0 $y 0 40 $((y + 15)) 40 minecraft:air"; do
     run "$c" >/dev/null
 done
