@@ -8,6 +8,7 @@ import java.io.File;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Path;
+import java.util.Arrays;
 import java.util.Comparator;
 import java.util.concurrent.CompletableFuture;
 import java.util.function.Consumer;
@@ -27,7 +28,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.phys.Vec3;
 
 /**
- * What the control API can do. Keyed inputs (use, attack, sneak, select) go through the same key
+ * What the control API can do. Keyed inputs (use, attack, hold, select) go through the same key
  * mappings a real player's keyboard and mouse do, so vanilla handles them as it would a real press.
  */
 final class ClientActions {
@@ -121,9 +122,15 @@ final class ClientActions {
         });
     }
 
-    static CompletableFuture<JsonElement> sneak(Params params) {
+    /** Holds or releases a key mapping, named as in options.txt without {@code key.}. It stays down until released. */
+    static CompletableFuture<JsonElement> hold(Params params) {
+        String name = params.string("key");
         boolean down = params.bool("down");
-        return thenStatus(player -> minecraft().options.keyShift.setDown(down));
+        KeyMapping mapping = Arrays.stream(minecraft().options.keyMappings)
+                .filter(candidate -> candidate.getName().equals("key." + name))
+                .findFirst()
+                .orElseThrow(() -> Refusal.badRequest("no key mapping " + name));
+        return thenStatus(player -> mapping.setDown(down));
     }
 
     static CompletableFuture<JsonElement> select(Params params) {

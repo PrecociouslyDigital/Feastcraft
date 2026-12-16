@@ -51,7 +51,7 @@ or with `{"error": ...}` and one of these statuses:
 - 504: the action timed out.
 
 Any endpoint also takes `timeout`, in seconds; the default is 120. Keyed inputs (`use`, `attack`,
-`sneak`, `select`) go through the client's own key mappings, so vanilla handles them as it would a
+`hold`, `select`) go through the client's own key mappings, so vanilla handles them as it would a
 real press. `key`, `press` and `type` are fed to the keyboard and mouse handlers as GLFW would, so
 screens and mods see real input.
 
@@ -63,7 +63,7 @@ screens and mods see real input.
 | `attack` | | Clicks the attack key. Returns the chat and action-bar lines that come back. |
 | `look` | `yaw`, `pitch` or `x`, `y`, `z` | Turns to that rotation in degrees, or to face that point. Returns the status. |
 | `find` | `block`, `radius` | Returns the nearest blocks of that id, at most 8, within `radius` (64 at most) horizontally, as far as the client has them loaded. |
-| `sneak` | `down` | Holds (`true`) or releases (`false`) the sneak key. Returns the status. |
+| `hold` | `key`, `down` | Holds (`true`) or releases (`false`) a key mapping, named as in `options.txt` without `key.`, such as `forward`, `sprint`, `use` or `sneak`. It stays down until released. Returns the status. |
 | `select` | `slot` | Presses the hotbar key for slot 0–8. Returns the status. |
 | `wait` | `ticks` | Returns the status after that many client ticks. |
 | `click` | `label` | Presses the button with that label on the open screen, such as `Respawn`. Returns the status. |

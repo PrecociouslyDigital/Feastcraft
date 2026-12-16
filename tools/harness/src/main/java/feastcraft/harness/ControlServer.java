@@ -41,7 +41,7 @@ final class ControlServer {
             Map.entry("find", ClientActions::find),
             Map.entry("use", ClientActions::use),
             Map.entry("attack", ClientActions::attack),
-            Map.entry("sneak", ClientActions::sneak),
+            Map.entry("hold", ClientActions::hold),
             Map.entry("select", ClientActions::select),
             Map.entry("wait", ClientActions::waitTicks),
             Map.entry("click", ClientActions::click),

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # The arsenal mod in play: weapon-class damage on a Tinkers sword, the spear's charge (a target
-# running onto it, and riding onto a target), Lunge, the mace's smash, casting a mace head over a
-# heavy core, and heavy cores in loot.
+# running onto it, riding onto a target, and charging at a sprint), Lunge, the mace's smash,
+# casting a mace head over a heavy core, and heavy cores in loot.
 # Ends on the Tinker Station, whose screenshot should show the spear and mace layouts.
 #
 #   scripts/harness up mod=arsenal && tools/harness/scenarios/arsenal.sh
@@ -34,6 +34,27 @@ holding() {
     run "/clear @s" >/dev/null
     run "/give @s $1" >/dev/null
     call select slot=0 >/dev/null
+}
+
+# sprint_speed <use>: blocks covered in one second of sprinting south, with right-click held
+# throughout when <use> is true.
+sprint_speed() {
+    local start end
+    run "/tp @s 20.5 $y 2.5 0 0" >/dev/null
+    call wait ticks=5 >/dev/null
+    call hold key=forward down=true >/dev/null
+    call hold key=sprint down=true >/dev/null
+    call wait ticks=10 >/dev/null
+    if [[ $1 == true ]]; then
+        call hold key=use down=true >/dev/null
+        call wait ticks=5 >/dev/null
+    fi
+    start=$(call status | jq '.pos[2]')
+    end=$(call wait ticks=20 | jq '.pos[2]')
+    for key in use sprint forward; do
+        call hold key=$key down=false >/dev/null
+    done
+    echo "$end - $start" | bc -l
 }
 
 # between <description> <value> <low> <high>
@@ -97,6 +118,16 @@ between "the charge deals about 0.95 x 8" "$(echo "100 - $(zombie_health)" | bc 
 run "/ride @s dismount" >/dev/null
 run "/fill 20 $y 4 20 $y 36 minecraft:air" >/dev/null
 run "/fill 20 $((y - 1)) 4 20 $((y - 1)) 36 minecraft:stone" >/dev/null
+
+step "Spear: charging at a sprint"
+run "/kill @e[type=!player]" >/dev/null
+holding "$iron_spear"
+sprinting=$(sprint_speed false)
+between "a sprint covers about 5.6 blocks a second" "$sprinting" 5 6.5
+between "lowering the spear keeps the sprint's speed" "$(echo "$(sprint_speed true) / $sprinting" | bc -l)" 0.9 1.1
+holding minecraft:bow
+run "/give @s minecraft:arrow 16" >/dev/null
+between "drawing a bow slows the same sprint" "$(echo "$(sprint_speed true) / $sprinting" | bc -l)" 0 0.5
 
 step "Lunge"
 holding 'feastcraft_arsenal:spear{tic_materials:["tconstruct:iron","tconstruct:wood","tconstruct:wood"],tic_upgrades:[{name:"feastcraft_arsenal:lunge",level:3}]}'
