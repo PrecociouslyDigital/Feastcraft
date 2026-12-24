@@ -57,7 +57,7 @@ screens and mods see real input.
 
 | Endpoint | Arguments | Does |
 | --- | --- | --- |
-| `status` | | Reports the open screen (`screen`, and its full class name as `screenClass`) and its buttons, and whether the client is in a world. In a world, it also reports the dimension, position, rotation, game mode, health, the block or entity under the crosshair (with block state), the hotbar (with NBT), and boss bar names and progress. |
+| `status` | | Reports the open screen (`screen`, and its full class name as `screenClass`) and its buttons, and whether the client is in a world. In a world, it also reports the dimension, position, rotation, game mode, health, the block or entity under the crosshair (with block state), the hotbar (with NBT), boss bar names and progress, the frame rate, and the chunks the client has: how many within render distance are `missing`, and the `completeRadius` around the player with none missing. |
 | `command` | `c` | Runs a command as the player. Returns the chat and action-bar lines that come back. |
 | `use` | `hold` | Clicks the use key and returns the chat and action-bar lines that come back. With `hold`, keeps it down for that many ticks, as eating needs, and returns the status. |
 | `attack` | | Clicks the attack key. Returns the chat and action-bar lines that come back. |

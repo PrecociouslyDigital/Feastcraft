@@ -8,6 +8,7 @@ import java.lang.reflect.Field;
 import java.util.ArrayDeque;
 import java.util.Arrays;
 import java.util.Deque;
+import java.util.IntSummaryStatistics;
 import java.util.Map;
 import java.util.UUID;
 import net.minecraft.client.Minecraft;
@@ -18,9 +19,12 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.server.level.ChunkMap;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.chunk.ChunkStatus;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.HitResult;
@@ -98,7 +102,24 @@ final class Observations {
         status.addProperty("selectedSlot", player.getInventory().selected);
         status.add("hotbar", hotbar(player));
         status.add("bossBars", bossBars(minecraft.gui.getBossOverlay()));
+        status.add("chunks", chunks(minecraft, player.chunkPosition()));
+        status.addProperty("fps", minecraft.getFps());
         return status;
+    }
+
+    private static JsonObject chunks(Minecraft minecraft, ChunkPos center) {
+        int renderDistance = minecraft.options.getEffectiveRenderDistance();
+        IntSummaryStatistics missing = ChunkPos.rangeClosed(center, renderDistance)
+                .filter(chunk -> ChunkMap.isChunkInRange(chunk.x, chunk.z, center.x, center.z, renderDistance))
+                // ClientLevel.hasChunk is always true.
+                .filter(chunk -> minecraft.level.getChunkSource().getChunk(chunk.x, chunk.z, ChunkStatus.FULL, false) == null)
+                .mapToInt(center::getChessboardDistance)
+                .summaryStatistics();
+        JsonObject json = new JsonObject();
+        json.addProperty("renderDistance", renderDistance);
+        json.addProperty("missing", missing.getCount());
+        json.addProperty("completeRadius", missing.getCount() == 0 ? renderDistance : missing.getMin() - 1);
+        return json;
     }
 
     private static JsonArray buttons(Screen screen) {
