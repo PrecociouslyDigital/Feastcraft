@@ -27,12 +27,11 @@ final class EnglishLang extends LanguageProvider {
         add("feastcraft_expeditions.hearth.disabled", "The hearth rests. (Ember charcoal is disabled in the config.)");
 
         add("feastcraft_expeditions.gate.not_in_base", "The gate only opens from the base.");
-        add("feastcraft_expeditions.gate.countdown", "The gate opens in %s — get into the gate zone to leave with the party.");
-        add("feastcraft_expeditions.deploy.searching", "Plotting a drop point... %s s");
-        add("feastcraft_expeditions.deploy.loading", "Opening the way... %s s");
+        add("feastcraft_expeditions.gate.countdown", "The gate opens in %s. Whoever is in range then will leave.");
+        add("feastcraft_expeditions.deploy.countdown", "Leaving in %s");
+        add("feastcraft_expeditions.deploy.loading", "Opening the way...");
+        add("feastcraft_expeditions.deploy.nobody", "The gate closed, because nobody in range could leave. Creative and spectator players stay behind.");
         add("feastcraft_expeditions.deploy.busy", "A deployment is already underway.");
-        add("feastcraft_expeditions.deploy.nobody", "The gate closed, because nobody in the gate zone could deploy. Creative and spectator players stay behind.");
-        add("feastcraft_expeditions.deploy.failed", "No safe drop point was found. Try the gate again.");
 
         add("feastcraft_expeditions.exfil.called", "Extraction called. Be in the zone when the countdown ends.");
         add("feastcraft_expeditions.exfil.not_raiding", "Only a raider can call extraction.");
@@ -45,7 +44,7 @@ final class EnglishLang extends LanguageProvider {
         add("commands.feastcraft_expeditions.beacon.nearest", "Nearest unspent exfil beacon: around %s, %s (%s blocks)");
         add("commands.feastcraft_expeditions.beacon.none", "No unspent exfil beacon within range");
         add("commands.feastcraft_expeditions.deploy", "Deploying %s");
-        add("commands.feastcraft_expeditions.deploy.busy", "%s is already deploying or on a raid");
+        add("commands.feastcraft_expeditions.deploy.busy", "%s isn't in the base, or a deployment is already underway");
         add("commands.feastcraft_expeditions.recall", "Recalled %s to the base");
         add("commands.feastcraft_expeditions.raid.info", "%s is raiding: dropped at %s, %s seconds ago");
         add("commands.feastcraft_expeditions.raid.none", "%s is at the base");

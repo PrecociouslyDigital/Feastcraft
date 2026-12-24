@@ -2,6 +2,9 @@ package feastcraft.expeditions.exfil;
 
 import feastcraft.expeditions.Expeditions;
 import feastcraft.expeditions.TickTime;
+import feastcraft.expeditions.base.BaseDimension;
+import feastcraft.expeditions.expedition.Expedition;
+import feastcraft.expeditions.expedition.Passengers;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -80,7 +83,7 @@ public final class ActiveExfils extends SavedData {
             List<Entity> passengers = List.of();
             boolean vetoed = false;
             if (exfil.countdown().isDue()) {
-                passengers = Departure.passengersAt(level, exfil.beacon());
+                passengers = Passengers.inRange(level, exfil.beacon());
                 vetoed = MinecraftForge.EVENT_BUS.post(new ExfilEvent.Depart(level, exfil.beacon(), passengers));
             }
 
@@ -89,7 +92,7 @@ public final class ActiveExfils extends SavedData {
             if (next instanceof ExfilCountdown.Departed) {
                 active.remove(key);
                 removeBossBar(key);
-                Departure.sendHome(passengers);
+                Passengers.send(passengers, Expedition::extract, BaseDimension::arrive);
                 MinecraftForge.EVENT_BUS.post(new ExfilEvent.Departed(level, exfil.beacon(), passengers));
             } else {
                 Active updated = new Active(exfil.beacon(), exfil.duration(), next);

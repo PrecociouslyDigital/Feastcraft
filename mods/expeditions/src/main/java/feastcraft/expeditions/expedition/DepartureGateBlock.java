@@ -1,5 +1,6 @@
 package feastcraft.expeditions.expedition;
 
+import feastcraft.expeditions.ExpeditionsConfig;
 import feastcraft.expeditions.base.BaseDimension;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
@@ -15,7 +16,7 @@ import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.phys.BlockHitResult;
 
-/** Right-click to deploy to a random point in the overworld. Deploying never needs fuel. */
+/** Right-click to start the countdown to a random point in the overworld. Deploying never needs fuel. */
 public final class DepartureGateBlock extends Block {
     public DepartureGateBlock() {
         super(Properties.of()
@@ -35,7 +36,7 @@ public final class DepartureGateBlock extends Block {
         }
         if (!BaseDimension.isBase(level)) {
             serverPlayer.displayClientMessage(Component.translatable("feastcraft_expeditions.gate.not_in_base"), true);
-        } else if (!Deployment.start(serverPlayer, pos)) {
+        } else if (!Deployment.start(serverPlayer.serverLevel(), pos, ExpeditionsConfig.CO_DEPLOY_COUNTDOWN_TICKS.get())) {
             serverPlayer.displayClientMessage(Component.translatable("feastcraft_expeditions.deploy.busy"), true);
         }
         return InteractionResult.CONSUME;

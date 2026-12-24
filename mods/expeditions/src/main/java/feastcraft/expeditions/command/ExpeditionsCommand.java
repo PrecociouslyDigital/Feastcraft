@@ -6,6 +6,7 @@ import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import feastcraft.expeditions.Expeditions;
+import feastcraft.expeditions.ExpeditionsConfig;
 import feastcraft.expeditions.TickTime;
 import feastcraft.expeditions.base.BaseDimension;
 import feastcraft.expeditions.base.HearthBlockEntity;
@@ -64,8 +65,9 @@ public final class ExpeditionsCommand {
     }
 
     private static int deploy(CommandContext<CommandSourceStack> context, ServerPlayer player) {
-        // The command target is the initiator; the gather zone is wherever they stand.
-        if (!Deployment.start(player, player.blockPosition())) {
+        // The target stands in for the gate, so whoever is near them when the countdown ends goes.
+        if (!BaseDimension.isBase(player.level()) || !Deployment.start(
+                player.serverLevel(), player.blockPosition(), ExpeditionsConfig.CO_DEPLOY_COUNTDOWN_TICKS.get())) {
             context.getSource().sendFailure(Component.translatable("commands.feastcraft_expeditions.deploy.busy", player.getDisplayName()));
             return 0;
         }
