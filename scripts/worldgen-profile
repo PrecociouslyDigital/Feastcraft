@@ -1,0 +1,60 @@
+#!/usr/bin/env bash
+# Generates sample regions on a copy of a prepared server and records what the time went on.
+# See tools/worldgen_profile/README.md.
+#
+#   worldgen-profile [server=build/modpack/server] [seed=feastcraft] [out=build/worldgen-profile]
+#
+# Results are written after each region, so a run can be stopped early.
+# Needs a Java 17 JAVA_HOME, and async-profiler's asprof on the PATH or named by ASPROF.
+set -euo pipefail
+
+repo=$(cd "$(dirname "$0")/.." && pwd)
+server=$repo/build/modpack/server
+seed=feastcraft
+out=$repo/build/worldgen-profile
+
+die() {
+    echo "worldgen-profile: $*" >&2
+    exit 1
+}
+
+for pair in "$@"; do
+    case $pair in
+        server=*) server=${pair#server=} ;;
+        seed=*) seed=${pair#seed=} ;;
+        out=*) out=${pair#out=} ;;
+        *) die "unknown argument $pair" ;;
+    esac
+done
+[[ -f $server/run.sh ]] || die "no server at $server; run: scripts/modpack server"
+asprof=${ASPROF:-$(command -v asprof)} || die "async-profiler's asprof is not on the PATH"
+java=${JAVA_HOME:?set JAVA_HOME to a Java 17 JDK}/bin/java
+
+"$repo/gradlew" -p "$repo" -q :tools:worldgen_profile:assemble
+
+rm -rf "$out"
+mkdir -p "$out"
+out=$(cd "$out" && pwd)
+run=$out/server
+rsync -a --exclude /world --exclude /logs --exclude /crash-reports --exclude /console.log "$server/" "$run/"
+cp "$repo"/tools/worldgen_profile/build/libs/*.jar "$run/mods/"
+sed -i.bak -e "s/^level-seed=.*/level-seed=$seed/" -e 's/^server-port=.*/server-port=25599/' "$run/server.properties"
+
+forge_args=$(ls "$run"/libraries/net/minecraftforge/forge/*/unix_args.txt)
+cd "$run"
+# The heap and collector settings of the ATLauncher instance.
+"$java" -Xmx8G -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 \
+    -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M \
+    -XX:+UnlockDiagnosticVMOptions -XX:+DebugNonSafepoints \
+    "-Xlog:gc:file=$out/gc.log:uptime" \
+    "-Dfeastcraft.worldgenprofile.out=$out" "-Dfeastcraft.worldgenprofile.asprof=$asprof" \
+    "@$forge_args" nogui >"$out/console.log" 2>&1 </dev/null &
+java_pid=$!
+trap 'kill "$java_pid" 2>/dev/null || true' EXIT
+# A server that can't load its datapacks logs this and then never exits.
+while kill -0 "$java_pid" 2>/dev/null; do
+    ! grep -q "Failed to load datapacks" "$out/console.log" || die "the server's datapacks did not load; see $out/console.log"
+    sleep 5
+done
+[[ -f $out/timings.tsv ]] || die "the server stopped before finishing; see $out/console.log"
+column -t -s $'\t' <(cut -f1-6 "$out/regions.tsv")
