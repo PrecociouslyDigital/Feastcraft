@@ -38,7 +38,7 @@ out=$(cd "$out" && pwd)
 run=$out/server
 rsync -a --exclude /world --exclude /logs --exclude /crash-reports --exclude /console.log "$server/" "$run/"
 cp "$repo"/tools/worldgen_profile/build/libs/*.jar "$run/mods/"
-sed -i.bak -e "s/^level-seed=.*/level-seed=$seed/" -e 's/^server-port=.*/server-port=25599/' "$run/server.properties"
+sed -i.bak -e "s/^level-seed=.*/level-seed=$seed/" -e 's/^server-port=.*/server-port=0/' "$run/server.properties"
 
 forge_args=$(ls "$run"/libraries/net/minecraftforge/forge/*/unix_args.txt)
 cd "$run"
@@ -51,9 +51,9 @@ cd "$run"
     "@$forge_args" nogui >"$out/console.log" 2>&1 </dev/null &
 java_pid=$!
 trap 'kill "$java_pid" 2>/dev/null || true' EXIT
-# A server that can't load its datapacks logs this and then never exits.
+# A server that fails to start may never exit.
 while kill -0 "$java_pid" 2>/dev/null; do
-    ! grep -q "Failed to load datapacks" "$out/console.log" || die "the server's datapacks did not load; see $out/console.log"
+    ! grep -qE "Failed to load datapacks|Failed to initialize server" "$out/console.log" || die "the server did not start; see $out/console.log"
     sleep 5
 done
 [[ -f $out/timings.tsv ]] || die "the server stopped before finishing; see $out/console.log"

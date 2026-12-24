@@ -25,6 +25,7 @@ import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraftforge.event.TickEvent;
+import net.minecraftforge.event.level.LevelEvent;
 import net.minecraftforge.event.server.ServerAboutToStartEvent;
 import net.minecraftforge.event.server.ServerStartedEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -55,6 +56,14 @@ final class ProfileRun {
     @SubscribeEvent
     void onAboutToStart(ServerAboutToStartEvent event) {
         begin("spawn");
+    }
+
+    @SubscribeEvent
+    void onLevelLoad(LevelEvent.Load event) {
+        if (event.getLevel() instanceof ServerLevel level && level.dimension() == Level.OVERWORLD) {
+            FormulaCount.write(directory.resolve("formula.tsv"), level);
+            TerrainSample.write(directory.resolve("terrain.tsv"), level);
+        }
     }
 
     @SubscribeEvent
@@ -133,6 +142,7 @@ final class ProfileRun {
         } catch (IOException e) {
             throw new UncheckedIOException(e);
         }
+        PlacedStarts.write(directory.resolve("starts.tsv"), server.registryAccess());
         Report.writeTimings(directory.resolve("timings.tsv"), server.registryAccess());
     }
 

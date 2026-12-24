@@ -1,5 +1,6 @@
 package feastcraft.worldgenprofile.mixin;
 
+import feastcraft.worldgenprofile.PlacedStarts;
 import feastcraft.worldgenprofile.Timings;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.levelgen.structure.StructureStart;
@@ -17,6 +18,10 @@ public abstract class StructureMixin {
 
     @Inject(method = "generate", at = @At("RETURN"))
     private void worldgenprofile$exit(CallbackInfoReturnable<StructureStart> cir) {
-        Timings.exit(cir.getReturnValue().isValid());
+        StructureStart start = cir.getReturnValue();
+        Timings.exit(start.isValid());
+        if (start.isValid()) {
+            PlacedStarts.add(start);
+        }
     }
 }
