@@ -61,12 +61,17 @@ shot() {
     echo "shot $(call screenshot name="$name" "$@" | jq -r .path)"
 }
 
-# respawn: on the death screen, waits for Respawn to enable, presses it, and waits to be back.
-respawn() {
-    local tries=0
-    until call click label=Respawn >/dev/null 2>&1; do
-        ((++tries < 20)) || expect "the Respawn button enables" false "$(call status)"
+# click_when_ready <label>: presses a button, waiting for it to appear and enable.
+click_when_ready() {
+    local label=$1 tries=0
+    until call click label="$label" >/dev/null 2>&1; do
+        ((++tries < 40)) || expect "the $label button enables" false "$(call status)"
         call wait ticks=5 >/dev/null
     done
+}
+
+# respawn: on the death screen, waits for Respawn to enable, presses it, and waits to be back.
+respawn() {
+    click_when_ready Respawn
     wait_until "the player respawns" '.screen == null and .alive' 200
 }
