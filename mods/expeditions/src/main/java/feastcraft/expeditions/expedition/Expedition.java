@@ -53,7 +53,7 @@ public final class Expedition {
         BaseDimension.arrive(player);
     }
 
-    /** Ends the raid where the player stands; used when they die. */
+    /** Ends the raid without moving the player. */
     public static void end(ServerPlayer player) {
         RaidLedger.get(player.server).end(player.getUUID());
     }

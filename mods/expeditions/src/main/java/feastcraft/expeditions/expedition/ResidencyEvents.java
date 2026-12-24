@@ -29,13 +29,17 @@ public final class ResidencyEvents {
         }
     }
 
+    // Creative and spectator players may teleport to the base in the middle of a raid.
+    @SubscribeEvent
+    static void onChangedDimension(PlayerEvent.PlayerChangedDimensionEvent event) {
+        reconcile((ServerPlayer) event.getEntity());
+    }
+
     @SubscribeEvent
     static void onLoggedIn(PlayerEvent.PlayerLoggedInEvent event) {
         ServerPlayer player = (ServerPlayer) event.getEntity();
         player.setRespawnPosition(BaseDimension.BASE, BaseDimension.SPAWN, 0, true, false);
-        if (Expedition.isBound(player)) {
-            reconcile(player);
-        }
+        reconcile(player);
     }
 
     @SubscribeEvent
@@ -46,16 +50,14 @@ public final class ResidencyEvents {
             Expedition.end(player);
         }
         BaseDimension.ensureFloor(BaseDimension.level(player.server));
-        if (Expedition.isBound(player)) {
-            reconcile(player);
-        }
+        reconcile(player);
     }
 
     @SubscribeEvent
     static void onGameModeChange(PlayerEvent.PlayerChangeGameModeEvent event) {
         // The new mode is applied after this event, so the player is not yet bound while being moved.
         if (event.getNewGameMode().isSurvival() && event.getEntity() instanceof ServerPlayer player) {
-            reconcile(player);
+            reconcile(player, true);
         }
     }
 
@@ -76,10 +78,15 @@ public final class ResidencyEvents {
     }
 
     private static void reconcile(ServerPlayer player) {
-        switch (Residency.reconcile(Expedition.hasRaid(player), BaseDimension.isBase(player.level()))) {
+        reconcile(player, Expedition.isBound(player));
+    }
+
+    private static void reconcile(ServerPlayer player, boolean bound) {
+        switch (Residency.reconcile(bound, Expedition.hasRaid(player), BaseDimension.isBase(player.level()))) {
             case NONE -> { }
             case SEND_HOME -> BaseDimension.arrive(player);
             case SEND_TO_DROP -> Expedition.resume(player);
+            case END_RAID -> Expedition.end(player);
         }
     }
 }

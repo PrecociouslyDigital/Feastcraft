@@ -152,3 +152,21 @@ shot portal
 run "/execute in minecraft:overworld run tp @s 0 100 0" >/dev/null
 call wait ticks=20 >/dev/null
 expect "a survival player can't teleport out of the base" ".dimension == \"$base\"" "$(call status)"
+
+step "Leaving a raid in creative"
+run "/expeditions deploy" >/dev/null
+wait_until "a deployment lands" '.dimension == "minecraft:overworld" and .screen == null' 1200
+run "/gamemode creative" >/dev/null
+run "/execute in $base run tp @s 0 65 0" >/dev/null
+wait_until "a creative player teleports to the base" ".dimension == \"$base\" and .screen == null" 200
+expect_reply "which ends the raid" "/expeditions raid info" "is at the base"
+
+step "An empty deployment"
+before=$(call chat | jq .next)
+run "/expeditions deploy" >/dev/null
+call wait ticks=700 >/dev/null
+expect "a creative player isn't taken, and is told why" 'any(.lines[]; .text | startswith("The gate closed"))' "$(call chat since="$before")"
+run "/gamemode survival" >/dev/null
+expect "back in survival, the player stays in the base" ".dimension == \"$base\"" "$(call status)"
+run "/expeditions deploy" >/dev/null
+wait_until "and can deploy again" '.dimension == "minecraft:overworld" and .screen == null' 1200

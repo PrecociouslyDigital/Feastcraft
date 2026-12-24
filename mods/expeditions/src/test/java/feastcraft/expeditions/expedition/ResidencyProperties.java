@@ -1,6 +1,6 @@
 package feastcraft.expeditions.expedition;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 
 import java.util.List;
 import net.jqwik.api.Arbitraries;
@@ -14,7 +14,7 @@ import net.jqwik.api.constraints.Size;
 
 /**
  * A model of how ResidencyEvents and Expedition apply the residency rules. From any legal state,
- * every sequence of lifecycle steps and stray teleports keeps "in base iff no raid".
+ * every sequence of lifecycle steps, stray teleports and game mode changes keeps the invariant.
  */
 class ResidencyProperties {
     enum Place { BASE, OVERWORLD, NETHER, END }
@@ -25,7 +25,7 @@ class ResidencyProperties {
 
     record Deploy() implements Step {
         public void applyTo(Player player) {
-            if (player.place == Place.BASE && !player.hasRaid) {
+            if (player.bound && player.place == Place.BASE && !player.hasRaid) {
                 player.hasRaid = true;
                 player.travel(Place.OVERWORLD);
             }
@@ -72,7 +72,18 @@ class ResidencyProperties {
         }
     }
 
+    record SwitchMode(boolean toBound) implements Step {
+        public void applyTo(Player player) {
+            // As in the game, the move happens before the new mode is applied.
+            if (toBound) {
+                player.reconcile(true);
+            }
+            player.bound = toBound;
+        }
+    }
+
     static final class Player {
+        boolean bound = true;
         boolean hasRaid;
         Place place;
 
@@ -82,16 +93,22 @@ class ResidencyProperties {
         }
 
         void travel(Place to) {
-            if (Residency.mayTravel(hasRaid, place == Place.BASE, to == Place.BASE)) {
+            if (place != to && (!bound || Residency.mayTravel(hasRaid, place == Place.BASE, to == Place.BASE))) {
                 place = to;
+                reconcile();
             }
         }
 
         void reconcile() {
-            switch (Residency.reconcile(hasRaid, place == Place.BASE)) {
+            reconcile(bound);
+        }
+
+        void reconcile(boolean asBound) {
+            switch (Residency.reconcile(asBound, hasRaid, place == Place.BASE)) {
                 case NONE -> { }
                 case SEND_HOME -> travel(Place.BASE);
                 case SEND_TO_DROP -> travel(Place.OVERWORLD);
+                case END_RAID -> hasRaid = false;
             }
         }
     }
@@ -112,14 +129,17 @@ class ResidencyProperties {
                 Arbitraries.of(true, false).map(Die::new),
                 Arbitraries.of(true, false).map(EndExit::new),
                 Arbitraries.of(Place.class).map(Teleport::new),
+                Arbitraries.of(true, false).map(SwitchMode::new),
                 Arbitraries.just(new Login()));
     }
 
     @Property
-    void inBaseIffNoRaid(@ForAll("legalStart") Player player, @ForAll @Size(max = 40) List<@From("step") Step> steps) {
+    void nobodyRaidsFromTheBaseAndBoundPlayersOutsideItRaid(@ForAll("legalStart") Player player, @ForAll @Size(max = 40) List<@From("step") Step> steps) {
         for (Step step : steps) {
             step.applyTo(player);
-            assertEquals(!player.hasRaid, player.place == Place.BASE, () -> "after " + step);
+            boolean inBase = player.place == Place.BASE;
+            assertFalse(inBase && player.hasRaid, () -> "in the base with a raid after " + step);
+            assertFalse(player.bound && !inBase && !player.hasRaid, () -> "bound and outside without a raid after " + step);
         }
     }
 }

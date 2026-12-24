@@ -129,6 +129,10 @@ public final class Deployment {
         if (raiders == null) {
             gather(server);
             LOGGER.info("Deployment for {} gathered {} players and {} mounts", initiatorId, raiders.size(), mounts.size());
+            if (raiders.isEmpty()) {
+                initiator.displayClientMessage(Component.translatable("feastcraft_expeditions.deploy.nobody"), false);
+                return true;
+            }
             return false;
         }
 

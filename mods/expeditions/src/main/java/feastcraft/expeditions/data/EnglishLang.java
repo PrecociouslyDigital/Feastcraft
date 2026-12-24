@@ -31,6 +31,7 @@ final class EnglishLang extends LanguageProvider {
         add("feastcraft_expeditions.deploy.searching", "Plotting a drop point... %s s");
         add("feastcraft_expeditions.deploy.loading", "Opening the way... %s s");
         add("feastcraft_expeditions.deploy.busy", "A deployment is already underway.");
+        add("feastcraft_expeditions.deploy.nobody", "The gate closed, because nobody in the gate zone could deploy. Creative and spectator players stay behind.");
         add("feastcraft_expeditions.deploy.failed", "No safe drop point was found. Try the gate again.");
 
         add("feastcraft_expeditions.exfil.called", "Extraction called. Be in the zone when the countdown ends.");
