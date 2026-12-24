@@ -14,8 +14,6 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.chunk.ChunkAccess;
-import net.minecraft.world.level.chunk.ChunkStatus;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.levelgen.structure.StructureCheckResult;
 import net.minecraft.world.level.levelgen.structure.StructureSet;
@@ -127,7 +125,7 @@ public final class ExfilBeacons {
                 BlockPos at = chunk.getMiddleBlockPosition(origin.getY());
                 if (spent.contains(chunk.toLong())
                         || horizontalDistance(origin, at) > maxDistance
-                        || !hasStarted(level, structure.get().value(), chunk)) {
+                        || !hasBeacon(level, structure.get().value(), chunk)) {
                     continue;
                 }
                 if (nearest.isEmpty() || byDistance.compare(at, nearest.get()) < 0) {
@@ -141,14 +139,12 @@ public final class ExfilBeacons {
         return nearest;
     }
 
-    private static boolean hasStarted(ServerLevel level, Structure structure, ChunkPos chunk) {
-        StructureCheckResult check = level.structureManager().checkStructurePresence(chunk, structure, false);
-        if (check != StructureCheckResult.CHUNK_LOAD_NEEDED) {
-            return check == StructureCheckResult.START_PRESENT;
-        }
-        ChunkAccess access = level.getChunk(chunk.x, chunk.z, ChunkStatus.STRUCTURE_STARTS);
-        StructureStart start = level.structureManager().getStartForStructure(SectionPos.bottomOf(access), structure, access);
-        return start != null && start.isValid();
+    /**
+     * Whether this chunk has a beacon, or will once generated. Doesn't load the chunk, because generating it
+     * would only rerun the same placement check.
+     */
+    private static boolean hasBeacon(ServerLevel level, Structure structure, ChunkPos chunk) {
+        return level.structureManager().checkStructurePresence(chunk, structure, false) != StructureCheckResult.START_NOT_PRESENT;
     }
 
     public static double horizontalDistance(BlockPos a, BlockPos b) {
