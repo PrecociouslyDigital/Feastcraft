@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "feastcraft.worldgentweaks.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "feastcraft_worldgen_tweaks.refmap.json",
+  "mixins": [
+    "ModdedBiomeSlicesManagerMixin",
+    "StructureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

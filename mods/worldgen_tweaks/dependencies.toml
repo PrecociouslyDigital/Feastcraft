@@ -1,0 +1,14 @@
+# Load after Biomes O' Plenty, so our nether fossil tag can remove the biome it adds.
+[[dependencies.feastcraft_worldgen_tweaks]]
+    modId="biomesoplenty"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.feastcraft_worldgen_tweaks]]
+    modId="blueprint"
+    mandatory=true
+    versionRange="[7.1,)"
+    ordering="AFTER"
+    side="BOTH"
