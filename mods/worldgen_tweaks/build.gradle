@@ -4,4 +4,5 @@ plugins {
 
 dependencies {
     modCompileOnly 'maven.modrinth:blueprint:ZQKDh6gd'
+    modCompileOnly 'curse.maven:the-twilight-forest-227639:5468648'
 }

@@ -5,6 +5,7 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "feastcraft_worldgen_tweaks.refmap.json",
   "mixins": [
+    "LazyAreaContextMixin",
     "ModdedBiomeSlicesManagerMixin",
     "StructureMixin"
   ],

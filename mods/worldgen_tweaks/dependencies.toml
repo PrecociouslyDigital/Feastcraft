@@ -12,3 +12,10 @@
     versionRange="[7.1,)"
     ordering="AFTER"
     side="BOTH"
+
+[[dependencies.feastcraft_worldgen_tweaks]]
+    modId="twilightforest"
+    mandatory=true
+    versionRange="[4.3,)"
+    ordering="AFTER"
+    side="BOTH"
