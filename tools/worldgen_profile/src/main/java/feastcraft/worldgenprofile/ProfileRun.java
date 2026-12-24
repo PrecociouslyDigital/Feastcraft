@@ -62,6 +62,7 @@ final class ProfileRun {
     void onLevelLoad(LevelEvent.Load event) {
         if (event.getLevel() instanceof ServerLevel level && level.dimension() == Level.OVERWORLD) {
             FormulaCount.write(directory.resolve("formula.tsv"), level);
+            BiomeMap.write(directory.resolve("biome-map.tsv"), level);
             TerrainSample.write(directory.resolve("terrain.tsv"), level);
         }
     }

@@ -22,6 +22,7 @@ compared.
 - `<region>.collapsed` has async-profiler's CPU stacks, which any flame graph viewer opens.
 - `starts.tsv` has every structure the generator decided to place, and `terrain.tsv` the heights and
   blocks it predicts at random columns. Compare them between two runs to see what a change altered.
+- `biome-map.tsv` is a grid of the surface biomes around the origin, one every 32 blocks for 16 km.
 - `formula.tsv` counts the pieces of the Overworld's terrain formula by type: how many the game visits
   to copy it once, how many are distinct, and how many of those have a cache marker inside them.
 - `gc.log` and `console.log` are the server's own.
