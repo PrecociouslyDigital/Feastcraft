@@ -22,6 +22,6 @@ public abstract class ShipwreckStructureMixin {
             target = "Lnet/minecraft/world/level/biome/BiomeSource;getBiomesWithin(IIIILnet/minecraft/world/level/biome/Climate$Sampler;)Ljava/util/Set;"))
     private Set<Holder<Biome>> worldgentweaks$skipChasmSearch(BiomeSource biomes, int x, int y, int z, int radius, Climate.Sampler sampler,
             Structure.GenerationContext context, CallbackInfoReturnable<Optional<Structure.GenerationStub>> cir) {
-        return AbyssalChasmSearch.biomesWithin(biomes, x, y, z, radius, sampler);
+        return AbyssalChasmSearch.biomesWithin(biomes, x, y, z, radius, sampler, context.seed());
     }
 }
