@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""Lists world generation code that keeps per-placement state in fields, where two threads can overwrite it.
+
+  shared-state <mods folder> <Minecraft srg jar>
+
+See tools/shared_state/README.md.
+"""
+import io
+import multiprocessing
+import re
+import sys
+import zipfile
+from collections import defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools/shared_state"))
+from classfile import (ARRAY_STORES, FINAL, GETFIELD, GETSTATIC, INVOKEDYNAMIC, INVOKES, PUTFIELD, PUTSTATIC, STATIC,
+                       parse)
+
+LEVELGEN = "net/minecraft/world/level/levelgen/"
+PIECE = "structure piece"
+# Every generation thread shares the objects of these types. Structure pieces are the exception:
+# only their static fields are shared.
+KINDS = {
+    LEVELGEN + "feature/Feature": "feature",
+    LEVELGEN + "feature/treedecorators/TreeDecorator": "tree decorator",
+    LEVELGEN + "feature/trunkplacers/TrunkPlacer": "trunk placer",
+    LEVELGEN + "feature/foliageplacers/FoliagePlacer": "foliage placer",
+    LEVELGEN + "feature/rootplacers/RootPlacer": "root placer",
+    LEVELGEN + "feature/featuresize/FeatureSize": "feature size",
+    LEVELGEN + "feature/stateproviders/BlockStateProvider": "state provider",
+    LEVELGEN + "placement/PlacementModifier": "placement modifier",
+    LEVELGEN + "blockpredicates/BlockPredicate": "block predicate",
+    LEVELGEN + "carver/WorldCarver": "carver",
+    LEVELGEN + "structure/Structure": "structure",
+    LEVELGEN + "structure/placement/StructurePlacement": "structure placement",
+    LEVELGEN + "structure/pools/StructurePoolElement": "pool element",
+    LEVELGEN + "structure/StructurePiece": PIECE,
+    LEVELGEN + "structure/templatesystem/StructureProcessor": "structure processor",
+    LEVELGEN + "DensityFunction": "density function",
+    LEVELGEN + "SurfaceRules$RuleSource": "surface rule",
+    LEVELGEN + "SurfaceRules$ConditionSource": "surface condition",
+    "net/minecraft/world/level/chunk/ChunkGenerator": "chunk generator",
+    "net/minecraft/world/level/biome/BiomeSource": "biome source",
+}
+MUTABLE = re.compile(r"\[|MutableBlockPos;|(List|Set|Map|Deque|Queue|Stack|Vector|Collection|Table|Random|RandomSource"
+                     r"|BitSet|StringBuilder|Cache);$")
+THREAD_SAFE = re.compile(r"Concurrent|CopyOnWrite|Synchronized")
+MUTATOR = re.compile(r"^(add|put|set|remove|clear|push|pop|poll|offer|compute|merge|retain|enqueue|dequeue|next"
+                     r"|m_122178_|m_122190_|m_122154_|m_122159_|m_122169_|m_122173_|m_188503_|m_188501_|m_188500_)")
+CONSTRUCTORS = {"<init>", "<clinit>"}
+CALL_DEPTH = 6
+
+
+def read_jar(source, label, classes):
+    with zipfile.ZipFile(source) as jar:
+        for entry in jar.namelist():
+            if entry.endswith(".jar"):
+                read_jar(io.BytesIO(jar.read(entry)), f"{label} > {Path(entry).name}", classes)
+            elif entry.endswith(".class") and not entry.startswith("META-INF/versions"):
+                parsed = parse(jar.read(entry))
+                classes[parsed.name] = (label, parsed)
+
+
+def classes_in(path):
+    classes = {}
+    read_jar(path, path.name, classes)
+    return classes
+
+
+class Pack:
+    def __init__(self, classes, minecraft):
+        self.classes = classes
+        self.minecraft = minecraft
+
+    def ancestors(self, name):
+        seen, todo = [], [name]
+        while todo:
+            current = todo.pop(0)
+            if current in seen:
+                continue
+            seen.append(current)
+            if current in self.classes:
+                parsed = self.classes[current][1]
+                todo += [parsed.parent, *parsed.interfaces]
+        return seen
+
+    def kind(self, name):
+        return next((KINDS[ancestor] for ancestor in self.ancestors(name) if ancestor in KINDS), None)
+
+    def find(self, owner, member, table):
+        """The class that declares a field or method, and its declaration."""
+        for ancestor in self.ancestors(owner):
+            if ancestor in self.classes:
+                found = getattr(self.classes[ancestor][1], table).get(member)
+                if found:
+                    return ancestor, found
+        return None, None
+
+    def field_uses(self, name, method):
+        """Yields (owner, field, how) for each field the method changes or may change."""
+        parsed = self.classes[name][1]
+        loaded, mutators, stores = [], False, False
+        for op, member in parsed.instructions(method):
+            if op in (PUTFIELD, PUTSTATIC):
+                yield member[0], member[1], "written"
+            elif op in (GETFIELD, GETSTATIC) and MUTABLE.search(member[2]) and not THREAD_SAFE.search(member[2]):
+                loaded.append(member)
+            elif op in INVOKES and MUTATOR.match(member[1]):
+                mutators = True
+            elif op in ARRAY_STORES:
+                stores = True
+        for owner, field, descriptor in loaded:
+            if stores if descriptor.startswith("[") else mutators:
+                yield owner, field, "maybe changed"
+
+    def calls(self, name, method):
+        for op, member in self.classes[name][1].instructions(method):
+            if op in INVOKES or op == INVOKEDYNAMIC:
+                owner, found = self.find(member[0], member[1:], "methods")
+                if found and owner not in self.minecraft:
+                    yield owner, found
+
+
+def scan(pack):
+    findings = defaultdict(set)
+    generators = {name: kind for name in pack.classes if name not in pack.minecraft and (kind := pack.kind(name))}
+
+    def record(user, method, declared_in, field, how, reached_from=None):
+        owner, declaration = pack.find(declared_in, field, "fields")
+        if not declaration or owner in pack.minecraft or field.startswith("$SwitchMap$"):
+            return
+        static = bool(declaration[0] & STATIC)
+        if not static and generators.get(owner, PIECE) == PIECE:
+            return
+        kind = generators.get(owner) or f"used by {generators[reached_from]} {short(reached_from)}"
+        findings[pack.classes[owner][0], kind, owner, field, "static" if static else "instance", how].add(
+            f"{short(user)}.{method.name}")
+
+    for name in generators:
+        todo, seen = [], set()
+        for method in pack.classes[name][1].methods.values():
+            if method.name not in CONSTRUCTORS:
+                todo.append((name, method, 0))
+        while todo:
+            user, method, depth = todo.pop()
+            key = user, method.name, method.descriptor
+            if key in seen:
+                continue
+            seen.add(key)
+            if method.name in CONSTRUCTORS:
+                continue
+            for declared_in, field, how in pack.field_uses(user, method):
+                record(user, method, declared_in, field, how, name)
+            if depth < CALL_DEPTH:
+                todo += [(owner, found, depth + 1) for owner, found in pack.calls(user, method)]
+    return findings
+
+
+def short(name):
+    return name.rsplit("/", 1)[-1]
+
+
+def main():
+    if len(sys.argv) != 3:
+        sys.exit(__doc__)
+    mods, minecraft_jar = Path(sys.argv[1]), Path(sys.argv[2])
+    # Connector remaps Fabric mods into .connector, and those copies are the ones the game loads.
+    jars = sorted(mods.glob("*.jar")) + sorted(mods.glob(".connector/*.jar"))
+    with multiprocessing.Pool() as pool:
+        minecraft, *others = pool.map(classes_in, [minecraft_jar, *jars], chunksize=1)
+    classes = dict(minecraft)
+    for found in others:
+        for name, entry in found.items():
+            classes.setdefault(name, entry)
+    print("jar\tkind\tclass\tfield\tscope\thow\tin")
+    for row, users in sorted(scan(Pack(classes, minecraft)).items()):
+        print(*row, ", ".join(sorted(users)[:4]), sep="\t")
+
+
+if __name__ == "__main__":
+    main()
