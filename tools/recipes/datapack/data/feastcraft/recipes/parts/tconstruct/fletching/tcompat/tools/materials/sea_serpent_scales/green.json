@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:sea_serpent_scales_green"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:fletching",
+      "nbt": {
+        "Material": "tcompat:sea_serpent_scale#green"
+      }
+    }
+  ]
+}

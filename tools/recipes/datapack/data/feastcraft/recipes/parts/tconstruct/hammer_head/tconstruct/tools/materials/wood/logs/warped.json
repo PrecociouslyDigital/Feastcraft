@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "minecraft:warped_stems"
+    },
+    {
+      "tag": "minecraft:warped_stems"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "tconstruct:wood#warped"
+      }
+    }
+  ]
+}

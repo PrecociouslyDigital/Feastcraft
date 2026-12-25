@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:raw_nuggets/steel"
+    },
+    {
+      "tag": "forge:raw_nuggets/steel"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:repair_kit",
+      "nbt": {
+        "Material": "tconstruct:magnetite"
+      }
+    }
+  ]
+}

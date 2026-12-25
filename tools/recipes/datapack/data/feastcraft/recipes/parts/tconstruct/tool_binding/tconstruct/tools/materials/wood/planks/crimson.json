@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:crimson_planks"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tool_binding",
+      "nbt": {
+        "Material": "tconstruct:wood#crimson"
+      }
+    }
+  ]
+}

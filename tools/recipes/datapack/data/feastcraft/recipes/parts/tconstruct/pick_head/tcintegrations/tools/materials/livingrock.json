@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "botania:livingrock"
+    },
+    {
+      "item": "botania:livingrock"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:pick_head",
+      "nbt": {
+        "Material": "tcintegrations:livingrock"
+      }
+    }
+  ]
+}

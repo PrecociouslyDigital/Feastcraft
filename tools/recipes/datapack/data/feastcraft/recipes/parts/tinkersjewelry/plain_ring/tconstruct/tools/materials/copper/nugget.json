@@ -1,0 +1,43 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:nuggets/copper"
+    },
+    {
+      "tag": "forge:nuggets/copper"
+    },
+    {
+      "tag": "forge:nuggets/copper"
+    },
+    {
+      "tag": "forge:nuggets/copper"
+    },
+    {
+      "tag": "forge:nuggets/copper"
+    },
+    {
+      "tag": "forge:nuggets/copper"
+    },
+    {
+      "tag": "forge:nuggets/copper"
+    },
+    {
+      "tag": "forge:nuggets/copper"
+    },
+    {
+      "tag": "forge:nuggets/copper"
+    }
+  ],
+  "results": [
+    {
+      "item": "tinkersjewelry:plain_ring",
+      "nbt": {
+        "Material": "tconstruct:copper"
+      }
+    }
+  ]
+}

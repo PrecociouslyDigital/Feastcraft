@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:rocks/dripstone"
+    },
+    {
+      "tag": "tcompat:rocks/dripstone"
+    },
+    {
+      "tag": "tcompat:rocks/dripstone"
+    },
+    {
+      "tag": "tcompat:rocks/dripstone"
+    },
+    {
+      "tag": "tcompat:rocks/dripstone"
+    },
+    {
+      "tag": "tcompat:rocks/dripstone"
+    },
+    {
+      "tag": "tcompat:rocks/dripstone"
+    },
+    {
+      "tag": "tcompat:rocks/dripstone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "tconstruct:rock#dripstone"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:blackstone"
+    },
+    {
+      "tag": "forge:blackstone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_blade",
+      "nbt": {
+        "Material": "tconstruct:rock#blackstone"
+      }
+    }
+  ]
+}

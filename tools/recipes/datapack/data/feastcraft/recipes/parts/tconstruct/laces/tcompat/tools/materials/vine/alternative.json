@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:alternative_vines"
+    },
+    {
+      "tag": "tcompat:alternative_vines"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:laces",
+      "nbt": {
+        "Material": "tconstruct:vine"
+      }
+    }
+  ]
+}

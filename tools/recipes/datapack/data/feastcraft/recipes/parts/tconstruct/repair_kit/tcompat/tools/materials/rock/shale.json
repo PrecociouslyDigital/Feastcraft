@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:rocks/shale"
+    },
+    {
+      "tag": "tcompat:rocks/shale"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:repair_kit",
+      "nbt": {
+        "Material": "tconstruct:rock#shale"
+      }
+    }
+  ]
+}

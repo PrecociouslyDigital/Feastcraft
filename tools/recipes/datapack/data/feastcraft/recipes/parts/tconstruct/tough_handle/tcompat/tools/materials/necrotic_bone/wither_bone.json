@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:witherbone"
+    },
+    {
+      "item": "iceandfire:witherbone"
+    },
+    {
+      "item": "iceandfire:witherbone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_handle",
+      "nbt": {
+        "Material": "tconstruct:necrotic_bone"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/cypress"
+    },
+    {
+      "tag": "tcompat:planks/cypress"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_blade",
+      "nbt": {
+        "Material": "tconstruct:wood#cypress"
+      }
+    }
+  ]
+}

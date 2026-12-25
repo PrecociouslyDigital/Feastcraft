@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shield_core",
+      "nbt": {
+        "Material": "tconstruct:cactus"
+      }
+    }
+  ]
+}

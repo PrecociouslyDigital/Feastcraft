@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tconstruct:enderbark_logs"
+    },
+    {
+      "tag": "tconstruct:enderbark_logs"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "tconstruct:slimewood#enderbark"
+      }
+    }
+  ]
+}

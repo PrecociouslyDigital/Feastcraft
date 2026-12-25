@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_blade",
+      "nbt": {
+        "Material": "tconstruct:bone"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:ribcage",
+      "nbt": {
+        "Material": "tconstruct:venombone"
+      }
+    }
+  ]
+}

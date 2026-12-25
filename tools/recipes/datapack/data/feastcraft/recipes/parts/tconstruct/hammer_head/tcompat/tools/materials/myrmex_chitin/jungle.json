@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:myrmex_jungle_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_jungle_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_jungle_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_jungle_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_jungle_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_jungle_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_jungle_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_jungle_chitin"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "tcompat:myrmex_chitin#jungle"
+      }
+    }
+  ]
+}

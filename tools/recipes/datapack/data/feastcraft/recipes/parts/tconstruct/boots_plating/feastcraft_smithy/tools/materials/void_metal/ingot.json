@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:ingots/void_metal"
+    },
+    {
+      "tag": "forge:ingots/void_metal"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:boots_plating",
+      "nbt": {
+        "Material": "feastcraft_smithy:void_metal"
+      }
+    }
+  ]
+}

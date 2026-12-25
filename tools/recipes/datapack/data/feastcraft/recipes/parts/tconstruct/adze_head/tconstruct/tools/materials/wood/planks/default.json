@@ -1,0 +1,34 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "type": "forge:difference",
+      "base": {
+        "tag": "minecraft:planks"
+      },
+      "subtracted": {
+        "tag": "tconstruct:wood_variants/planks"
+      }
+    },
+    {
+      "type": "forge:difference",
+      "base": {
+        "tag": "minecraft:planks"
+      },
+      "subtracted": {
+        "tag": "tconstruct:wood_variants/planks"
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:adze_head",
+      "nbt": {
+        "Material": "tconstruct:wood"
+      }
+    }
+  ]
+}

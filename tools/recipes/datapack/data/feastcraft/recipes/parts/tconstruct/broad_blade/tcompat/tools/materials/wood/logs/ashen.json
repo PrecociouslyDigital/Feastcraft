@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:logs/ancient"
+    },
+    {
+      "tag": "tcompat:logs/ancient"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_blade",
+      "nbt": {
+        "Material": "tconstruct:wood#ashen"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:troll_leather_frost"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tool_binding",
+      "nbt": {
+        "Material": "tcompat:troll_leather#frost"
+      }
+    }
+  ]
+}

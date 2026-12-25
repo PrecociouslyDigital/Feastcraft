@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:repair_kit",
+      "nbt": {
+        "Material": "tcompat:hellbark"
+      }
+    }
+  ]
+}

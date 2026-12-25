@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:twisting_vines"
+    },
+    {
+      "item": "minecraft:twisting_vines"
+    },
+    {
+      "item": "minecraft:twisting_vines"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_binding",
+      "nbt": {
+        "Material": "tconstruct:twisting_vine"
+      }
+    }
+  ]
+}

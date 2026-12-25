@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:raw_nuggets/cobalt"
+    },
+    {
+      "tag": "forge:raw_nuggets/cobalt"
+    },
+    {
+      "tag": "forge:raw_nuggets/cobalt"
+    },
+    {
+      "tag": "forge:raw_nuggets/cobalt"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shell",
+      "nbt": {
+        "Material": "tconstruct:kobold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:weeping_vines"
+    },
+    {
+      "item": "minecraft:weeping_vines"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:repair_kit",
+      "nbt": {
+        "Material": "tconstruct:weeping_vine"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:sea_serpent_scales_red"
+    },
+    {
+      "item": "iceandfire:sea_serpent_scales_red"
+    },
+    {
+      "item": "iceandfire:sea_serpent_scales_red"
+    },
+    {
+      "item": "iceandfire:sea_serpent_scales_red"
+    },
+    {
+      "item": "iceandfire:sea_serpent_scales_red"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:leggings_plating",
+      "nbt": {
+        "Material": "tcompat:sea_serpent_scale#red"
+      }
+    }
+  ]
+}

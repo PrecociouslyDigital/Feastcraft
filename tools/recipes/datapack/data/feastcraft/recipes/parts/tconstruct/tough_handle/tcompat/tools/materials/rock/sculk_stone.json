@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_handle",
+      "nbt": {
+        "Material": "tconstruct:rock#sculk_stone"
+      }
+    }
+  ]
+}

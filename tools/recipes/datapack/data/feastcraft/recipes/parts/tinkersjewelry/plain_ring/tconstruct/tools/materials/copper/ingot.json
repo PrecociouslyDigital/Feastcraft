@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:ingots/copper"
+    }
+  ],
+  "results": [
+    {
+      "item": "tinkersjewelry:plain_ring",
+      "nbt": {
+        "Material": "tconstruct:copper"
+      }
+    }
+  ]
+}

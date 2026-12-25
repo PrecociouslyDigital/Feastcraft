@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:bloodshroom_planks"
+    },
+    {
+      "item": "tconstruct:bloodshroom_planks"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_blade",
+      "nbt": {
+        "Material": "tconstruct:slimewood#bloodshroom"
+      }
+    }
+  ]
+}

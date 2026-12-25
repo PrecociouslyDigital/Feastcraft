@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/jacaranda"
+    },
+    {
+      "tag": "tcompat:planks/jacaranda"
+    },
+    {
+      "tag": "tcompat:planks/jacaranda"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_binding",
+      "nbt": {
+        "Material": "tconstruct:wood#jacaranda"
+      }
+    }
+  ]
+}

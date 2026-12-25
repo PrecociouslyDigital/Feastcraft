@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:skyroot_planks"
+    },
+    {
+      "item": "tconstruct:skyroot_planks"
+    },
+    {
+      "item": "tconstruct:skyroot_planks"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_handle",
+      "nbt": {
+        "Material": "tconstruct:slimewood#skyroot"
+      }
+    }
+  ]
+}

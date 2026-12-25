@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "type": "forge:difference",
+      "base": {
+        "tag": "minecraft:logs"
+      },
+      "subtracted": {
+        "tag": "tconstruct:wood_variants/logs"
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "tconstruct:wood"
+      }
+    }
+  ]
+}

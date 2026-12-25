@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tinkersjewelry:gem",
+      "nbt": {
+        "Material": "tinkersjewelry:redstone"
+      }
+    }
+  ]
+}

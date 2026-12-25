@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:ingots/thaumium"
+    },
+    {
+      "tag": "forge:ingots/thaumium"
+    },
+    {
+      "tag": "forge:ingots/thaumium"
+    },
+    {
+      "tag": "forge:ingots/thaumium"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "feastcraft_smithy:thaumium"
+      }
+    }
+  ]
+}

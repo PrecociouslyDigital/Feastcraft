@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "deeperdarker:sculk_bone"
+    },
+    {
+      "item": "deeperdarker:sculk_bone"
+    },
+    {
+      "item": "deeperdarker:sculk_bone"
+    },
+    {
+      "item": "deeperdarker:sculk_bone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "tcompat:sculk_bone"
+      }
+    }
+  ]
+}

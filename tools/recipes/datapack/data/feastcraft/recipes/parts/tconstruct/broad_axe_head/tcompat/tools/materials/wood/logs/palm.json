@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:logs/palm"
+    },
+    {
+      "tag": "tcompat:logs/palm"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_axe_head",
+      "nbt": {
+        "Material": "tconstruct:wood#palm"
+      }
+    }
+  ]
+}

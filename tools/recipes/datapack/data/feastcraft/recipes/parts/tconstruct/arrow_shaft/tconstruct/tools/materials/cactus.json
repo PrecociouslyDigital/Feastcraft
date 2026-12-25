@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:cactus"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:arrow_shaft",
+      "nbt": {
+        "Material": "tconstruct:cactus"
+      }
+    }
+  ]
+}

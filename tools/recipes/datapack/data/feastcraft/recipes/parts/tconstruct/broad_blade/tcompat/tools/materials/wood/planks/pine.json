@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/pine"
+    },
+    {
+      "tag": "tcompat:planks/pine"
+    },
+    {
+      "tag": "tcompat:planks/pine"
+    },
+    {
+      "tag": "tcompat:planks/pine"
+    },
+    {
+      "tag": "tcompat:planks/pine"
+    },
+    {
+      "tag": "tcompat:planks/pine"
+    },
+    {
+      "tag": "tcompat:planks/pine"
+    },
+    {
+      "tag": "tcompat:planks/pine"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_blade",
+      "nbt": {
+        "Material": "tconstruct:wood#pine"
+      }
+    }
+  ]
+}

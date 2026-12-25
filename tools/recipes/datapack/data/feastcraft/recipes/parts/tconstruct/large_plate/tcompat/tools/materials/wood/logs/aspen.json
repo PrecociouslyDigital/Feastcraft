@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:logs/aspen"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "tconstruct:wood#aspen"
+      }
+    }
+  ]
+}

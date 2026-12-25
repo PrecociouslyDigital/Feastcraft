@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "tconstruct:wood#trumpet"
+      }
+    }
+  ]
+}

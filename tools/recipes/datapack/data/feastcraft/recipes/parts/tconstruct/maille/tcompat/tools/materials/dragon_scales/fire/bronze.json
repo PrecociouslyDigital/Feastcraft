@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:dragonscales_bronze"
+    },
+    {
+      "item": "iceandfire:dragonscales_bronze"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:maille",
+      "nbt": {
+        "Material": "tcompat:fire_dragon_scale#bronze"
+      }
+    }
+  ]
+}

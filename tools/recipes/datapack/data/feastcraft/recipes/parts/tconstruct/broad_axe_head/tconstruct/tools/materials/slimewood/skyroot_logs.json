@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tconstruct:skyroot_logs"
+    },
+    {
+      "tag": "tconstruct:skyroot_logs"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_axe_head",
+      "nbt": {
+        "Material": "tconstruct:slimewood#skyroot"
+      }
+    }
+  ]
+}

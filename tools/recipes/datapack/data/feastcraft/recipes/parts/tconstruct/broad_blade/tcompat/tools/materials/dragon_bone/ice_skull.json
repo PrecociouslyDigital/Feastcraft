@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:dragon_skull_ice"
+    },
+    {
+      "item": "iceandfire:dragon_skull_ice"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_blade",
+      "nbt": {
+        "Material": "tcompat:dragon_bone"
+      }
+    }
+  ]
+}

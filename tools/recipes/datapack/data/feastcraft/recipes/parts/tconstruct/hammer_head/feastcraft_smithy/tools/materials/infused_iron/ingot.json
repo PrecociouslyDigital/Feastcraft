@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "naturesaura:infused_iron"
+    },
+    {
+      "item": "naturesaura:infused_iron"
+    },
+    {
+      "item": "naturesaura:infused_iron"
+    },
+    {
+      "item": "naturesaura:infused_iron"
+    },
+    {
+      "item": "naturesaura:infused_iron"
+    },
+    {
+      "item": "naturesaura:infused_iron"
+    },
+    {
+      "item": "naturesaura:infused_iron"
+    },
+    {
+      "item": "naturesaura:infused_iron"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "feastcraft_smithy:infused_iron"
+      }
+    }
+  ]
+}

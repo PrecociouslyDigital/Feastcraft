@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_blade",
+      "nbt": {
+        "Material": "tconstruct:rock#dacite"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:dragonscales_amythest"
+    },
+    {
+      "item": "iceandfire:dragonscales_amythest"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:maille",
+      "nbt": {
+        "Material": "tcompat:lightning_dragon_scale#amethyst"
+      }
+    }
+  ]
+}

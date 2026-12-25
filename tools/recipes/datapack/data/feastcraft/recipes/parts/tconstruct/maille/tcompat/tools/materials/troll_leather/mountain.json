@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:troll_leather_mountain"
+    },
+    {
+      "item": "iceandfire:troll_leather_mountain"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:maille",
+      "nbt": {
+        "Material": "tcompat:troll_leather#mountain"
+      }
+    }
+  ]
+}

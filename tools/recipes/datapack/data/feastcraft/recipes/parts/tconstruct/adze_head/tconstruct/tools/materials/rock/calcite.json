@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:calcite"
+    },
+    {
+      "item": "minecraft:calcite"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:adze_head",
+      "nbt": {
+        "Material": "tconstruct:rock#calcite"
+      }
+    }
+  ]
+}

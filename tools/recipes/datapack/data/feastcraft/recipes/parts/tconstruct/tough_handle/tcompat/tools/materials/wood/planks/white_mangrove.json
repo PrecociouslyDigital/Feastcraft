@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/white_mangrove"
+    },
+    {
+      "tag": "tcompat:planks/white_mangrove"
+    },
+    {
+      "tag": "tcompat:planks/white_mangrove"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_handle",
+      "nbt": {
+        "Material": "tconstruct:wood#white_mangrove"
+      }
+    }
+  ]
+}

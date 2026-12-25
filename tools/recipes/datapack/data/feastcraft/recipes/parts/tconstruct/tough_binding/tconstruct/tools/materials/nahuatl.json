@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:nahuatl"
+    },
+    {
+      "item": "tconstruct:nahuatl"
+    },
+    {
+      "item": "tconstruct:nahuatl"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_binding",
+      "nbt": {
+        "Material": "tconstruct:nahuatl"
+      }
+    }
+  ]
+}

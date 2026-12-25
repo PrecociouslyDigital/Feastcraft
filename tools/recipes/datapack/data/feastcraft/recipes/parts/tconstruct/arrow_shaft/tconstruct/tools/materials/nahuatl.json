@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:nahuatl"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:arrow_shaft",
+      "nbt": {
+        "Material": "tconstruct:nahuatl"
+      }
+    }
+  ]
+}

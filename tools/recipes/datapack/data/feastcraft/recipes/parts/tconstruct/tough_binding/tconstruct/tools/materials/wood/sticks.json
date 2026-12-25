@@ -1,0 +1,34 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:recipe/non_aether_wooden_rods"
+    },
+    {
+      "tag": "tcompat:recipe/non_aether_wooden_rods"
+    },
+    {
+      "tag": "tcompat:recipe/non_aether_wooden_rods"
+    },
+    {
+      "tag": "tcompat:recipe/non_aether_wooden_rods"
+    },
+    {
+      "tag": "tcompat:recipe/non_aether_wooden_rods"
+    },
+    {
+      "tag": "tcompat:recipe/non_aether_wooden_rods"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_binding",
+      "nbt": {
+        "Material": "tconstruct:wood"
+      }
+    }
+  ]
+}

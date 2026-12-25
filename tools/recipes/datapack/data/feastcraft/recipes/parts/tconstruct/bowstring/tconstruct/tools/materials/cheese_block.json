@@ -1,0 +1,20 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:cheese_block"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bowstring",
+      "nbt": {
+        "Material": "tconstruct:cheese"
+      },
+      "count": 4
+    }
+  ]
+}

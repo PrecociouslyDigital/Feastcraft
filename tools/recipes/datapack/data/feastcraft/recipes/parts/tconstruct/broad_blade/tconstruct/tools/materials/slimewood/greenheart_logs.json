@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tconstruct:greenheart_logs"
+    },
+    {
+      "tag": "tconstruct:greenheart_logs"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_blade",
+      "nbt": {
+        "Material": "tconstruct:slimewood#greenheart"
+      }
+    }
+  ]
+}

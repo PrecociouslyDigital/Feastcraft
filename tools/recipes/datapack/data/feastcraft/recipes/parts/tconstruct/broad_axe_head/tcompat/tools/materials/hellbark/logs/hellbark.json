@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:logs/hellbark"
+    },
+    {
+      "tag": "tcompat:logs/hellbark"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_axe_head",
+      "nbt": {
+        "Material": "tcompat:hellbark"
+      }
+    }
+  ]
+}

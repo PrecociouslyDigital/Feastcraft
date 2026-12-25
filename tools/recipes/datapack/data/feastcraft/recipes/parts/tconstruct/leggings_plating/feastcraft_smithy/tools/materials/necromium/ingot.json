@@ -1,0 +1,31 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:ingots/necromium"
+    },
+    {
+      "tag": "forge:ingots/necromium"
+    },
+    {
+      "tag": "forge:ingots/necromium"
+    },
+    {
+      "tag": "forge:ingots/necromium"
+    },
+    {
+      "tag": "forge:ingots/necromium"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:leggings_plating",
+      "nbt": {
+        "Material": "feastcraft_smithy:necromium"
+      }
+    }
+  ]
+}

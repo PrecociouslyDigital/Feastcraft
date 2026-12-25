@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/redwood"
+    },
+    {
+      "tag": "tcompat:planks/redwood"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bow_limb",
+      "nbt": {
+        "Material": "tconstruct:wood#redwood"
+      }
+    }
+  ]
+}

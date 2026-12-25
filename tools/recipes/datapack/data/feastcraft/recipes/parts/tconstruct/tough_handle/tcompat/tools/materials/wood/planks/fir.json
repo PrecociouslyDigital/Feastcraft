@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/fir"
+    },
+    {
+      "tag": "tcompat:planks/fir"
+    },
+    {
+      "tag": "tcompat:planks/fir"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_handle",
+      "nbt": {
+        "Material": "tconstruct:wood#fir"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:venombone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tool_handle",
+      "nbt": {
+        "Material": "tconstruct:venombone"
+      }
+    }
+  ]
+}

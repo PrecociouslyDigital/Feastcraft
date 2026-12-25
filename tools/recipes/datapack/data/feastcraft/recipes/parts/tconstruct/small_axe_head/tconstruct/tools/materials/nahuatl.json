@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:nahuatl"
+    },
+    {
+      "item": "tconstruct:nahuatl"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_axe_head",
+      "nbt": {
+        "Material": "tconstruct:nahuatl"
+      }
+    }
+  ]
+}

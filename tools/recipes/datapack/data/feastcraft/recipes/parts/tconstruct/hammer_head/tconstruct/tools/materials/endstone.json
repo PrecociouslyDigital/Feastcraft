@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:end_stones"
+    },
+    {
+      "tag": "forge:end_stones"
+    },
+    {
+      "tag": "forge:end_stones"
+    },
+    {
+      "tag": "forge:end_stones"
+    },
+    {
+      "tag": "forge:end_stones"
+    },
+    {
+      "tag": "forge:end_stones"
+    },
+    {
+      "tag": "forge:end_stones"
+    },
+    {
+      "tag": "forge:end_stones"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "tconstruct:whitestone#end"
+      }
+    }
+  ]
+}

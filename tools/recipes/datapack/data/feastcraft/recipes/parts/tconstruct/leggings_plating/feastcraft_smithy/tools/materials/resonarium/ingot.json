@@ -1,0 +1,31 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "feastcraft_smithy:resonarium"
+    },
+    {
+      "tag": "feastcraft_smithy:resonarium"
+    },
+    {
+      "tag": "feastcraft_smithy:resonarium"
+    },
+    {
+      "tag": "feastcraft_smithy:resonarium"
+    },
+    {
+      "tag": "feastcraft_smithy:resonarium"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:leggings_plating",
+      "nbt": {
+        "Material": "feastcraft_smithy:resonarium"
+      }
+    }
+  ]
+}

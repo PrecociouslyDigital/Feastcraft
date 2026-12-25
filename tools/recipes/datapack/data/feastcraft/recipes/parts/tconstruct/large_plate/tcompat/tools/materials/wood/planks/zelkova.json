@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/zelkova"
+    },
+    {
+      "tag": "tcompat:planks/zelkova"
+    },
+    {
+      "tag": "tcompat:planks/zelkova"
+    },
+    {
+      "tag": "tcompat:planks/zelkova"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "tconstruct:wood#zelkova"
+      }
+    }
+  ]
+}

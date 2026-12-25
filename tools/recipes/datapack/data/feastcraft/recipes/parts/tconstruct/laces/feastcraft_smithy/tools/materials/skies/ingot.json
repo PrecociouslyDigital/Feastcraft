@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "naturesaura:sky_ingot"
+    },
+    {
+      "item": "naturesaura:sky_ingot"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:laces",
+      "nbt": {
+        "Material": "feastcraft_smithy:skies"
+      }
+    }
+  ]
+}

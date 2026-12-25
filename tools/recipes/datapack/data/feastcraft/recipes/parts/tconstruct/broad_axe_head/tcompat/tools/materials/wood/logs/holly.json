@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:logs/holly"
+    },
+    {
+      "tag": "tcompat:logs/holly"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_axe_head",
+      "nbt": {
+        "Material": "tconstruct:wood#holly"
+      }
+    }
+  ]
+}

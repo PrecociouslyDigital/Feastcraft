@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/green_enchanted"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tool_binding",
+      "nbt": {
+        "Material": "tconstruct:wood#green_enchanted"
+      }
+    }
+  ]
+}

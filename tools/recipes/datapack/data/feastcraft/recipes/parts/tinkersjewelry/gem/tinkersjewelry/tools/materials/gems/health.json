@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tinkersjewelry:rubellite"
+    }
+  ],
+  "results": [
+    {
+      "item": "tinkersjewelry:gem",
+      "nbt": {
+        "Material": "tinkersjewelry:rubellite"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tconstruct:bloodshroom_logs"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shield_core",
+      "nbt": {
+        "Material": "tconstruct:slimewood#bloodshroom"
+      }
+    }
+  ]
+}

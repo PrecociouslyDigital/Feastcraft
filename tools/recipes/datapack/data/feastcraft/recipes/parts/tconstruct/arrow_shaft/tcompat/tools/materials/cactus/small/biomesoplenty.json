@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    },
+    {
+      "item": "biomesoplenty:tiny_cactus"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:arrow_shaft",
+      "nbt": {
+        "Material": "tconstruct:cactus"
+      }
+    }
+  ]
+}

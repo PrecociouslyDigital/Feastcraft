@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:leather"
+    },
+    {
+      "tag": "forge:leather"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:laces",
+      "nbt": {
+        "Material": "tconstruct:leather"
+      }
+    }
+  ]
+}

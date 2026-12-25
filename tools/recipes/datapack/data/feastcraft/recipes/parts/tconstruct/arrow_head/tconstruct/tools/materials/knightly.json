@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:raw_nuggets/knightmetal"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:arrow_head",
+      "nbt": {
+        "Material": "tconstruct:knightly"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:slimeball/sky"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:fletching",
+      "nbt": {
+        "Material": "tconstruct:slimeball#sky"
+      }
+    }
+  ]
+}

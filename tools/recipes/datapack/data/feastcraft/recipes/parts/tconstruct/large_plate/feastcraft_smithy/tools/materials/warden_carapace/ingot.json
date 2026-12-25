@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "deeperdarker:warden_carapace"
+    },
+    {
+      "item": "deeperdarker:warden_carapace"
+    },
+    {
+      "item": "deeperdarker:warden_carapace"
+    },
+    {
+      "item": "deeperdarker:warden_carapace"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "feastcraft_smithy:warden_carapace"
+      }
+    }
+  ]
+}

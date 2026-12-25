@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:blackstone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tinkersjewelry:gem",
+      "nbt": {
+        "Material": "tconstruct:rock#blackstone"
+      }
+    }
+  ]
+}

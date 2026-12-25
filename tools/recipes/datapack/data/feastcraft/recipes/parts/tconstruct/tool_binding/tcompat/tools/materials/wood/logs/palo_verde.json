@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:logs/palo_verde"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tool_binding",
+      "nbt": {
+        "Material": "tconstruct:wood#palo_verde"
+      }
+    }
+  ]
+}

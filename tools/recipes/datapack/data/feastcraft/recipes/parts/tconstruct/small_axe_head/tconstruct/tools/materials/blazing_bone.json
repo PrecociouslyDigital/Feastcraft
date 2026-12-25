@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_axe_head",
+      "nbt": {
+        "Material": "tconstruct:blazing_bone"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "minecraft:bamboo_blocks"
+    },
+    {
+      "tag": "minecraft:bamboo_blocks"
+    },
+    {
+      "tag": "minecraft:bamboo_blocks"
+    },
+    {
+      "tag": "minecraft:bamboo_blocks"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shield_core",
+      "nbt": {
+        "Material": "tconstruct:bamboo"
+      }
+    }
+  ]
+}

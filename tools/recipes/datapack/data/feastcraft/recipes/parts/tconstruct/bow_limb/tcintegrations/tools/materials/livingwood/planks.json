@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "botania:livingwood_planks"
+    },
+    {
+      "item": "botania:livingwood_planks"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bow_limb",
+      "nbt": {
+        "Material": "tcintegrations:livingwood"
+      }
+    }
+  ]
+}

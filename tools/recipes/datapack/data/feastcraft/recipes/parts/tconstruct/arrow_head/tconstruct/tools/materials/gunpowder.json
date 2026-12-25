@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:gunpowder"
+    },
+    {
+      "tag": "forge:gunpowder"
+    },
+    {
+      "tag": "forge:gunpowder"
+    },
+    {
+      "tag": "forge:gunpowder"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:arrow_head",
+      "nbt": {
+        "Material": "tconstruct:gunpowder"
+      }
+    }
+  ]
+}

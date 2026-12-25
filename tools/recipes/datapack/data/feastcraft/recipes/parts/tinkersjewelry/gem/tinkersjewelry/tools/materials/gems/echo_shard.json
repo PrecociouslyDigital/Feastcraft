@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    }
+  ],
+  "results": [
+    {
+      "item": "tinkersjewelry:gem",
+      "nbt": {
+        "Material": "tinkersjewelry:echo_shard"
+      }
+    }
+  ]
+}

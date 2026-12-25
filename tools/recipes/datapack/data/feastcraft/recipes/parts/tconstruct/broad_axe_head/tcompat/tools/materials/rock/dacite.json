@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    },
+    {
+      "tag": "tcompat:rocks/dacite"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_axe_head",
+      "nbt": {
+        "Material": "tconstruct:rock#dacite"
+      }
+    }
+  ]
+}

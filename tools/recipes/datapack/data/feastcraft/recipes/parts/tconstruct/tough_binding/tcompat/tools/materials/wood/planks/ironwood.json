@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/ironwood"
+    },
+    {
+      "tag": "tcompat:planks/ironwood"
+    },
+    {
+      "tag": "tcompat:planks/ironwood"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_binding",
+      "nbt": {
+        "Material": "tconstruct:wood#ironwood"
+      }
+    }
+  ]
+}

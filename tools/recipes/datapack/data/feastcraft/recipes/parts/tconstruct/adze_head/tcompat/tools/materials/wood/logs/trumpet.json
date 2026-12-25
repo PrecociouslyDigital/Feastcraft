@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:logs/blossom"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:adze_head",
+      "nbt": {
+        "Material": "tconstruct:wood#trumpet"
+      }
+    }
+  ]
+}

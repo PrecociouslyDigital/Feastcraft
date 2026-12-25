@@ -1,0 +1,52 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    },
+    {
+      "item": "iceandfire:wither_shard"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shield_core",
+      "nbt": {
+        "Material": "tconstruct:necrotic_bone"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/holly"
+    },
+    {
+      "tag": "tcompat:planks/holly"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:pick_head",
+      "nbt": {
+        "Material": "tconstruct:wood#holly"
+      }
+    }
+  ]
+}

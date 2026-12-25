@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:pointed_dripstone"
+    },
+    {
+      "item": "minecraft:pointed_dripstone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_axe_head",
+      "nbt": {
+        "Material": "tconstruct:rock#dripstone"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:storage_blocks/quartz"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:arrow_head",
+      "nbt": {
+        "Material": "tconstruct:quartz"
+      },
+      "count": 4
+    }
+  ]
+}

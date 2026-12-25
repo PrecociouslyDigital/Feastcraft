@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "feastcraft_smithy:resonarium"
+    },
+    {
+      "tag": "feastcraft_smithy:resonarium"
+    },
+    {
+      "tag": "feastcraft_smithy:resonarium"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:helmet_plating",
+      "nbt": {
+        "Material": "feastcraft_smithy:resonarium"
+      }
+    }
+  ]
+}

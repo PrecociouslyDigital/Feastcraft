@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tool_handle",
+      "nbt": {
+        "Material": "tconstruct:chorus"
+      }
+    }
+  ]
+}

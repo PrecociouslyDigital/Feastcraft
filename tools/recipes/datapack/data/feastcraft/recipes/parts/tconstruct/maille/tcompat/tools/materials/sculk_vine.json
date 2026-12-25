@@ -1,0 +1,32 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    [
+      {
+        "item": "deeperdarker:sculk_vines"
+      },
+      {
+        "item": "deeperdarker:sculk_tendrils"
+      }
+    ],
+    [
+      {
+        "item": "deeperdarker:sculk_vines"
+      },
+      {
+        "item": "deeperdarker:sculk_tendrils"
+      }
+    ]
+  ],
+  "results": [
+    {
+      "item": "tconstruct:maille",
+      "nbt": {
+        "Material": "tcompat:sculk_vine"
+      }
+    }
+  ]
+}

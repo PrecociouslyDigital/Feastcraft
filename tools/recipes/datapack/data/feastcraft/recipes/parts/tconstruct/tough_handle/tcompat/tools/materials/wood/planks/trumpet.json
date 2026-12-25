@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    },
+    {
+      "tag": "tcompat:planks/blossom"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_handle",
+      "nbt": {
+        "Material": "tconstruct:wood#trumpet"
+      }
+    }
+  ]
+}

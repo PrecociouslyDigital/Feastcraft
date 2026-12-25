@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:sea_serpent_scales_bronze"
+    },
+    {
+      "item": "iceandfire:sea_serpent_scales_bronze"
+    },
+    {
+      "item": "iceandfire:sea_serpent_scales_bronze"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:helmet_plating",
+      "nbt": {
+        "Material": "tcompat:sea_serpent_scale#bronze"
+      }
+    }
+  ]
+}

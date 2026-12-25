@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    },
+    {
+      "tag": "tcompat:rocks/sculk_stone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_axe_head",
+      "nbt": {
+        "Material": "tconstruct:rock#sculk_stone"
+      }
+    }
+  ]
+}

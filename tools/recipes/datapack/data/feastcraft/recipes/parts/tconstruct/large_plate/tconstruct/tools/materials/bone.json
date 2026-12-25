@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    },
+    {
+      "tag": "tconstruct:bones"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "tconstruct:bone"
+      }
+    }
+  ]
+}

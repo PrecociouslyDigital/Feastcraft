@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:stymphalian_bird_feather"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:fletching",
+      "nbt": {
+        "Material": "tcompat:stymphalian_bird_feather"
+      }
+    }
+  ]
+}

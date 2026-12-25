@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/baobab"
+    },
+    {
+      "tag": "tcompat:planks/baobab"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bow_grip",
+      "nbt": {
+        "Material": "tconstruct:wood#baobab"
+      }
+    }
+  ]
+}

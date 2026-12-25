@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:heart_of_the_sea"
+    }
+  ],
+  "results": [
+    {
+      "item": "tinkersjewelry:gem",
+      "nbt": {
+        "Material": "tinkersjewelry:heart_of_the_sea"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:deepslate"
+    },
+    {
+      "tag": "forge:deepslate"
+    },
+    {
+      "tag": "forge:deepslate"
+    },
+    {
+      "tag": "forge:deepslate"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "tconstruct:flint#deepslate"
+      }
+    }
+  ]
+}

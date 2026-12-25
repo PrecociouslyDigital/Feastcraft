@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:basalt"
+    },
+    {
+      "tag": "forge:basalt"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_axe_head",
+      "nbt": {
+        "Material": "tconstruct:flint#basalt"
+      }
+    }
+  ]
+}

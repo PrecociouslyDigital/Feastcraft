@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:ingots/copper"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tool_handle",
+      "nbt": {
+        "Material": "tconstruct:copper"
+      }
+    }
+  ]
+}

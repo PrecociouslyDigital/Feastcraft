@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:normal_stone"
+    },
+    {
+      "tag": "forge:normal_stone"
+    },
+    {
+      "tag": "forge:normal_stone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_handle",
+      "nbt": {
+        "Material": "tconstruct:rock#stone"
+      }
+    }
+  ]
+}

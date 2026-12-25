@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    },
+    {
+      "item": "tconstruct:venombone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_axe_head",
+      "nbt": {
+        "Material": "tconstruct:venombone"
+      }
+    }
+  ]
+}

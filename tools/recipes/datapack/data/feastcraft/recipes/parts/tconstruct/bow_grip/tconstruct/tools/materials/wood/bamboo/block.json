@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "minecraft:bamboo_blocks"
+    },
+    {
+      "tag": "minecraft:bamboo_blocks"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bow_grip",
+      "nbt": {
+        "Material": "tconstruct:bamboo"
+      }
+    }
+  ]
+}

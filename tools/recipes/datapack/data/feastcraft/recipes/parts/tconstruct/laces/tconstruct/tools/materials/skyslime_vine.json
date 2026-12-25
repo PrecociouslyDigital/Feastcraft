@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:sky_slime_vine"
+    },
+    {
+      "item": "tconstruct:sky_slime_vine"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:laces",
+      "nbt": {
+        "Material": "tconstruct:skyslime_vine"
+      }
+    }
+  ]
+}

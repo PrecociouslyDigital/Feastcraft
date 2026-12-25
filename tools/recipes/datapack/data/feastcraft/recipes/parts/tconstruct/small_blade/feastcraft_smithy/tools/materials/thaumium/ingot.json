@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:ingots/thaumium"
+    },
+    {
+      "tag": "forge:ingots/thaumium"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_blade",
+      "nbt": {
+        "Material": "feastcraft_smithy:thaumium"
+      }
+    }
+  ]
+}

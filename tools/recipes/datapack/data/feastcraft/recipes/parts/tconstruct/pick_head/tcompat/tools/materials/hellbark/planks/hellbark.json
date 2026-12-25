@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:pick_head",
+      "nbt": {
+        "Material": "tcompat:hellbark"
+      }
+    }
+  ]
+}

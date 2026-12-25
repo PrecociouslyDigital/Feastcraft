@@ -1,0 +1,48 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    [
+      {
+        "item": "biomeswevegone:barrel_cactus"
+      },
+      {
+        "item": "biomeswevegone:flowering_barrel_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:barrel_cactus"
+      },
+      {
+        "item": "biomeswevegone:flowering_barrel_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:barrel_cactus"
+      },
+      {
+        "item": "biomeswevegone:flowering_barrel_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:barrel_cactus"
+      },
+      {
+        "item": "biomeswevegone:flowering_barrel_cactus"
+      }
+    ]
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shield_core",
+      "nbt": {
+        "Material": "tconstruct:cactus"
+      }
+    }
+  ]
+}

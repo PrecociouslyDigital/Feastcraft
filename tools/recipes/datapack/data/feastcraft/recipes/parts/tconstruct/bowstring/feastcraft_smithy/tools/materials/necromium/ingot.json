@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:ingots/necromium"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bowstring",
+      "nbt": {
+        "Material": "feastcraft_smithy:necromium"
+      }
+    }
+  ]
+}

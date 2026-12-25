@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:troll_leather_forest"
+    },
+    {
+      "item": "iceandfire:troll_leather_forest"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:maille",
+      "nbt": {
+        "Material": "tcompat:troll_leather#forest"
+      }
+    }
+  ]
+}

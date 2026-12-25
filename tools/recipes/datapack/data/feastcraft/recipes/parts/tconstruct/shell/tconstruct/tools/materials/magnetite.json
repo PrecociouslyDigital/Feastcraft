@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:raw_nuggets/steel"
+    },
+    {
+      "tag": "forge:raw_nuggets/steel"
+    },
+    {
+      "tag": "forge:raw_nuggets/steel"
+    },
+    {
+      "tag": "forge:raw_nuggets/steel"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shell",
+      "nbt": {
+        "Material": "tconstruct:magnetite"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "minecraft:magma_cream"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:fletching",
+      "nbt": {
+        "Material": "tconstruct:magma"
+      }
+    }
+  ]
+}

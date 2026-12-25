@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shield_core",
+      "nbt": {
+        "Material": "tcompat:hellbark"
+      }
+    }
+  ]
+}

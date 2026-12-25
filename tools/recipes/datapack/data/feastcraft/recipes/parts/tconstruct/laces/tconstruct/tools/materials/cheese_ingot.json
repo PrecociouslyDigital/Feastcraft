@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:cheese_ingot"
+    },
+    {
+      "item": "tconstruct:cheese_ingot"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:laces",
+      "nbt": {
+        "Material": "tconstruct:cheese"
+      }
+    }
+  ]
+}

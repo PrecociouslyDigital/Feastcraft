@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/blue_enchanted"
+    },
+    {
+      "tag": "tcompat:planks/blue_enchanted"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bow_grip",
+      "nbt": {
+        "Material": "tconstruct:wood#blue_enchanted"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/willow"
+    },
+    {
+      "tag": "tcompat:planks/willow"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:pick_head",
+      "nbt": {
+        "Material": "tconstruct:wood#willow"
+      }
+    }
+  ]
+}

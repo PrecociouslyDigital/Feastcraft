@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    },
+    {
+      "tag": "tcompat:planks/hellbark"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bow_limb",
+      "nbt": {
+        "Material": "tcompat:hellbark"
+      }
+    }
+  ]
+}

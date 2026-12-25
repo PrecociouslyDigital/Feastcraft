@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/blue_enchanted"
+    },
+    {
+      "tag": "tcompat:planks/blue_enchanted"
+    },
+    {
+      "tag": "tcompat:planks/blue_enchanted"
+    },
+    {
+      "tag": "tcompat:planks/blue_enchanted"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shield_core",
+      "nbt": {
+        "Material": "tconstruct:wood#blue_enchanted"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:deathworm_chitin_yellow"
+    },
+    {
+      "item": "iceandfire:deathworm_chitin_yellow"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:repair_kit",
+      "nbt": {
+        "Material": "tcompat:deathworm_chitin#yellow"
+      }
+    }
+  ]
+}

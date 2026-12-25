@@ -1,0 +1,46 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "type": "forge:difference",
+      "base": {
+        "type": "forge:difference",
+        "base": {
+          "tag": "minecraft:planks"
+        },
+        "subtracted": {
+          "tag": "tconstruct:wood_variants/planks"
+        }
+      },
+      "subtracted": {
+        "item": "minecraft:bamboo_planks"
+      }
+    },
+    {
+      "type": "forge:difference",
+      "base": {
+        "type": "forge:difference",
+        "base": {
+          "tag": "minecraft:planks"
+        },
+        "subtracted": {
+          "tag": "tconstruct:wood_variants/planks"
+        }
+      },
+      "subtracted": {
+        "item": "minecraft:bamboo_planks"
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bow_grip",
+      "nbt": {
+        "Material": "tconstruct:wood"
+      }
+    }
+  ]
+}

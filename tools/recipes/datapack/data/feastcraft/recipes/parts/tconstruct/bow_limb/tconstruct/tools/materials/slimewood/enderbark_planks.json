@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:enderbark_planks"
+    },
+    {
+      "item": "tconstruct:enderbark_planks"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bow_limb",
+      "nbt": {
+        "Material": "tconstruct:slimewood#enderbark"
+      }
+    }
+  ]
+}

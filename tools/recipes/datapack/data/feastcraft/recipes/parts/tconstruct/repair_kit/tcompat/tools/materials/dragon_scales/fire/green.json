@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:dragonscales_green"
+    },
+    {
+      "item": "iceandfire:dragonscales_green"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:repair_kit",
+      "nbt": {
+        "Material": "tcompat:fire_dragon_scale#green"
+      }
+    }
+  ]
+}

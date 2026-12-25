@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:logs/rainbow_eucalyptus"
+    },
+    {
+      "tag": "tcompat:logs/rainbow_eucalyptus"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_blade",
+      "nbt": {
+        "Material": "tconstruct:wood#rainbow_eucalyptus"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/palm"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tool_handle",
+      "nbt": {
+        "Material": "tconstruct:wood#palm"
+      }
+    }
+  ]
+}

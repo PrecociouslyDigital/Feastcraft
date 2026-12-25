@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:granite"
+    },
+    {
+      "tag": "forge:granite"
+    },
+    {
+      "tag": "forge:granite"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_handle",
+      "nbt": {
+        "Material": "tconstruct:rock#granite"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:dragon_scale"
+    },
+    {
+      "item": "tconstruct:dragon_scale"
+    },
+    {
+      "item": "tconstruct:dragon_scale"
+    },
+    {
+      "item": "tconstruct:dragon_scale"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shell",
+      "nbt": {
+        "Material": "tconstruct:dragon_scale"
+      }
+    }
+  ]
+}

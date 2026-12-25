@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:diorite"
+    },
+    {
+      "tag": "forge:diorite"
+    },
+    {
+      "tag": "forge:diorite"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_binding",
+      "nbt": {
+        "Material": "tconstruct:rock#diorite"
+      }
+    }
+  ]
+}

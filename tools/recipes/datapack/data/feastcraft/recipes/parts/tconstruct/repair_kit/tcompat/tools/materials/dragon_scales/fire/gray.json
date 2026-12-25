@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:dragonscales_gray"
+    },
+    {
+      "item": "iceandfire:dragonscales_gray"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:repair_kit",
+      "nbt": {
+        "Material": "tcompat:fire_dragon_scale#gray"
+      }
+    }
+  ]
+}

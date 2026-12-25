@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/witch_hazel"
+    },
+    {
+      "tag": "tcompat:planks/witch_hazel"
+    },
+    {
+      "tag": "tcompat:planks/witch_hazel"
+    },
+    {
+      "tag": "tcompat:planks/witch_hazel"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "tconstruct:wood#witch_hazel"
+      }
+    }
+  ]
+}

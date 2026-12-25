@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcintegrations:livingwood_logs"
+    },
+    {
+      "tag": "tcintegrations:livingwood_logs"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_blade",
+      "nbt": {
+        "Material": "tcintegrations:livingwood"
+      }
+    }
+  ]
+}

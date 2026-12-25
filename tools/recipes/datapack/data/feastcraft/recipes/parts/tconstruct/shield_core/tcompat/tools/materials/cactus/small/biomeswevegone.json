@@ -1,0 +1,104 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    [
+      {
+        "item": "biomeswevegone:mini_cactus"
+      },
+      {
+        "item": "biomeswevegone:prickly_pear_cactus"
+      },
+      {
+        "item": "biomeswevegone:golden_spined_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:mini_cactus"
+      },
+      {
+        "item": "biomeswevegone:prickly_pear_cactus"
+      },
+      {
+        "item": "biomeswevegone:golden_spined_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:mini_cactus"
+      },
+      {
+        "item": "biomeswevegone:prickly_pear_cactus"
+      },
+      {
+        "item": "biomeswevegone:golden_spined_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:mini_cactus"
+      },
+      {
+        "item": "biomeswevegone:prickly_pear_cactus"
+      },
+      {
+        "item": "biomeswevegone:golden_spined_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:mini_cactus"
+      },
+      {
+        "item": "biomeswevegone:prickly_pear_cactus"
+      },
+      {
+        "item": "biomeswevegone:golden_spined_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:mini_cactus"
+      },
+      {
+        "item": "biomeswevegone:prickly_pear_cactus"
+      },
+      {
+        "item": "biomeswevegone:golden_spined_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:mini_cactus"
+      },
+      {
+        "item": "biomeswevegone:prickly_pear_cactus"
+      },
+      {
+        "item": "biomeswevegone:golden_spined_cactus"
+      }
+    ],
+    [
+      {
+        "item": "biomeswevegone:mini_cactus"
+      },
+      {
+        "item": "biomeswevegone:prickly_pear_cactus"
+      },
+      {
+        "item": "biomeswevegone:golden_spined_cactus"
+      }
+    ]
+  ],
+  "results": [
+    {
+      "item": "tconstruct:shield_core",
+      "nbt": {
+        "Material": "tconstruct:cactus"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "naturesaura:depth_ingot"
+    },
+    {
+      "item": "naturesaura:depth_ingot"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:boots_plating",
+      "nbt": {
+        "Material": "feastcraft_smithy:depths"
+      }
+    }
+  ]
+}

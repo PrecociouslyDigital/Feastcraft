@@ -1,0 +1,34 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "type": "forge:difference",
+      "base": {
+        "tag": "minecraft:logs"
+      },
+      "subtracted": {
+        "tag": "tconstruct:wood_variants/logs"
+      }
+    },
+    {
+      "type": "forge:difference",
+      "base": {
+        "tag": "minecraft:logs"
+      },
+      "subtracted": {
+        "tag": "tconstruct:wood_variants/logs"
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "tconstruct:wood"
+      }
+    }
+  ]
+}

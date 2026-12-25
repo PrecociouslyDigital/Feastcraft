@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/rainbow_eucalyptus"
+    },
+    {
+      "tag": "tcompat:planks/rainbow_eucalyptus"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:small_axe_head",
+      "nbt": {
+        "Material": "tconstruct:wood#rainbow_eucalyptus"
+      }
+    }
+  ]
+}

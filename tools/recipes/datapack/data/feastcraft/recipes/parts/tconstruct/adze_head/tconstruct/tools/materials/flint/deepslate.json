@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:deepslate"
+    },
+    {
+      "tag": "forge:deepslate"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:adze_head",
+      "nbt": {
+        "Material": "tconstruct:flint#deepslate"
+      }
+    }
+  ]
+}

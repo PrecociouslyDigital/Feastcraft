@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:normal_stone"
+    },
+    {
+      "tag": "forge:normal_stone"
+    },
+    {
+      "tag": "forge:normal_stone"
+    },
+    {
+      "tag": "forge:normal_stone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "tconstruct:rock#stone"
+      }
+    }
+  ]
+}

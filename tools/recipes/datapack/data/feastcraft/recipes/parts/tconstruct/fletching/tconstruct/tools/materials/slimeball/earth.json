@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:slimeball/earth"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:fletching",
+      "nbt": {
+        "Material": "tconstruct:slimeball#earth"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:myrmex_desert_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_desert_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_desert_chitin"
+    },
+    {
+      "item": "iceandfire:myrmex_desert_chitin"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:large_plate",
+      "nbt": {
+        "Material": "tcompat:myrmex_chitin#desert"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcompat:planks/aspen"
+    },
+    {
+      "tag": "tcompat:planks/aspen"
+    },
+    {
+      "tag": "tcompat:planks/aspen"
+    },
+    {
+      "tag": "tcompat:planks/aspen"
+    },
+    {
+      "tag": "tcompat:planks/aspen"
+    },
+    {
+      "tag": "tcompat:planks/aspen"
+    },
+    {
+      "tag": "tcompat:planks/aspen"
+    },
+    {
+      "tag": "tcompat:planks/aspen"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:broad_axe_head",
+      "nbt": {
+        "Material": "tconstruct:wood#aspen"
+      }
+    }
+  ]
+}

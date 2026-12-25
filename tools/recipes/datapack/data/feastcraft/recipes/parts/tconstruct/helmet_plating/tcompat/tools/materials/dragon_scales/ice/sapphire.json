@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:dragonscales_sapphire"
+    },
+    {
+      "item": "iceandfire:dragonscales_sapphire"
+    },
+    {
+      "item": "iceandfire:dragonscales_sapphire"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:helmet_plating",
+      "nbt": {
+        "Material": "tcompat:ice_dragon_scale#sapphire"
+      }
+    }
+  ]
+}

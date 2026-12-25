@@ -1,0 +1,40 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    },
+    {
+      "item": "tconstruct:blazing_bone"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "tconstruct:blazing_bone"
+      }
+    }
+  ]
+}

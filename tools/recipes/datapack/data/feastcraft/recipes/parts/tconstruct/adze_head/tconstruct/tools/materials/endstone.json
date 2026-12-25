@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:end_stones"
+    },
+    {
+      "tag": "forge:end_stones"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:adze_head",
+      "nbt": {
+        "Material": "tconstruct:whitestone#end"
+      }
+    }
+  ]
+}

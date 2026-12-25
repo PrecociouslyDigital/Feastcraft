@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "botania:mana_string"
+    },
+    {
+      "item": "botania:mana_string"
+    },
+    {
+      "item": "botania:mana_string"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:tough_binding",
+      "nbt": {
+        "Material": "tcintegrations:manastring"
+      }
+    }
+  ]
+}

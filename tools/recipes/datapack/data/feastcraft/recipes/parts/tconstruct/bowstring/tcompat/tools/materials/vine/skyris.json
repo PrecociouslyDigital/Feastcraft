@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "biomeswevegone:skyris_vine"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:bowstring",
+      "nbt": {
+        "Material": "tconstruct:vine#skyris_vine"
+      }
+    }
+  ]
+}

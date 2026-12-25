@@ -1,0 +1,21 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "type": "tconstruct:instrument",
+      "instrument": "minecraft:admire_goat_horn",
+      "item": "minecraft:goat_horn"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:ribcage",
+      "nbt": {
+        "Material": "tconstruct:horn#minecraft.admire_goat_horn"
+      }
+    }
+  ]
+}

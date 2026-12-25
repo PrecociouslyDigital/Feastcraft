@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "iceandfire:dragonscales_electric"
+    },
+    {
+      "item": "iceandfire:dragonscales_electric"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:boots_plating",
+      "nbt": {
+        "Material": "tcompat:lightning_dragon_scale#electric"
+      }
+    }
+  ]
+}

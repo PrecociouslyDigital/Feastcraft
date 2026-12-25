@@ -6,7 +6,7 @@ import shutil
 from collections import Counter
 from pathlib import Path
 
-from . import bridges
+from . import bridges, parts
 
 HERE = Path(__file__).resolve().parent.parent
 DATAPACK = HERE / "datapack"
@@ -16,7 +16,7 @@ INSTALLED_AS = Path("config/openloader/data/feastcraft_recipes")
 
 
 def write(made: list[bridges.Bridge]) -> None:
-    for folder in ("casting", "hammering"):
+    for folder in ("casting", "hammering", "parts"):
         shutil.rmtree(GENERATED / folder, ignore_errors=True)
     for bridge in made:
         target = GENERATED / f"{bridge.path}.json"
@@ -40,7 +40,9 @@ def main() -> None:
         print(f"installed to {target}")
         return
 
-    made, skipped = bridges.build(args.export)
+    copied, not_copied = bridges.build(args.export)
+    pressed, not_pressed = parts.build(args.export)
+    made, skipped = copied + pressed, not_copied + not_pressed
     write(made)
     print(", ".join(f"{n} {folder}" for folder, n in Counter(b.path.split("/")[0] for b in made).items()))
     for reason, n in Counter(s.reason for s in skipped).most_common():

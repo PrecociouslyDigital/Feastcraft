@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "tcintegrations:livingwood_logs"
+    },
+    {
+      "tag": "tcintegrations:livingwood_logs"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:hammer_head",
+      "nbt": {
+        "Material": "tcintegrations:livingwood"
+      }
+    }
+  ]
+}

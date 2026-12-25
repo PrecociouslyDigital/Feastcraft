@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "tag": "forge:raw_nuggets/cobalt"
+    },
+    {
+      "tag": "forge:raw_nuggets/cobalt"
+    }
+  ],
+  "results": [
+    {
+      "item": "tconstruct:repair_kit",
+      "nbt": {
+        "Material": "tconstruct:kobold"
+      }
+    }
+  ]
+}
