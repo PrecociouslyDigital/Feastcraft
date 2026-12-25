@@ -8,7 +8,8 @@ plugins {
 
 rootProject.name = 'feastcraft'
 
-file('mods').eachDir { include ":mods:${it.name}" }
+// A dropped mod's ignored build and run directories can outlive it.
+file('mods').eachDir { if (new File(it, 'build.gradle').exists()) include ":mods:${it.name}" }
 include ':tools:harness'
 include ':tools:datapack_export'
 include ':tools:worldgen_profile'

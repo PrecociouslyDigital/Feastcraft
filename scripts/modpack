@@ -41,7 +41,8 @@ case $command in
     build)
         [[ -d $game_dir/mods ]] || die "no instance at $game_dir"
         jars=()
-        for mod in "$repo"/mods/*/; do
+        for build_file in "$repo"/mods/*/build.gradle; do
+            mod=$(dirname "$build_file")
             # A jar left over from an earlier mod_version would ship next to the new one.
             rm -rf "$mod/build/libs"
             "$repo/gradlew" -p "$repo" -q ":mods:$(basename "$mod"):assemble"
