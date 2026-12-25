@@ -2,7 +2,27 @@ plugins {
     id 'feastcraft.forge-mod'
 }
 
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://jitpack.io' } }
+        filter { includeGroup 'com.github.bawnorton.mixinsquared' }
+    }
+}
+
+configurations {
+    mixinSquaredProcessor
+}
+
+// MixinSquared's annotation processor must come before Mixin's.
+tasks.named('compileJava') {
+    options.annotationProcessorPath = configurations.mixinSquaredProcessor + configurations.annotationProcessor
+}
+
 dependencies {
+    // Moonlight ships this version.
+    compileOnly 'com.github.bawnorton.mixinsquared:mixinsquared-common:0.1.1'
+    mixinSquaredProcessor 'com.github.bawnorton.mixinsquared:mixinsquared-common:0.1.1'
+    modCompileOnly 'maven.modrinth:alexs-caves:lC8HHXOF'
     modCompileOnly 'maven.modrinth:blueprint:ZQKDh6gd'
     modCompileOnly 'maven.modrinth:deeperdarker:e2oirgc2'
     modCompileOnly 'maven.modrinth:endergetic:En1Ihw7Y'

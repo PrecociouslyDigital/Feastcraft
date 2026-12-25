@@ -1,3 +1,10 @@
+[[dependencies.feastcraft_worldgen_tweaks]]
+    modId="alexscaves"
+    mandatory=true
+    versionRange="[2.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
 # Load after Biomes O' Plenty, so our nether fossil tag can remove the biome it adds.
 [[dependencies.feastcraft_worldgen_tweaks]]
     modId="biomesoplenty"
@@ -24,6 +31,14 @@
     modId="endergetic"
     mandatory=true
     versionRange="[5.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# Comes with Moonlight.
+[[dependencies.feastcraft_worldgen_tweaks]]
+    modId="mixinsquared"
+    mandatory=true
+    versionRange="[0.1.1,)"
     ordering="AFTER"
     side="BOTH"
 

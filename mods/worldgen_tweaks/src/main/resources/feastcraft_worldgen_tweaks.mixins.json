@@ -12,6 +12,9 @@
     "FeatureMixin",
     "LazyAreaContextMixin",
     "ModdedBiomeSlicesManagerMixin",
+    "ModdedBiomeSourceAccessor",
+    "OceanMonumentStructureMixin",
+    "ShipwreckStructureMixin",
     "StructureMixin"
   ],
   "injectors": {
