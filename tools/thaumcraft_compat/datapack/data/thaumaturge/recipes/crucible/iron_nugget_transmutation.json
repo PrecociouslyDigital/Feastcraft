@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 4,
+      "aspect": "thaumaturge:metallum"
+    }
+  ],
+  "catalyst": {
+    "tag": "forge:nuggets/iron"
+  },
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:nuggets/iron"
+      }
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:metal_purification"
+  },
+  "result": {
+    "Count": 3,
+    "id": "minecraft:iron_nugget"
+  }
+}

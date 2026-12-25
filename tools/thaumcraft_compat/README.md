@@ -1,7 +1,8 @@
 # Thaumaturge compatibility
 
-A datapack that gives the pack's other mods aspects in Thaumaturge. Open Loader loads it from
-`config/openloader/data/feastcraft_thaumcraft_compat/`, and `scripts/modpack` puts it there.
+A datapack that gives the pack's other mods aspects in Thaumaturge, and changes two of its
+recipes. Open Loader loads it from `config/openloader/data/feastcraft_thaumcraft_compat/`, and
+`scripts/modpack` puts it there.
 
 ```sh
 uv run python -m thaumcompat aspects                         # works out aspects from build/datapack-export
@@ -65,3 +66,10 @@ secretspec run --reason "Thaumaturge aspects" -- tools/thaumcraft_compat/decide.
 named by the hash of the request, and committed, so a rerun only asks about new or reworded
 subjects. mammoth-1's requests only exist once Jev has answered, so it takes two rounds. Once
 Jev has nothing pending, answers nothing refers to any more are deleted.
+
+## Nugget transmutation
+
+An iron ingot melts into 15 metallum, but Thaumaturge's crucible makes nine new nuggets for 9. Gold
+has the same gap, so both metals can be duplicated
+([upstream issue](https://github.com/Leclowndu93150/Thaumaturge/issues/795)). The datapack replaces
+both recipes, written by hand, so that nine new nuggets cost at least what an ingot melts into.

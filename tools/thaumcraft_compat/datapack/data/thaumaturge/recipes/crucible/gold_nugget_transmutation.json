@@ -1,0 +1,32 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:metallum"
+    },
+    {
+      "amount": 3,
+      "aspect": "thaumaturge:desiderium"
+    }
+  ],
+  "catalyst": {
+    "tag": "forge:nuggets/gold"
+  },
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:nuggets/gold"
+      }
+    }
+  ],
+  "research": {
+    "entry": "thaumaturge:metal_purification"
+  },
+  "result": {
+    "Count": 3,
+    "id": "minecraft:gold_nugget"
+  }
+}
