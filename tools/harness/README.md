@@ -29,7 +29,7 @@ Each run starts in a fresh world named `harness`:
 - The daylight and weather cycles are off.
 - `run-template/` is copied into the run's game directory, `mods/<mod>/run-harness/`. Its options
   keep the client from pausing or showing first-launch screens. Its `defaultconfigs/` become each
-  new world's server configs; for example, they shorten the exfil countdown to 10 seconds.
+  new world's server configs; for example, they shorten the exfil and gate countdowns to 10 seconds.
 
 Screenshots land in `mods/<mod>/run-harness/screenshots/` on the host.
 
@@ -72,6 +72,7 @@ screens and mods see real input.
 | `type` | `text` | Types the text into whatever has focus. Returns the status. |
 | `screenshot` | `name`, `hud` | Saves the next frame as `screenshots/<name>.png`, with the HUD hidden when `hud=false`. Returns the host `path`. |
 | `chat` | `since` | Returns the chat and action-bar lines numbered `since` or later, and `next`, the number the next line will get. |
+| `models` | | Lists the items and block states that draw as the purple and black placeholder. Blocks with many states are sampled. |
 | `quit` | | Shuts the client down cleanly. |
 
 ## Scenarios

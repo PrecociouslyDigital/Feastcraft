@@ -217,6 +217,10 @@ final class ClientActions {
         }));
     }
 
+    static CompletableFuture<JsonElement> models(Params params) {
+        return ClientTicks.onTick(() -> ModelAudit.run(minecraft()));
+    }
+
     static CompletableFuture<JsonElement> quit(Params params) {
         return ClientTicks.onTick(() -> {
             minecraft().stop();

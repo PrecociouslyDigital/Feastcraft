@@ -1,5 +1,6 @@
 package feastcraft.harness;
 
+import com.mojang.logging.LogUtils;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import net.minecraft.client.Minecraft;
@@ -14,6 +15,7 @@ import net.minecraft.world.level.levelgen.presets.WorldPresets;
 import net.minecraft.world.level.storage.LevelStorageSource;
 import net.minecraftforge.client.event.ScreenEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
+import org.slf4j.Logger;
 
 /**
  * Starts every harness run in the same fresh world: when the title screen first opens, the
@@ -22,6 +24,8 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 final class AutoWorld {
     private static final String LEVEL = "harness";
     private static final long SEED = 7_031_996L;
+
+    private static final Logger LOGGER = LogUtils.getLogger();
 
     private static boolean started;
 
@@ -34,6 +38,7 @@ final class AutoWorld {
             return;
         }
         started = true;
+        LOGGER.info("Reached the title screen");
         Minecraft minecraft = Minecraft.getInstance();
         // Loading a world opens screens of its own, so it can't happen while this one is opening.
         minecraft.tell(() -> {
