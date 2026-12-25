@@ -4,5 +4,8 @@ plugins {
 
 dependencies {
     modCompileOnly 'maven.modrinth:blueprint:ZQKDh6gd'
+    modCompileOnly 'maven.modrinth:deeperdarker:e2oirgc2'
+    modCompileOnly 'maven.modrinth:endergetic:En1Ihw7Y'
+    modCompileOnly 'maven.modrinth:savage-and-ravage:NsU4X2ew'
     modCompileOnly 'curse.maven:the-twilight-forest-227639:5468648'
 }

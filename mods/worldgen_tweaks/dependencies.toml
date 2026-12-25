@@ -14,6 +14,27 @@
     side="BOTH"
 
 [[dependencies.feastcraft_worldgen_tweaks]]
+    modId="deeperdarker"
+    mandatory=true
+    versionRange="[1.3,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.feastcraft_worldgen_tweaks]]
+    modId="endergetic"
+    mandatory=true
+    versionRange="[5.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.feastcraft_worldgen_tweaks]]
+    modId="savage_and_ravage"
+    mandatory=true
+    versionRange="[6.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.feastcraft_worldgen_tweaks]]
     modId="twilightforest"
     mandatory=true
     versionRange="[4.3,)"

@@ -5,6 +5,11 @@
   "compatibilityLevel": "JAVA_17",
   "refmap": "feastcraft_worldgen_tweaks.refmap.json",
   "mixins": [
+    "BloomingStemFeatureMixin",
+    "ConfiguredFeatureMixin",
+    "EetleNestPiecesMixin",
+    "EnclosureFeatureMixin",
+    "FeatureMixin",
     "LazyAreaContextMixin",
     "ModdedBiomeSlicesManagerMixin",
     "StructureMixin"
