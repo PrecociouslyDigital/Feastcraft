@@ -24,9 +24,7 @@ for c in "/gamerule doMobSpawning false" "/time set noon" "/difficulty easy" "/g
     "/fill 0 $((y - 1)) 0 40 $((y - 1)) 40 minecraft:stone" "/fill 0 $y 0 40 $((y + 15)) 40 minecraft:air"; do
     run "$c" >/dev/null
 done
-run "/tp @s 20.5 $y 18.5 0 0" >/dev/null
-call wait ticks=20 >/dev/null
-expect "the player stands on the platform" ".alive and .pos[1] == $y" "$(call status)"
+stand 20 $y 18 0 0
 
 iron='"tconstruct:iron","tconstruct:wood","tconstruct:wood"'
 

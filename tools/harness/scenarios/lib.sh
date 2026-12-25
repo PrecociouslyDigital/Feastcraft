@@ -49,6 +49,15 @@ wait_until() {
     echo "ok   $description"
 }
 
+# stand <x> <y> <z> <yaw> <pitch>: teleports the player, first laying a floor so they don't fall.
+stand() {
+    local x=$1 y=$2 z=$3 yaw=$4 pitch=$5
+    run "/fill $((x - 1)) $((y - 1)) $((z - 1)) $((x + 1)) $((y - 1)) $((z + 1)) minecraft:stone keep" >/dev/null
+    run "/tp @s $x.5 $y $z.5 $yaw $pitch" >/dev/null
+    call wait ticks=20 >/dev/null
+    expect "the player stands at $x $y $z" ".alive and .pos == [$x.5, $y, $z.5]" "$(call status)"
+}
+
 # hotbar_slot <item id>: the first hotbar slot holding the item.
 hotbar_slot() {
     call status | jq -e --arg item "$1" 'first(.hotbar[] | select(.item == $item) | .slot)'
