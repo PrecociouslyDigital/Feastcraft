@@ -41,7 +41,7 @@ public final class ExpeditionsConfig {
         CO_DEPLOY_COUNTDOWN_TICKS = builder
                 .comment("Ticks between activating the departure gate and the group leaving. Everyone (and every mount)",
                         "in the gate's zone at the end deploys to the same drop.")
-                .defineInRange("countdownTicks", 20 * 30, 1, 72_000);
+                .defineInRange("countdownTicks", 20 * 60, 1, 72_000);
         builder.pop();
 
         SPEC = builder.build();

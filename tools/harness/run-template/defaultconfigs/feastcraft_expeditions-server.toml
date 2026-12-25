@@ -1,2 +1,5 @@
 [exfil]
 	countdownTicks = 200
+
+[coDeploy]
+	countdownTicks = 200
