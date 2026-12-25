@@ -34,6 +34,10 @@ run takes about as long as the pack takes to start. The game window does open.
   picks out the mobs, and its English name.
 - `aspects.tsv` lists the aspects Thaumaturge gives items and mobs, including the items it works
   out from recipes: `item	minecraft:iron_ingot	metallum:15`.
+- `part_builder.tsv` lists what Tinkers' Part Builder makes of each material: the part's recipe, the
+  material's recipe, the part and its count, the material, how many items it takes, and the item and
+  count left over. The game works these out because Tinkers merges its material files across mods,
+  and `data/` keeps only one copy of each.
 - `recipes.tsv` lists the recipes the game is left with once it has loaded those files: id,
   serializer, recipe type such as `minecraft:crafting`, result item and count, then the
   ingredients. Each ingredient lists the items that fit it in id order with `|` between them,

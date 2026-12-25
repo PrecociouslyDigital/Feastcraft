@@ -4,4 +4,6 @@ plugins {
 
 dependencies {
     modCompileOnly 'thaumaturge-port:thaumaturge-1.20.1-Forge:1.1.1'
+    modCompileOnly 'maven.modrinth:tinkers-construct:Fv0zTUuh'
+    modCompileOnly 'maven.modrinth:mantle:WWRIIbP8'
 }

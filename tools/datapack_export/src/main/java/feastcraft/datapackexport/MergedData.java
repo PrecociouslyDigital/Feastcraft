@@ -90,6 +90,7 @@ final class MergedData {
                         Files.createDirectories(output);
                         bindItemTags(serverResources, registries.compositeAccess());
                         RecipeList.write(output, serverResources.getRecipeManager(), registries.compositeAccess());
+                        PartBuilderList.write(output, serverResources.getRecipeManager());
                         AspectList.write(output, serverResources.getRecipeManager(), registries.compositeAccess());
                         writeFiles(output, resources);
                     } catch (IOException e) {
