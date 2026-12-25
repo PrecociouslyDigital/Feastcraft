@@ -1,0 +1,99 @@
+#!/usr/bin/env bash
+# Times how long a copy of the ATLauncher instance takes to reach the title screen.
+# See tools/boot_profile/README.md.
+#
+#   boot-profile [instance=Feastcraft3] [add=some.jar]... [remove=<glob in mods/>]...
+#                [jvm=<java argument>]... [overlay=<dir>] [runs=1] [keep=false] [out=build/boot-profile]
+set -euo pipefail
+
+repo=$(cd "$(dirname "$0")/.." && pwd)
+launcher=${ATLAUNCHER_DIR:-/Applications/ATLauncher.app/Contents/Java}
+instance=Feastcraft3
+runs=1
+keep=false
+out=$repo/build/boot-profile
+add=()
+remove=()
+jvm=()
+overlay=
+timeout_seconds=400
+
+die() {
+    echo "boot-profile: $*" >&2
+    exit 1
+}
+
+for pair in "$@"; do
+    case $pair in
+        instance=*) instance=${pair#instance=} ;;
+        add=*) add+=("${pair#add=}") ;;
+        remove=*) remove+=("${pair#remove=}") ;;
+        overlay=*) overlay=${pair#overlay=} ;;
+        jvm=*) jvm+=("${pair#jvm=}") ;;
+        runs=*) runs=${pair#runs=} ;;
+        keep=*) keep=${pair#keep=} ;;
+        out=*) out=${pair#out=} ;;
+        *) die "unknown argument $pair" ;;
+    esac
+done
+
+source_dir=$launcher/instances/$instance
+[[ -d $source_dir/mods ]] || die "no instance at $source_dir"
+! pgrep -f 'launchTarget forgeclient' >/dev/null || die "a game is already running"
+
+"$repo/gradlew" -p "$repo" -q :tools:harness:assemble
+
+mkdir -p "$out"
+out=$(cd "$out" && pwd)
+game_dir=$out/instance
+rm -rf "$game_dir"
+mkdir -p "$game_dir"
+for entry in mods config defaultconfigs kubejs options.txt resourcepacks shaderpacks tc4modern thingpacks; do
+    # Clones share disk blocks with the original on APFS.
+    [[ ! -e $source_dir/$entry ]] || cp -Rc "$source_dir/$entry" "$game_dir/" 2>/dev/null || cp -R "$source_dir/$entry" "$game_dir/"
+done
+rm -f "$game_dir"/mods/feastcraft_harness-*.jar
+cp "$repo"/tools/harness/build/libs/feastcraft_harness-*.jar "$game_dir/mods/"
+for pattern in ${remove[@]+"${remove[@]}"}; do
+    rm "$game_dir"/mods/$pattern
+done
+for jar in ${add[@]+"${add[@]}"}; do
+    cp "$jar" "$game_dir/mods/"
+done
+
+[[ -z $overlay ]] || cp -R "$overlay/" "$game_dir/"
+
+command=()
+while IFS= read -r -d '' argument; do
+    command+=("$argument")
+done < <(python3 "$repo/tools/boot_profile/launch_command.py" "$launcher" "$instance" "$game_dir")
+if [[ -n ${ASPROF_LIB:-} ]]; then
+    jvm+=("-agentpath:$ASPROF_LIB=start,event=cpu,interval=5ms,threads,collapsed,file=$out/boot.collapsed")
+fi
+command=("${command[0]}" ${jvm[@]+"${jvm[@]}"} "${command[@]:1}")
+
+caffeinate -u -t 5 &
+caffeinate -d -w $$ &
+
+log=$game_dir/logs/latest.log
+for ((run = 1; run <= runs; run++)); do
+    rm -f "$log"
+    started=$(python3 -c 'import time; print(time.time())')
+    (cd "$game_dir" && exec "${command[@]}" >"$out/console-$run.log" 2>&1 </dev/null) &
+    pid=$!
+    deadline=$((SECONDS + timeout_seconds))
+    until grep -q 'Reached the title screen' "$log" 2>/dev/null; do
+        kill -0 "$pid" 2>/dev/null || die "the game exited before the title screen; see $out/console-$run.log"
+        ((SECONDS < deadline)) || { kill "$pid"; die "no title screen within ${timeout_seconds}s; see $log"; }
+        sleep 0.1
+    done
+    python3 -c "import time; print(f'run $run: {time.time() - $started:.1f} s to the title screen')"
+    if [[ $keep == true && $run == "$runs" ]]; then
+        disown "$pid"
+        echo "left running as $pid"
+        break
+    fi
+    kill "$pid"
+    wait "$pid" 2>/dev/null || true
+    cp "$log" "$out/latest-$run.log"
+done
