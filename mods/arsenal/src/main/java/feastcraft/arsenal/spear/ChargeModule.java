@@ -6,10 +6,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.WeakHashMap;
 import net.minecraft.sounds.SoundEvents;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
-import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.UseAnim;
@@ -24,7 +22,8 @@ import slimeknights.tconstruct.library.modifiers.hook.interaction.InteractionSou
 import slimeknights.tconstruct.library.modifiers.modules.ModifierModule;
 import slimeknights.tconstruct.library.module.HookProvider;
 import slimeknights.tconstruct.library.module.ModuleHook;
-import slimeknights.tconstruct.library.tools.helper.ToolDamageUtil;
+import slimeknights.tconstruct.library.tools.context.ToolAttackContext;
+import slimeknights.tconstruct.library.tools.helper.ToolAttackUtil;
 import slimeknights.tconstruct.library.tools.nbt.IToolStackView;
 import slimeknights.tconstruct.library.tools.stat.ToolStats;
 
@@ -36,6 +35,8 @@ public enum ChargeModule implements ModifierModule, GeneralInteractionModifierHo
     private static final List<ModuleHook<?>> DEFAULT_HOOKS = HookProvider.<ChargeModule>defaultHooks(ModifierHooks.GENERAL_INTERACT);
     private static final int REENGAGE_TICKS = 10;
     private static final int TICKS_PER_SECOND = 20;
+    /** Tinkers' knockback bonus for sprinting. A charge cancels it, as its knockback comes from its speed. */
+    private static final float SPRINT_KNOCKBACK = 0.5F;
     /** When each charger last had each target in reach, by entity id. */
     private static final Map<LivingEntity, Map<Integer, Long>> ENGAGED = new WeakHashMap<>();
 
@@ -93,11 +94,8 @@ public enum ChargeModule implements ModifierModule, GeneralInteractionModifierHo
             engaged.put(target.getId(), now);
             Vec3 towardTarget = target.getBoundingBox().getCenter().subtract(charger.getEyePosition()).normalize();
             double closingSpeed = Motion.velocity(charger).subtract(Motion.velocity(target)).dot(towardTarget) * TICKS_PER_SECOND;
-            Charge.impact(tier, stage, closingSpeed).ifPresent(impact -> {
-                if (strike(charger, target, impact, towardTarget, closingSpeed)) {
-                    ToolDamageUtil.damageAnimated(tool, 1, charger, charger.getUsedItemHand());
-                }
-            });
+            Charge.impact(tier, stage, closingSpeed)
+                    .ifPresent(impact -> strike(tool, charger, target, impact, towardTarget, closingSpeed));
         }
     }
 
@@ -113,12 +111,20 @@ public enum ChargeModule implements ModifierModule, GeneralInteractionModifierHo
                 && target.getBoundingBox().inflate(target.getPickRadius()).clip(eye, end).isPresent());
     }
 
-    private static boolean strike(LivingEntity charger, LivingEntity target, Charge.Impact impact, Vec3 towardTarget, double closingSpeed) {
-        DamageSource source = charger instanceof Player player
-                ? charger.damageSources().playerAttack(player)
-                : charger.damageSources().mobAttack(charger);
-        if (!target.hurt(source, impact.damage())) {
-            return false;
+    private static void strike(IToolStackView tool, LivingEntity charger, LivingEntity target, Charge.Impact impact, Vec3 towardTarget, double closingSpeed) {
+        boolean sprinting = charger.isSprinting();
+        ToolAttackContext attack = ToolAttackContext.attacker(charger)
+                .target(target)
+                .hand(charger.getUsedItemHand())
+                .baseDamage(impact.damage())
+                .baseKnockback(sprinting ? -SPRINT_KNOCKBACK : 0)
+                .sound(SoundEvents.TRIDENT_HIT)
+                .build();
+        boolean hit = ToolAttackUtil.performAttack(tool, attack);
+        // Tinkers ends the attacker's sprint after a hit with extra knockback. A charge keeps it.
+        charger.setSprinting(sprinting);
+        if (!hit) {
+            return;
         }
         if (impact.knockback()) {
             target.knockback(Charge.knockbackStrength(closingSpeed), -towardTarget.x, -towardTarget.z);
@@ -126,8 +132,5 @@ public enum ChargeModule implements ModifierModule, GeneralInteractionModifierHo
         if (impact.dismount()) {
             target.stopRiding();
         }
-        charger.setLastHurtMob(target);
-        charger.level().playSound(null, target.getX(), target.getY(), target.getZ(), SoundEvents.TRIDENT_HIT, SoundSource.PLAYERS, 1, 1);
-        return true;
     }
 }

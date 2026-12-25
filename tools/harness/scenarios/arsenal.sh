@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The arsenal mod in play: weapon-class damage on a Tinkers sword, the spear's charge (a target
+# The arsenal mod in play: weapon-class damage on a Tinkers sword, the spear's charge (with Fiery, a target
 # running onto it, riding onto a target, and charging at a sprint), Lunge, the mace's smash,
 # casting a mace head over a heavy core, and heavy cores in loot.
 # Ends on the Tinker Station, whose screenshot should show the spear and mace layouts.
@@ -98,6 +98,24 @@ run "/summon zombie 20.5 $((y + 0)).5 12.5 {NoGravity:1b,Motion:[0.0,0.0,-0.8],P
 call wait ticks=15 >/dev/null
 wait
 between "the charge hurts the zombie" "$(echo "20 - $(zombie_health)" | bc -l)" 4 20
+
+step "Spear: a charge applies the tool's modifiers"
+holding 'feastcraft_arsenal:spear{tic_materials:["tconstruct:iron","tconstruct:wood","tconstruct:wood"],tic_upgrades:[{name:"tconstruct:fiery",level:2},{name:"tconstruct:knockback",level:2}]}'
+run "/kill @e[type=!player]" >/dev/null
+run "/summon zombie 20.5 $y 14.5 $target" >/dev/null
+run "/tp @s 20.5 $y 2.5 0 0" >/dev/null
+call wait ticks=5 >/dev/null
+for key in forward sprint; do call hold key=$key down=true >/dev/null; done
+call wait ticks=5 >/dev/null
+call hold key=use down=true >/dev/null
+for _ in $(seq 40); do
+    burning=$(number "/data get entity @e[type=zombie,limit=1] Fire")
+    ((burning > 0)) && break
+    call wait ticks=1 >/dev/null
+done
+for key in use sprint forward; do call hold key=$key down=false >/dev/null; done
+between "a Fiery spear sets the zombie alight" "$burning" 1 400
+between "the charge hurts the zombie" "$(echo "100 - $(zombie_health)" | bc -l)" 4 20
 
 step "Spear: riding onto a standing target"
 holding "$iron_spear"
