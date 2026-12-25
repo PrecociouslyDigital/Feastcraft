@@ -73,6 +73,7 @@ screens and mods see real input.
 | `screenshot` | `name`, `hud` | Saves the next frame as `screenshots/<name>.png`, with the HUD hidden when `hud=false`. Returns the host `path`. |
 | `chat` | `since` | Returns the chat and action-bar lines numbered `since` or later, and `next`, the number the next line will get. |
 | `models` | | Lists the items and block states that draw as the purple and black placeholder. Blocks with many states are sampled. |
+| `features` | `only`, `ground`, `seeds`, `threads` | Places every configured feature alone and then on several threads, and lists the ones whose blocks `differ`. `random` ones also vary when placed alone, and `neverPlaced` ones found nowhere to grow. `only` filters by feature id or class, and `ground` adds a kind of land. The whole pack takes about a minute with `seeds=2`. |
 | `quit` | | Shuts the client down cleanly. |
 
 ## Scenarios

@@ -10,6 +10,8 @@ import java.io.UncheckedIOException;
 import java.nio.file.Path;
 import java.util.Arrays;
 import java.util.Comparator;
+import java.util.List;
+import java.util.Optional;
 import java.util.concurrent.CompletableFuture;
 import java.util.function.Consumer;
 import java.util.regex.Pattern;
@@ -19,6 +21,7 @@ import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.components.AbstractButton;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.client.server.IntegratedServer;
 import net.minecraft.commands.arguments.EntityAnchorArgument;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -98,11 +101,7 @@ final class ClientActions {
 
     /** The nearest blocks of a kind within {@code radius} blocks horizontally, as far as the client has them loaded. */
     static CompletableFuture<JsonElement> find(Params params) {
-        ResourceLocation id = ResourceLocation.tryParse(params.string("block"));
-        Block block = id == null ? null : BuiltInRegistries.BLOCK.getOptional(id).orElse(null);
-        if (block == null) {
-            throw Refusal.badRequest("no block " + params.string("block"));
-        }
+        Block block = block(params.string("block"));
         int radius = params.integer("radius", 1, MAX_FIND_RADIUS);
         return ClientTicks.onTick(() -> {
             BlockPos center = playerInWorld().blockPosition();
@@ -221,6 +220,21 @@ final class ClientActions {
         return ClientTicks.onTick(() -> ModelAudit.run(minecraft()));
     }
 
+    /** Places every feature alone and then on several threads, and reports the ones that come out different. */
+    static CompletableFuture<JsonElement> features(Params params) {
+        int threads = params.has("threads") ? params.integer("threads", 2, 64) : 8;
+        int seeds = params.has("seeds") ? params.integer("seeds", 1, 1000) : 8;
+        List<Block> grounds = params.optional("ground").stream().map(ClientActions::block).toList();
+        IntegratedServer server = minecraft().getSingleplayerServer();
+        if (server == null) {
+            throw Refusal.conflict("not in a world");
+        }
+        // The server thread runs common pool tasks while it waits, and this would hold it up.
+        return CompletableFuture.supplyAsync(
+                () -> FeatureRace.run(server.overworld(), threads, seeds, params.optional("only").orElse(""), grounds),
+                task -> new Thread(task, "Feature race").start());
+    }
+
     static CompletableFuture<JsonElement> quit(Params params) {
         return ClientTicks.onTick(() -> {
             minecraft().stop();
@@ -257,6 +271,12 @@ final class ClientActions {
             action.accept(playerInWorld());
             return null;
         }).thenCompose(done -> ClientTicks.onTick(() -> Observations.status(minecraft())));
+    }
+
+    private static Block block(String name) {
+        return Optional.ofNullable(ResourceLocation.tryParse(name))
+                .flatMap(BuiltInRegistries.BLOCK::getOptional)
+                .orElseThrow(() -> Refusal.badRequest("no block " + name));
     }
 
     private static LocalPlayer playerInWorld() {

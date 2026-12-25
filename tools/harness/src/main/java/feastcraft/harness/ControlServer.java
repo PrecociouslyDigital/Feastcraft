@@ -50,6 +50,7 @@ final class ControlServer {
             Map.entry("type", ClientActions::type),
             Map.entry("screenshot", ClientActions::screenshot),
             Map.entry("models", ClientActions::models),
+            Map.entry("features", ClientActions::features),
             Map.entry("quit", ClientActions::quit));
 
     private ControlServer() {
